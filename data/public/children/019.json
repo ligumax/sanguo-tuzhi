@@ -1,0 +1,584 @@
+{
+  "number": 19,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第19回改写。以刘备兄弟失散和吕布走投无路两条线推进。刘安妻子的遭遇、下邳水战和白门楼都省去伤害细节。",
+  "characterNames": {
+    "liu-bei": "刘备",
+    "guan-yu": "关羽",
+    "zhang-fei": "张飞",
+    "lv-bu": "吕布",
+    "gao-shun": "高顺",
+    "zhang-liao": "张辽",
+    "mi-zhu": "糜竺",
+    "sun-qian": "孙乾",
+    "liu-an": "刘安",
+    "cao-cao": "曹操",
+    "xiahou-dun": "夏侯惇",
+    "chen-deng": "陈登",
+    "chen-gui": "陈珪",
+    "chen-gong": "陈宫",
+    "cao-ren": "曹仁",
+    "lady-yan": "严夫人",
+    "diao-chan": "貂蝉",
+    "yuan-shu": "袁术",
+    "lu-bu-daughter": "吕布之女",
+    "guo-jia": "郭嘉",
+    "xun-you": "荀攸",
+    "hou-cheng": "侯成",
+    "wei-xu": "魏续",
+    "song-xian": "宋宪",
+    "xu-huang": "徐晃"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "兄弟在小沛走散",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "lv-bu",
+        "gao-shun",
+        "zhang-liao",
+        "mi-zhu",
+        "sun-qian"
+      ],
+      "paragraphs": [
+        "高顺和张辽去打关羽的营寨，吕布自己去打张飞。刘备正要分兵接应，吕布又派人从背后攻来。关羽、张飞的队伍全被冲散了。",
+        "“快放吊桥！”刘备带着几十个骑兵跑回小沛。吕布追得太紧，城头的弓箭手怕误伤刘备，不敢放箭。吊桥一落，吕布也冲进来了！",
+        "刘备连家门都来不及进，独自骑马逃出西门。糜竺迎住吕布，求他放过刘备的家人。吕布念着旧交，答应让糜竺带他们去徐州安顿。",
+        "孙乾追上刘备时，刘备还不知道两个弟弟是死是活。关羽、张飞各自收拢了些人马，都进了山。"
+      ],
+      "words": [
+        {
+          "term": "吊桥",
+          "meaning": "能用绳索或铁链拉起来的桥，拉起就能拦住过河的人。"
+        },
+        {
+          "term": "误伤",
+          "meaning": "本想对付敌人，却不小心伤了别人。"
+        },
+        {
+          "term": "旧交",
+          "meaning": "过去的交情，也可以指老朋友。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-01.webp",
+        "alt": "儿童绘本插画，刘备骑着白马赶回小沛，身后扬起烟尘。",
+        "caption": "第1幕 · 兄弟在小沛走散 · 据小说创作",
+        "characters": [
+          "liu-bei"
+        ]
+      },
+      "question": "吊桥原是用来保护城门的，怎么反倒让吕布进了城？",
+      "insight": "桥能挡住人，却分不清敌我。放下得早，吕布就能跟着冲进来。要是一直不放，连刘备也会被拦在城外。"
+    },
+    {
+      "section": 2,
+      "title": "路上遇到曹操",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "liu-bei",
+        "sun-qian",
+        "liu-an",
+        "cao-cao",
+        "xiahou-dun"
+      ],
+      "paragraphs": [
+        "刘备和孙乾沿小路往许都走，路上断了粮。村里人一听来的是刘备，争着拿出吃的。有一晚，他们在猎户刘安家投宿。刘安没找到野味，为了招待客人，竟害死了自己的妻子。",
+        "刘备第二天才知道这件事。他难过得流着泪上了马。出了梁城，前面尘土遮天，曹操的大军到了。",
+        "听说刘备丢了小沛，又和兄弟、家人失散，曹操也落了泪。听到刘安的事，他竟还派孙乾送去赏金。",
+        "到了济北，曹操看望了受伤的夏侯惇，让他先回许都休养，又派曹仁去夺小沛，自己和刘备带兵去找吕布。"
+      ],
+      "words": [
+        {
+          "term": "猎户",
+          "meaning": "这里指以打猎为生的人。"
+        },
+        {
+          "term": "投宿",
+          "meaning": "在赶路途中找个地方借住一晚。"
+        },
+        {
+          "term": "野味",
+          "meaning": "这里指猎人在野外猎取的禽兽。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-02.webp",
+        "alt": "儿童绘本插画，刘备和孙乾在路上遇见曹操。",
+        "caption": "第2幕 · 路上遇到曹操 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "sun-qian",
+          "cao-cao"
+        ]
+      },
+      "question": "村民送饭和刘安待客，为什么不能放在一起称赞？",
+      "insight": "村民拿出自己的食物帮助行路的人。刘安却伤害了妻子。小说写曹操给了赏金，我们仍然可以追问，谁有权为了招待客人夺走另一个人的生命？"
+    },
+    {
+      "section": 3,
+      "title": "黑夜里弄错了敌人",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "lv-bu",
+        "chen-deng",
+        "chen-gui",
+        "chen-gong"
+      ],
+      "paragraphs": [
+        "曹操的大军逼近萧关。陈登悄悄嘱咐父亲陈珪，吕布若是败回来，千万别放他进徐州。转过身，他却劝吕布把钱粮移往下邳，留条退路。吕布连家人也一起送走了。",
+        "陈登抢先赶到萧关，趁夜写了三封信，拴在箭上，射向关外的曹军。第二天，他回来告诉吕布，有人想献关，得赶快去救。吕布和他约好，看见火光就进兵。",
+        "陈登又跑去吓唬守关的陈宫：“曹军抄小路进来了，快回徐州！”陈宫刚撤，关上就起了火。吕布冲上来，黑暗里竟跟陈宫的兵打成一团。曹军也趁机攻了过来。"
+      ],
+      "words": [
+        {
+          "term": "退路",
+          "meaning": "遇到危险时可以退到安全地方去的路。"
+        },
+        {
+          "term": "献关",
+          "meaning": "把自己守卫的关口交给对方。"
+        },
+        {
+          "term": "抄小路",
+          "meaning": "舍开大路，走较近或不容易被发现的小路。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-03.webp",
+        "alt": "儿童绘本插画，夜里，陈登在萧关城头拉开弓，箭上绑着一封信。",
+        "caption": "第3幕 · 黑夜里弄错了敌人 · 据小说创作",
+        "characters": [
+          "chen-deng"
+        ]
+      },
+      "question": "把吕布和陈宫各自听到的消息拼起来，谁要往萧关去，谁要从萧关走？",
+      "insight": "吕布以为关里有人要投敌，急着来救。陈宫以为曹军已进了关，急着回徐州。陈登一点火，两支往相反方向走的队伍就在黑夜里撞上了。"
+    },
+    {
+      "section": 4,
+      "title": "谁也不肯给吕布开门",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "lv-bu",
+        "chen-gong",
+        "mi-zhu",
+        "chen-gui",
+        "chen-deng",
+        "cao-ren",
+        "cao-cao",
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "天亮才看清，打的是自己人！吕布和陈宫赶回徐州，糜竺在城头喊：“这座城原是你从我家主公手里夺去的，不能再让你进来！”",
+        "两人转去小沛，半路遇到守城的高顺和张辽。原来陈登谎称吕布被围，把他们骗了出来。小沛已被曹仁占了，陈登就站在城头。",
+        "背后张飞杀到，曹操也来了。吕布朝东逃，前面又有个横刀挡路的人：“关云长在此！”吕布冲出一条路，直奔下邳。",
+        "关羽、张飞迎面相逢，说起各自的遭遇，眼泪直流。两人一起去见刘备。回到徐州，糜竺又带来好消息：家里人都平安。"
+      ],
+      "words": [
+        {
+          "term": "主公",
+          "meaning": "古代部下对自己所跟随的首领的尊称。"
+        },
+        {
+          "term": "谎称",
+          "meaning": "故意编出不真实的话来骗人。"
+        },
+        {
+          "term": "相逢",
+          "meaning": "彼此遇见。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-04.webp",
+        "alt": "儿童绘本插画，刘备、关羽、张飞三兄弟在徐州城外相见。",
+        "caption": "第4幕 · 谁也不肯给吕布开门 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "guan-yu",
+          "zhang-fei"
+        ]
+      },
+      "question": "高顺和张辽本想救吕布，为什么离开小沛反倒害了他？",
+      "insight": "他们一出城，曹仁就有机会夺下小沛。等吕布真的需要一座城落脚时，城门已经掌握在曹军手里了。"
+    },
+    {
+      "section": 5,
+      "title": "一直等下去行吗",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "lv-bu",
+        "cao-cao",
+        "chen-gong",
+        "lady-yan",
+        "diao-chan",
+        "yuan-shu"
+      ],
+      "paragraphs": [
+        "下邳城里粮食足，城外还有泗水挡着。曹军刚到，陈宫劝吕布趁他们没扎好营赶快出击。吕布却想，自己才打了几场败仗，还是等他们来攻吧。",
+        "等曹操扎稳了营，陈宫又说：“我守城，您在城外扎营。曹操打哪边，另一边就从背后打他！”吕布正叫人备好冬衣，严夫人却问：“你走了，城里有变，谁来护着我们？”",
+        "吕布犹豫了三天。陈宫再劝他去截曹军的粮道。严夫人哭着提起当年在长安被丢下的事，貂蝉也劝他别去。吕布终于决定留在城里，派人去找袁术重提亲事，请他救援。"
+      ],
+      "words": [
+        {
+          "term": "出击",
+          "meaning": "主动出兵去攻打对手。"
+        },
+        {
+          "term": "犹豫",
+          "meaning": "心里拿不定主意。"
+        },
+        {
+          "term": "粮道",
+          "meaning": "运送粮食的道路。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-05.webp",
+        "alt": "儿童绘本插画，严夫人劝吕布想想家人怎样安顿，案上放着头盔。",
+        "caption": "第5幕 · 一直等下去行吗 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "lady-yan"
+        ]
+      },
+      "question": "陈宫要吕布出城，严夫人要吕布留下，两个人担心的事各是什么？",
+      "insight": "陈宫怕曹军扎稳营寨，把城围死，到时想出去也难。严夫人曾在长安和吕布失散，怕自己再被留下。吕布得同时面对守城和护家的难处。"
+    },
+    {
+      "section": 6,
+      "title": "背着女儿也走不出去",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "lv-bu",
+        "lu-bu-daughter",
+        "yuan-shu",
+        "cao-cao",
+        "zhang-fei",
+        "guan-yu",
+        "gao-shun",
+        "zhang-liao"
+      ],
+      "paragraphs": [
+        "袁术还记得吕布上次悔婚的事，一口咬定：“先送女儿来，我再发兵。”使者回去时，护送他们的郝萌被张飞捉住。曹操得知送亲的打算，命令各营严加防守。",
+        "夜里，吕布用厚厚的丝绵裹住女儿，外面再包上铠甲，牢牢背在身上。他提戟上马，带着张辽、高顺冲出城门。",
+        "眼看就到刘备营前，一声鼓响，关羽、张飞拦住了去路。刘备也带人赶来。吕布再勇猛，背上还有女儿，怕她受伤，到底没敢硬闯，只得退回城里。",
+        "围城已有两个月，曹操也犯了难，想先退兵回许都。"
+      ],
+      "words": [
+        {
+          "term": "悔婚",
+          "meaning": "先前说好了婚事，后来又反悔。"
+        },
+        {
+          "term": "丝绵",
+          "meaning": "用蚕茧里的丝制成的柔软材料，能保暖。"
+        },
+        {
+          "term": "硬闯",
+          "meaning": "不顾有人阻拦，强行往前冲。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-06.webp",
+        "alt": "儿童绘本插画，雪夜里，吕布护着身后的女儿骑赤兔马出城。",
+        "caption": "第6幕 · 背着女儿也走不出去 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "lu-bu-daughter"
+        ]
+      },
+      "question": "吕布护送女儿出城之前，曹操是怎样知道他要走哪条路的？",
+      "insight": "送信的人回来时，张飞在通往淮南的路上捉住了郝萌。郝萌把求救、许婚的事告诉了曹操。路还没走，消息已经先到了。"
+    },
+    {
+      "section": 7,
+      "title": "涨水之后又丢马",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "cao-cao",
+        "guo-jia",
+        "xun-you",
+        "lv-bu",
+        "hou-cheng",
+        "wei-xu",
+        "song-xian"
+      ],
+      "paragraphs": [
+        "荀攸劝曹操别退兵，郭嘉又献上一计。曹军退到高处，掘开沂水、泗水的河堤，引水淹下邳。只剩东门没被淹。吕布却说：“我有赤兔马，过水跟走平地一样，怕什么！”",
+        "一天，吕布照镜子，发现自己喝酒喝得瘦了，便下令全城禁酒。偏巧侯成追回十五匹失马，酿了酒想跟大家庆贺。他不敢先喝，捧了五瓶来见吕布。",
+        "吕布竟怀疑他们图谋造反。宋宪、魏续苦苦求情，侯成还是挨了五十下打。三人决意投靠曹操。当天夜里，魏续打开东门，放侯成骑着偷来的赤兔马出了城。"
+      ],
+      "words": [
+        {
+          "term": "河堤",
+          "meaning": "沿河用土石筑起、用来挡水的长墙。"
+        },
+        {
+          "term": "禁酒",
+          "meaning": "下令不许人喝酒。"
+        },
+        {
+          "term": "酿",
+          "meaning": "让粮食或果子等发酵，做成酒。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-07.webp",
+        "alt": "儿童绘本插画，侯成骑着赤兔马离城，魏续在城门前接应。",
+        "caption": "第7幕 · 涨水之后又丢马 · 据小说创作",
+        "characters": [
+          "hou-cheng",
+          "wei-xu"
+        ]
+      },
+      "question": "故事里，吕布觉得最可靠的是哪两样东西？后来怎样了？",
+      "insight": "先有泗水护城，曹军却把河水引来淹城。吕布又说赤兔马能过水，偏偏这匹马也被侯成带走了。两回他都没想到，自己倚仗的东西也会落到对手手里。"
+    },
+    {
+      "section": 8,
+      "title": "白门楼上不回头",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "lv-bu",
+        "song-xian",
+        "wei-xu",
+        "cao-cao",
+        "chen-gong",
+        "gao-shun",
+        "zhang-liao",
+        "xu-huang"
+      ],
+      "paragraphs": [
+        "曹军望见约好的白旗，猛攻到正午。吕布累得在门楼上睡着了。宋宪偷走画戟，和魏续捆住吕布。城下还不相信，宋宪干脆把画戟扔下城去，打开了城门。",
+        "高顺、张辽被水围住，陈宫也被徐晃捉住。曹操命人退水安民，在白门楼上问话。高顺一言不发，曹操下令处死了他。",
+        "“公台，别来无恙？”曹操叫着陈宫的字。陈宫说自己当初嫌曹操心术不正才离开他，如今只恨吕布不听劝。",
+        "陈宫大步走下楼去。曹操流着泪，吩咐人送陈宫一家到许都，好好照顾。陈宫听见了，始终没回头，从容赴死。"
+      ],
+      "words": [
+        {
+          "term": "安民",
+          "meaning": "安顿百姓，让大家恢复平常的生活。"
+        },
+        {
+          "term": "字",
+          "meaning": "古人除了名以外常另取一个称呼，陈宫的字是公台。"
+        },
+        {
+          "term": "别来无恙",
+          "meaning": "分别以后一直平安吗，常用来问候老朋友。"
+        },
+        {
+          "term": "心术",
+          "meaning": "一个人内心的想法和打算。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-08.webp",
+        "alt": "儿童绘本插画，白门楼前，曹操望着离去的陈宫，眼里含着泪。",
+        "caption": "第8幕 · 白门楼上不回头 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "chen-gong"
+        ]
+      },
+      "question": "曹操问陈宫“别来无恙”，为什么这句问候放在这里格外让人难过？",
+      "insight": "“公台”是叫老相识的口气，陈宫眼下却是被俘的人。曹操还惦记他的家人，陈宫仍不肯改变当年离开曹操的决定。"
+    },
+    {
+      "section": 9,
+      "title": "楼上还有一个人",
+      "originalSections": [
+        6
+      ],
+      "characters": [
+        "lv-bu",
+        "cao-cao",
+        "liu-bei",
+        "zhang-liao"
+      ],
+      "paragraphs": [
+        "曹操送陈宫下楼，吕布求刘备替他说句话。刘备点点头。等曹操回来，吕布忙说：“您做主将，我当副手，天下还难平定吗？”",
+        "曹操回头问刘备。刘备只说：“您忘了丁原和董卓的事吗？”两人都曾重用吕布，后来都死在他手里。吕布气得回头喊：“你忘了我在辕门射戟救你吗？”曹操下令处死了吕布。",
+        "张辽被押上来。曹操觉得他面熟。张辽说：“濮阳城里见过，忘了吗？可惜当年那场火没能烧死你！”",
+        "曹操大怒，拔剑就要动手。忽然，一人拉住他的胳膊，一人跪到他面前：“丞相且慢！”"
+      ],
+      "words": [
+        {
+          "term": "副手",
+          "meaning": "帮助主将做事的人。"
+        },
+        {
+          "term": "辕门",
+          "meaning": "军营的大门。"
+        },
+        {
+          "term": "面熟",
+          "meaning": "看着像是以前见过。"
+        },
+        {
+          "term": "丞相",
+          "meaning": "古代辅佐皇帝处理国家大事的高级官员。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/019/scene-09.webp",
+        "alt": "儿童绘本插画，被俘的吕布求情，曹操转身听刘备的意见。",
+        "caption": "第9幕 · 楼上还有一个人 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "cao-cao",
+          "liu-bei"
+        ]
+      },
+      "question": "刘备和吕布都在提醒别人别忘了过去，他们各挑了哪一件事来说？",
+      "insight": "刘备提醒曹操，吕布曾经怎样对待旧主。吕布提醒刘备，自己曾经怎样救过他。这两件事在前文都写过，一段让人提防，一段叫人念恩。"
+    }
+  ],
+  "pinyin": {
+    "下邳城曹操鏖兵 白门楼吕布殒命": "xià pī chéng cáo cāo áo bīng bái mén lóu lǚ bù yǔn mìng",
+    "兄弟在小沛走散": "xiōng dì zài xiǎo pèi zǒu sàn",
+    "高顺和张辽去打关羽的营寨，吕布自己去打张飞。刘备正要分兵接应，吕布又派人从背后攻来。关羽、张飞的队伍全被冲散了。": "gāo shùn hé zhāng liáo qù dǎ guān yǔ de yíng zhài lǚ bù zì jǐ qù dǎ zhāng fēi liú bèi zhèng yào fēn bīng jiē yìng lǚ bù yòu pài rén cóng bèi hòu gōng lái guān yǔ zhāng fēi de duì wu quán bèi chōng sàn le",
+    "“快放吊桥！”刘备带着几十个骑兵跑回小沛。吕布追得太紧，城头的弓箭手怕误伤刘备，不敢放箭。吊桥一落，吕布也冲进来了！": "kuài fàng diào qiáo liú bèi dài zhe jǐ shí gè qí bīng pǎo huí xiǎo pèi lǚ bù zhuī de tài jǐn chéng tóu de gōng jiàn shǒu pà wù shāng liú bèi bù gǎn fàng jiàn diào qiáo yī luò lǚ bù yě chōng jìn lái le",
+    "刘备连家门都来不及进，独自骑马逃出西门。糜竺迎住吕布，求他放过刘备的家人。吕布念着旧交，答应让糜竺带他们去徐州安顿。": "liú bèi lián jiā mén dōu lái bu jí jìn dú zì qí mǎ táo chū xī mén mí zhú yíng zhù lǚ bù qiú tā fàng guò liú bèi de jiā rén lǚ bù niàn zhe jiù jiāo dā ying ràng mí zhú dài tā men qù xú zhōu ān dùn",
+    "孙乾追上刘备时，刘备还不知道两个弟弟是死是活。关羽、张飞各自收拢了些人马，都进了山。": "sūn qián zhuī shàng liú bèi shí liú bèi hái bù zhī dào liǎng gè dì di shì sǐ shì huó guān yǔ zhāng fēi gè zì shōu lǒng le xiē rén mǎ dōu jìn le shān",
+    "吊桥": "diào qiáo",
+    "能用绳索或铁链拉起来的桥，拉起就能拦住过河的人。": "néng yòng shéng suǒ huò tiě liàn lā qǐ lái de qiáo lā qǐ jiù néng lán zhù guò hé de rén",
+    "误伤": "wù shāng",
+    "本想对付敌人，却不小心伤了别人。": "běn xiǎng duì fù dí rén què bù xiǎo xīn shāng le bié rén",
+    "旧交": "jiù jiāo",
+    "过去的交情，也可以指老朋友。": "guò qù de jiāo qíng yě kě yǐ zhǐ lǎo péng you",
+    "吊桥原是用来保护城门的，怎么反倒让吕布进了城？": "diào qiáo yuán shì yòng lái bǎo hù chéng mén de zěn me fǎn dào ràng lǚ bù jìn le chéng",
+    "桥能挡住人，却分不清敌我。放下得早，吕布就能跟着冲进来。要是一直不放，连刘备也会被拦在城外。": "qiáo néng dǎng zhù rén què fēn bù qīng dí wǒ fàng xià de zǎo lǚ bù jiù néng gēn zhe chōng jìn lái yào shì yī zhí bù fàng lián liú bèi yě huì bèi lán zài chéng wài",
+    "路上遇到曹操": "lù shàng yù dào cáo cāo",
+    "刘备和孙乾沿小路往许都走，路上断了粮。村里人一听来的是刘备，争着拿出吃的。有一晚，他们在猎户刘安家投宿。刘安没找到野味，为了招待客人，竟害死了自己的妻子。": "liú bèi hé sūn qián yán xiǎo lù wǎng xǔ dū zǒu lù shàng duàn le liáng cūn lǐ rén yī tīng lái de shì liú bèi zhēng zhe ná chū chī de yǒu yī wǎn tā men zài liè hù liú ān jiā tóu sù liú ān méi zhǎo dào yě wèi wèi le zhāo dài kè rén jìng hài sǐ le zì jǐ de qī zi",
+    "刘备第二天才知道这件事。他难过得流着泪上了马。出了梁城，前面尘土遮天，曹操的大军到了。": "liú bèi dì èr tiān cái zhī dào zhè jiàn shì tā nán guò de liú zhe lèi shàng le mǎ chū le liáng chéng qián miàn chén tǔ zhē tiān cáo cāo de dà jūn dào le",
+    "听说刘备丢了小沛，又和兄弟、家人失散，曹操也落了泪。听到刘安的事，他竟还派孙乾送去赏金。": "tīng shuō liú bèi diū le xiǎo pèi yòu hé xiōng dì jiā rén shī sàn cáo cāo yě luò le lèi tīng dào liú ān de shì tā jìng hái pài sūn qián sòng qù shǎng jīn",
+    "到了济北，曹操看望了受伤的夏侯惇，让他先回许都休养，又派曹仁去夺小沛，自己和刘备带兵去找吕布。": "dào le jǐ běi cáo cāo kàn wàng le shòu shāng de xià hóu dūn ràng tā xiān huí xǔ dū xiū yǎng yòu pài cáo rén qù duó xiǎo pèi zì jǐ hé liú bèi dài bīng qù zhǎo lǚ bù",
+    "猎户": "liè hù",
+    "这里指以打猎为生的人。": "zhè lǐ zhǐ yǐ dǎ liè wéi shēng de rén",
+    "投宿": "tóu sù",
+    "在赶路途中找个地方借住一晚。": "zài gǎn lù tú zhōng zhǎo gè dì fāng jiè zhù yī wǎn",
+    "野味": "yě wèi",
+    "这里指猎人在野外猎取的禽兽。": "zhè lǐ zhǐ liè rén zài yě wài liè qǔ de qín shòu",
+    "村民送饭和刘安待客，为什么不能放在一起称赞？": "cūn mín sòng fàn hé liú ān dài kè wèi shén me bù néng fàng zài yī qǐ chēng zàn",
+    "村民拿出自己的食物帮助行路的人。刘安却伤害了妻子。小说写曹操给了赏金，我们仍然可以追问，谁有权为了招待客人夺走另一个人的生命？": "cūn mín ná chū zì jǐ de shí wù bāng zhù xíng lù de rén liú ān què shāng hài le qī zi xiǎo shuō xiě cáo cāo gěi le shǎng jīn wǒ men réng rán kě yǐ zhuī wèn shéi yǒu quán wèi le zhāo dài kè rén duó zǒu lìng yī gè rén de shēng mìng",
+    "黑夜里弄错了敌人": "hēi yè lǐ nòng cuò le dí rén",
+    "曹操的大军逼近萧关。陈登悄悄嘱咐父亲陈珪，吕布若是败回来，千万别放他进徐州。转过身，他却劝吕布把钱粮移往下邳，留条退路。吕布连家人也一起送走了。": "cáo cāo de dà jūn bī jìn xiāo guān chén dēng qiāo qiāo zhǔ fu fù qin chén guī lǚ bù ruò shì bài huí lái qiān wàn bié fàng tā jìn xú zhōu zhuǎn guò shēn tā què quàn lǚ bù bǎ qián liáng yí wǎng xià pī liú tiáo tuì lù lǚ bù lián jiā rén yě yī qǐ sòng zǒu le",
+    "陈登抢先赶到萧关，趁夜写了三封信，拴在箭上，射向关外的曹军。第二天，他回来告诉吕布，有人想献关，得赶快去救。吕布和他约好，看见火光就进兵。": "chén dēng qiǎng xiān gǎn dào xiāo guān chèn yè xiě le sān fēng xìn shuān zài jiàn shàng shè xiàng guān wài de cáo jūn dì èr tiān tā huí lái gào su lǚ bù yǒu rén xiǎng xiàn guān děi gǎn kuài qù jiù lǚ bù hé tā yuē hǎo kàn jiàn huǒ guāng jiù jìn bīng",
+    "陈登又跑去吓唬守关的陈宫：“曹军抄小路进来了，快回徐州！”陈宫刚撤，关上就起了火。吕布冲上来，黑暗里竟跟陈宫的兵打成一团。曹军也趁机攻了过来。": "chén dēng yòu pǎo qù xià hu shǒu guān de chén gōng cáo jūn chāo xiǎo lù jìn lái le kuài huí xú zhōu chén gōng gāng chè guān shàng jiù qǐ le huǒ lǚ bù chōng shàng lái hēi àn lǐ jìng gēn chén gōng de bīng dǎ chéng yī tuán cáo jūn yě chèn jī gōng le guò lái",
+    "退路": "tuì lù",
+    "遇到危险时可以退到安全地方去的路。": "yù dào wēi xiǎn shí kě yǐ tuì dào ān quán dì fāng qù de lù",
+    "献关": "xiàn guān",
+    "把自己守卫的关口交给对方。": "bǎ zì jǐ shǒu wèi de guān kǒu jiāo gěi duì fāng",
+    "抄小路": "chāo xiǎo lù",
+    "舍开大路，走较近或不容易被发现的小路。": "shě kāi dà lù zǒu jiào jìn huò bù róng yì bèi fā xiàn de xiǎo lù",
+    "把吕布和陈宫各自听到的消息拼起来，谁要往萧关去，谁要从萧关走？": "bǎ lǚ bù hé chén gōng gè zì tīng dào de xiāo xi pīn qǐ lái shéi yào wǎng xiāo guān qù shéi yào cóng xiāo guān zǒu",
+    "吕布以为关里有人要投敌，急着来救。陈宫以为曹军已进了关，急着回徐州。陈登一点火，两支往相反方向走的队伍就在黑夜里撞上了。": "lǚ bù yǐ wéi guān lǐ yǒu rén yào tóu dí jí zhe lái jiù chén gōng yǐ wéi cáo jūn yǐ jìn le guān jí zhe huí xú zhōu chén dēng yī diǎn huǒ liǎng zhī wǎng xiāng fǎn fāng xiàng zǒu de duì wu jiù zài hēi yè lǐ zhuàng shàng le",
+    "谁也不肯给吕布开门": "shéi yě bù kěn gěi lǚ bù kāi mén",
+    "天亮才看清，打的是自己人！吕布和陈宫赶回徐州，糜竺在城头喊：“这座城原是你从我家主公手里夺去的，不能再让你进来！”": "tiān liàng cái kàn qīng dǎ de shì zì jǐ rén lǚ bù hé chén gōng gǎn huí xú zhōu mí zhú zài chéng tóu hǎn zhè zuò chéng yuán shì nǐ cóng wǒ jiā zhǔ gōng shǒu lǐ duó qù de bù néng zài ràng nǐ jìn lái",
+    "两人转去小沛，半路遇到守城的高顺和张辽。原来陈登谎称吕布被围，把他们骗了出来。小沛已被曹仁占了，陈登就站在城头。": "liǎng rén zhuǎn qù xiǎo pèi bàn lù yù dào shǒu chéng de gāo shùn hé zhāng liáo yuán lái chén dēng huǎng chēng lǚ bù bèi wéi bǎ tā men piàn le chū lái xiǎo pèi yǐ bèi cáo rén zhàn le chén dēng jiù zhàn zài chéng tóu",
+    "背后张飞杀到，曹操也来了。吕布朝东逃，前面又有个横刀挡路的人：“关云长在此！”吕布冲出一条路，直奔下邳。": "bèi hòu zhāng fēi shā dào cáo cāo yě lái le lǚ bù cháo dōng táo qián miàn yòu yǒu gè héng dāo dǎng lù de rén guān yún cháng zài cǐ lǚ bù chōng chū yī tiáo lù zhí bèn xià pī",
+    "关羽、张飞迎面相逢，说起各自的遭遇，眼泪直流。两人一起去见刘备。回到徐州，糜竺又带来好消息：家里人都平安。": "guān yǔ zhāng fēi yíng miàn xiāng féng shuō qǐ gè zì de zāo yù yǎn lèi zhí liú liǎng rén yī qǐ qù jiàn liú bèi huí dào xú zhōu mí zhú yòu dài lái hǎo xiāo xi jiā lǐ rén dōu píng ān",
+    "主公": "zhǔ gōng",
+    "古代部下对自己所跟随的首领的尊称。": "gǔ dài bù xià duì zì jǐ suǒ gēn suí de shǒu lǐng de zūn chēng",
+    "谎称": "huǎng chēng",
+    "故意编出不真实的话来骗人。": "gù yì biān chū bù zhēn shí de huà lái piàn rén",
+    "相逢": "xiāng féng",
+    "彼此遇见。": "bǐ cǐ yù jiàn",
+    "高顺和张辽本想救吕布，为什么离开小沛反倒害了他？": "gāo shùn hé zhāng liáo běn xiǎng jiù lǚ bù wèi shén me lí kāi xiǎo pèi fǎn dào hài le tā",
+    "他们一出城，曹仁就有机会夺下小沛。等吕布真的需要一座城落脚时，城门已经掌握在曹军手里了。": "tā men yī chū chéng cáo rén jiù yǒu jī huì duó xià xiǎo pèi děng lǚ bù zhēn de xū yào yī zuò chéng luò jiǎo shí chéng mén yǐ jīng zhǎng wò zài cáo jūn shǒu lǐ le",
+    "一直等下去行吗": "yī zhí děng xià qù xíng ma",
+    "下邳城里粮食足，城外还有泗水挡着。曹军刚到，陈宫劝吕布趁他们没扎好营赶快出击。吕布却想，自己才打了几场败仗，还是等他们来攻吧。": "xià pī chéng lǐ liáng shi zú chéng wài hái yǒu sì shuǐ dǎng zhe cáo jūn gāng dào chén gōng quàn lǚ bù chèn tā men méi zhā hǎo yíng gǎn kuài chū jī lǚ bù què xiǎng zì jǐ cái dǎ le jǐ cháng bài zhàng hái shì děng tā men lái gōng ba",
+    "等曹操扎稳了营，陈宫又说：“我守城，您在城外扎营。曹操打哪边，另一边就从背后打他！”吕布正叫人备好冬衣，严夫人却问：“你走了，城里有变，谁来护着我们？”": "děng cáo cāo zhā wěn le yíng chén gōng yòu shuō wǒ shǒu chéng nín zài chéng wài zhā yíng cáo cāo dǎ nǎ biān lìng yī biān jiù cóng bèi hòu dǎ tā lǚ bù zhèng jiào rén bèi hǎo dōng yī yán fū rén què wèn nǐ zǒu le chéng lǐ yǒu biàn shéi lái hù zhe wǒ men",
+    "吕布犹豫了三天。陈宫再劝他去截曹军的粮道。严夫人哭着提起当年在长安被丢下的事，貂蝉也劝他别去。吕布终于决定留在城里，派人去找袁术重提亲事，请他救援。": "lǚ bù yóu yù le sān tiān chén gōng zài quàn tā qù jié cáo jūn de liáng dào yán fū rén kū zhe tí qǐ dāng nián zài cháng ān bèi diū xià de shì diāo chán yě quàn tā bié qù lǚ bù zhōng yú jué dìng liú zài chéng lǐ pài rén qù zhǎo yuán shù chóng tí qīn shì qǐng tā jiù yuán",
+    "出击": "chū jī",
+    "主动出兵去攻打对手。": "zhǔ dòng chū bīng qù gōng dǎ duì shǒu",
+    "犹豫": "yóu yù",
+    "心里拿不定主意。": "xīn lǐ ná bù dìng zhǔ yi",
+    "粮道": "liáng dào",
+    "运送粮食的道路。": "yùn sòng liáng shi de dào lù",
+    "陈宫要吕布出城，严夫人要吕布留下，两个人担心的事各是什么？": "chén gōng yào lǚ bù chū chéng yán fū rén yào lǚ bù liú xià liǎng gè rén dān xīn de shì gè shì shén me",
+    "陈宫怕曹军扎稳营寨，把城围死，到时想出去也难。严夫人曾在长安和吕布失散，怕自己再被留下。吕布得同时面对守城和护家的难处。": "chén gōng pà cáo jūn zhā wěn yíng zhài bǎ chéng wéi sǐ dào shí xiǎng chū qù yě nán yán fū rén céng zài cháng ān hé lǚ bù shī sàn pà zì jǐ zài bèi liú xià lǚ bù děi tóng shí miàn duì shǒu chéng hé hù jiā de nán chu",
+    "背着女儿也走不出去": "bēi zhe nǚ ér yě zǒu bù chū qù",
+    "袁术还记得吕布上次悔婚的事，一口咬定：“先送女儿来，我再发兵。”使者回去时，护送他们的郝萌被张飞捉住。曹操得知送亲的打算，命令各营严加防守。": "yuán shù hái jì de lǚ bù shàng cì huǐ hūn de shì yī kǒu yǎo dìng xiān sòng nǚ ér lái wǒ zài fā bīng shǐ zhě huí qù shí hù sòng tā men de hǎo méng bèi zhāng fēi zhuō zhù cáo cāo dé zhī sòng qīn de dǎ suan mìng lìng gè yíng yán jiā fáng shǒu",
+    "夜里，吕布用厚厚的丝绵裹住女儿，外面再包上铠甲，牢牢背在身上。他提戟上马，带着张辽、高顺冲出城门。": "yè lǐ lǚ bù yòng hòu hòu de sī mián guǒ zhù nǚ ér wài miàn zài bāo shàng kǎi jiǎ láo láo bēi zài shēn shàng tā tí jǐ shàng mǎ dài zhe zhāng liáo gāo shùn chōng chū chéng mén",
+    "眼看就到刘备营前，一声鼓响，关羽、张飞拦住了去路。刘备也带人赶来。吕布再勇猛，背上还有女儿，怕她受伤，到底没敢硬闯，只得退回城里。": "yǎn kàn jiù dào liú bèi yíng qián yī shēng gǔ xiǎng guān yǔ zhāng fēi lán zhù le qù lù liú bèi yě dài rén gǎn lái lǚ bù zài yǒng měng bèi shàng hái yǒu nǚ ér pà tā shòu shāng dào dǐ méi gǎn yìng chuǎng zhǐ dé tuì huí chéng lǐ",
+    "围城已有两个月，曹操也犯了难，想先退兵回许都。": "wéi chéng yǐ yǒu liǎng gè yuè cáo cāo yě fàn le nán xiǎng xiān tuì bīng huí xǔ dū",
+    "悔婚": "huǐ hūn",
+    "先前说好了婚事，后来又反悔。": "xiān qián shuō hǎo le hūn shì hòu lái yòu fǎn huǐ",
+    "丝绵": "sī mián",
+    "用蚕茧里的丝制成的柔软材料，能保暖。": "yòng cán jiǎn lǐ de sī zhì chéng de róu ruǎn cái liào néng bǎo nuǎn",
+    "硬闯": "yìng chuǎng",
+    "不顾有人阻拦，强行往前冲。": "bù gù yǒu rén zǔ lán qiáng xíng wǎng qián chōng",
+    "吕布护送女儿出城之前，曹操是怎样知道他要走哪条路的？": "lǚ bù hù sòng nǚ ér chū chéng zhī qián cáo cāo shì zěn yàng zhī dào tā yào zǒu nǎ tiáo lù de",
+    "送信的人回来时，张飞在通往淮南的路上捉住了郝萌。郝萌把求救、许婚的事告诉了曹操。路还没走，消息已经先到了。": "sòng xìn de rén huí lái shí zhāng fēi zài tōng wǎng huái nán de lù shàng zhuō zhù le hǎo méng hǎo méng bǎ qiú jiù xǔ hūn de shì gào su le cáo cāo lù hái méi zǒu xiāo xi yǐ jīng xiān dào le",
+    "涨水之后又丢马": "zhǎng shuǐ zhī hòu yòu diū mǎ",
+    "荀攸劝曹操别退兵，郭嘉又献上一计。曹军退到高处，掘开沂水、泗水的河堤，引水淹下邳。只剩东门没被淹。吕布却说：“我有赤兔马，过水跟走平地一样，怕什么！”": "xún yōu quàn cáo cāo bié tuì bīng guō jiā yòu xiàn shàng yī jì cáo jūn tuì dào gāo chù jué kāi yí shuǐ sì shuǐ de hé dī yǐn shuǐ yān xià pī zhǐ shèng dōng mén méi bèi yān lǚ bù què shuō wǒ yǒu chì tù mǎ guò shuǐ gēn zǒu píng dì yī yàng pà shén me",
+    "一天，吕布照镜子，发现自己喝酒喝得瘦了，便下令全城禁酒。偏巧侯成追回十五匹失马，酿了酒想跟大家庆贺。他不敢先喝，捧了五瓶来见吕布。": "yī tiān lǚ bù zhào jìng zi fā xiàn zì jǐ hē jiǔ hē de shòu le biàn xià lìng quán chéng jìn jiǔ piān qiǎo hóu chéng zhuī huí shí wǔ pǐ shī mǎ niàng le jiǔ xiǎng gēn dà jiā qìng hè tā bù gǎn xiān hē pěng le wǔ píng lái jiàn lǚ bù",
+    "吕布竟怀疑他们图谋造反。宋宪、魏续苦苦求情，侯成还是挨了五十下打。三人决意投靠曹操。当天夜里，魏续打开东门，放侯成骑着偷来的赤兔马出了城。": "lǚ bù jìng huái yí tā men tú móu zào fǎn sòng xiàn wèi xù kǔ kǔ qiú qíng hóu chéng hái shì ái le wǔ shí xià dǎ sān rén jué yì tóu kào cáo cāo dàng tiān yè lǐ wèi xù dǎ kāi dōng mén fàng hóu chéng qí zhe tōu lái de chì tù mǎ chū le chéng",
+    "河堤": "hé dī",
+    "沿河用土石筑起、用来挡水的长墙。": "yán hé yòng tǔ shí zhù qǐ yòng lái dǎng shuǐ de cháng qiáng",
+    "禁酒": "jìn jiǔ",
+    "下令不许人喝酒。": "xià lìng bù xǔ rén hē jiǔ",
+    "酿": "niàng",
+    "让粮食或果子等发酵，做成酒。": "ràng liáng shi huò guǒ zi děng fā jiào zuò chéng jiǔ",
+    "故事里，吕布觉得最可靠的是哪两样东西？后来怎样了？": "gù shì lǐ lǚ bù jué de zuì kě kào de shì nǎ liǎng yàng dōng xi hòu lái zěn yàng le",
+    "先有泗水护城，曹军却把河水引来淹城。吕布又说赤兔马能过水，偏偏这匹马也被侯成带走了。两回他都没想到，自己倚仗的东西也会落到对手手里。": "xiān yǒu sì shuǐ hù chéng cáo jūn què bǎ hé shuǐ yǐn lái yān chéng lǚ bù yòu shuō chì tù mǎ néng guò shuǐ piān piān zhè pǐ mǎ yě bèi hóu chéng dài zǒu le liǎng huí tā dōu méi xiǎng dào zì jǐ yǐ zhàng de dōng xi yě huì luò dào duì shǒu shǒu lǐ",
+    "白门楼上不回头": "bái mén lóu shàng bù huí tóu",
+    "曹军望见约好的白旗，猛攻到正午。吕布累得在门楼上睡着了。宋宪偷走画戟，和魏续捆住吕布。城下还不相信，宋宪干脆把画戟扔下城去，打开了城门。": "cáo jūn wàng jiàn yuē hǎo de bái qí měng gōng dào zhèng wǔ lǚ bù lèi de zài mén lóu shàng shuì zháo le sòng xiàn tōu zǒu huà jǐ hé wèi xù kǔn zhù lǚ bù chéng xià hái bù xiāng xìn sòng xiàn gān cuì bǎ huà jǐ rēng xià chéng qù dǎ kāi le chéng mén",
+    "高顺、张辽被水围住，陈宫也被徐晃捉住。曹操命人退水安民，在白门楼上问话。高顺一言不发，曹操下令处死了他。": "gāo shùn zhāng liáo bèi shuǐ wéi zhù chén gōng yě bèi xú huàng zhuō zhù cáo cāo mìng rén tuì shuǐ ān mín zài bái mén lóu shàng wèn huà gāo shùn yī yán bù fā cáo cāo xià lìng chǔ sǐ le tā",
+    "“公台，别来无恙？”曹操叫着陈宫的字。陈宫说自己当初嫌曹操心术不正才离开他，如今只恨吕布不听劝。": "gōng tái bié lái wú yàng cáo cāo jiào zhe chén gōng de zì chén gōng shuō zì jǐ dāng chū xián cáo cāo xīn shù bù zhèng cái lí kāi tā rú jīn zhǐ hèn lǚ bù bù tīng quàn",
+    "陈宫大步走下楼去。曹操流着泪，吩咐人送陈宫一家到许都，好好照顾。陈宫听见了，始终没回头，从容赴死。": "chén gōng dà bù zǒu xià lóu qù cáo cāo liú zhe lèi fēn fu rén sòng chén gōng yī jiā dào xǔ dū hǎo hǎo zhào gù chén gōng tīng jiàn le shǐ zhōng méi huí tóu cóng róng fù sǐ",
+    "安民": "ān mín",
+    "安顿百姓，让大家恢复平常的生活。": "ān dùn bǎi xìng ràng dà jiā huī fù píng cháng de shēng huó",
+    "字": "zì",
+    "古人除了名以外常另取一个称呼，陈宫的字是公台。": "gǔ rén chú le míng yǐ wài cháng lìng qǔ yī gè chēng hu chén gōng de zì shì gōng tái",
+    "别来无恙": "bié lái wú yàng",
+    "分别以后一直平安吗，常用来问候老朋友。": "fēn bié yǐ hòu yī zhí píng ān ma cháng yòng lái wèn hòu lǎo péng you",
+    "心术": "xīn shù",
+    "一个人内心的想法和打算。": "yī gè rén nèi xīn de xiǎng fǎ hé dǎ suan",
+    "曹操问陈宫“别来无恙”，为什么这句问候放在这里格外让人难过？": "cáo cāo wèn chén gōng bié lái wú yàng wèi shén me zhè jù wèn hòu fàng zài zhè lǐ gé wài ràng rén nán guò",
+    "“公台”是叫老相识的口气，陈宫眼下却是被俘的人。曹操还惦记他的家人，陈宫仍不肯改变当年离开曹操的决定。": "gōng tái shì jiào lǎo xiāng shi de kǒu qì chén gōng yǎn xià què shì bèi fú de rén cáo cāo hái diàn jì tā de jiā rén chén gōng réng bù kěn gǎi biàn dāng nián lí kāi cáo cāo de jué dìng",
+    "楼上还有一个人": "lóu shàng hái yǒu yī gè rén",
+    "曹操送陈宫下楼，吕布求刘备替他说句话。刘备点点头。等曹操回来，吕布忙说：“您做主将，我当副手，天下还难平定吗？”": "cáo cāo sòng chén gōng xià lóu lǚ bù qiú liú bèi tì tā shuō jù huà liú bèi diǎn diǎn tóu děng cáo cāo huí lái lǚ bù máng shuō nín zuò zhǔ jiàng wǒ dāng fù shǒu tiān xià hái nán píng dìng ma",
+    "曹操回头问刘备。刘备只说：“您忘了丁原和董卓的事吗？”两人都曾重用吕布，后来都死在他手里。吕布气得回头喊：“你忘了我在辕门射戟救你吗？”曹操下令处死了吕布。": "cáo cāo huí tóu wèn liú bèi liú bèi zhǐ shuō nín wàng le dīng yuán hé dǒng zhuó de shì ma liǎng rén dōu céng zhòng yòng lǚ bù hòu lái dōu sǐ zài tā shǒu lǐ lǚ bù qì de huí tóu hǎn nǐ wàng le wǒ zài yuán mén shè jǐ jiù nǐ ma cáo cāo xià lìng chǔ sǐ le lǚ bù",
+    "张辽被押上来。曹操觉得他面熟。张辽说：“濮阳城里见过，忘了吗？可惜当年那场火没能烧死你！”": "zhāng liáo bèi yā shàng lái cáo cāo jué de tā miàn shú zhāng liáo shuō pú yáng chéng lǐ jiàn guò wàng le ma kě xī dāng nián nà cháng huǒ méi néng shāo sǐ nǐ",
+    "曹操大怒，拔剑就要动手。忽然，一人拉住他的胳膊，一人跪到他面前：“丞相且慢！”": "cáo cāo dà nù bá jiàn jiù yào dòng shǒu hū rán yī rén lā zhù tā de gē bo yī rén guì dào tā miàn qián chéng xiàng qiě màn",
+    "副手": "fù shǒu",
+    "帮助主将做事的人。": "bāng zhù zhǔ jiàng zuò shì de rén",
+    "辕门": "yuán mén",
+    "军营的大门。": "jūn yíng de dà mén",
+    "面熟": "miàn shú",
+    "看着像是以前见过。": "kàn zhe xiàng shì yǐ qián jiàn guò",
+    "丞相": "chéng xiàng",
+    "古代辅佐皇帝处理国家大事的高级官员。": "gǔ dài fǔ zuǒ huáng dì chǔ lǐ guó jiā dà shì de gāo jí guān yuán",
+    "刘备和吕布都在提醒别人别忘了过去，他们各挑了哪一件事来说？": "liú bèi hé lǚ bù dōu zài tí xǐng bié rén bié wàng le guò qù tā men gè tiāo le nǎ yī jiàn shì lái shuō",
+    "刘备提醒曹操，吕布曾经怎样对待旧主。吕布提醒刘备，自己曾经怎样救过他。这两件事在前文都写过，一段让人提防，一段叫人念恩。": "liú bèi tí xǐng cáo cāo lǚ bù céng jīng zěn yàng duì dài jiù zhǔ lǚ bù tí xǐng liú bèi zì jǐ céng jīng zěn yàng jiù guò tā zhè liǎng jiàn shì zài qián wén dōu xiě guò yī duàn ràng rén dī fáng yī duàn jiào rén niàn ēn"
+  }
+}

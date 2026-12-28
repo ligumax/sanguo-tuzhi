@@ -1,0 +1,521 @@
+{
+  "number": 12,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第12回改写。徐州交接与兖州争夺交替叙述，保留灾荒迫使双方停战，以及许褚为什么愿意留下。",
+  "characterNames": {
+    "xiahou-dun": "夏侯惇",
+    "cao-cao": "曹操",
+    "dian-wei": "典韦",
+    "lv-bu": "吕布",
+    "chen-gong": "陈宫",
+    "liu-ye": "刘晔",
+    "xiahou-yuan": "夏侯渊",
+    "guo-jia": "郭嘉",
+    "tao-qian": "陶谦",
+    "liu-bei": "刘备",
+    "mi-zhu": "糜竺",
+    "chen-deng": "陈登",
+    "sun-qian": "孙乾",
+    "guan-yu": "关羽",
+    "zhang-fei": "张飞",
+    "xun-yu": "荀彧",
+    "he-yi": "何仪",
+    "huang-shao": "黄劭",
+    "xu-chu": "许褚",
+    "tian-house": "田氏",
+    "gao-shun": "高顺"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "濮阳城头的白旗",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "xiahou-dun",
+        "cao-cao",
+        "dian-wei",
+        "lv-bu",
+        "chen-gong",
+        "liu-ye"
+      ],
+      "paragraphs": [
+        "正当吕布追上曹操，夏侯惇带兵赶到，拦住吕布。大雨倾盆，两军各自退走。曹操回到营里，重重奖赏了救他的典韦。",
+        "濮阳城里，陈宫替吕布想了个计策。城中有户姓田的大户人家，照着陈宫的主意，给曹操送去一封密信：“吕布已走，城里空虚。请赶快来，我们做内应。城头插一面写着‘义’字的白旗，便是暗号。”",
+        "曹操大喜。刘晔怕有圈套，劝他把兵分成三队，留两队在城外接应。曹操依计来到濮阳，西门角上，果然飘着那面白旗。"
+      ],
+      "words": [
+        {
+          "term": "大户人家",
+          "meaning": "这里指家里有钱、仆人也多的人家。"
+        },
+        {
+          "term": "密信",
+          "meaning": "只给约定的人看、内容要保密的信。"
+        },
+        {
+          "term": "内应",
+          "meaning": "从对方内部暗中帮忙的人。"
+        },
+        {
+          "term": "暗号",
+          "meaning": "事先约好的信号，旁人看见也不知道是什么意思。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/012/scene-01.webp",
+        "alt": "儿童绘本插画，陈宫在吕布耳边献计，案上放着密信和折起的白旗。",
+        "caption": "第1幕 · 濮阳城头的白旗 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "chen-gong"
+        ]
+      },
+      "question": "白旗上的“义”字和信里说的一模一样，为什么还不能放心进城？",
+      "insight": "送信和插旗的都是田家。白旗能证明田家做了约好的事，至于吕布是不是真走了，光看旗子可看不出来。"
+    },
+    {
+      "section": 2,
+      "title": "火光里认错人",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "cao-cao",
+        "lv-bu",
+        "dian-wei",
+        "xiahou-yuan"
+      ],
+      "paragraphs": [
+        "夜里，西门大开，吊桥放下。曹操抢先冲进城，一直跑到官府，路上竟没见一个人。“退兵！”话音刚落，四门火起，两边巷子里涌出伏兵。",
+        "典韦冲到桥边，没见曹操，又掉头回城去找。曹操正往北门逃，迎面撞见吕布，赶忙用手遮住脸。吕布追上来，用戟敲了敲他的头盔：“曹操在哪里？”",
+        "“前面骑黄马的就是！”吕布竟丢下曹操，追黄马去了。",
+        "曹操转向东门，遇到了典韦。一根烧着的木梁砸倒战马，曹操的手臂也烧伤了。典韦和赶来的夏侯渊一起把他救了出去。"
+      ],
+      "words": [
+        {
+          "term": "吊桥",
+          "meaning": "城门外跨过护城河的桥，可以拉起或放下。"
+        },
+        {
+          "term": "伏兵",
+          "meaning": "预先藏起来，等机会突然出击的士兵。"
+        },
+        {
+          "term": "木梁",
+          "meaning": "架在高处，用来撑住房顶等地方的长木头。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/012/scene-02.webp",
+        "alt": "儿童绘本插画，火光映着濮阳的屋檐，吕布追问曹操，曹操朝街角一指。",
+        "caption": "第2幕 · 火光里认错人 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "lv-bu"
+        ]
+      },
+      "question": "吕布的戟已经碰到曹操的头盔，曹操怎么反倒在这时逃脱了？",
+      "insight": "吕布这一问，露出了一个破绽。他还没认出眼前的人！曹操马上指了个容易辨认的目标，借着吕布追黄马的工夫转向东门。"
+    },
+    {
+      "section": 3,
+      "title": "假消息遇上真灾荒",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "guo-jia",
+        "lv-bu"
+      ],
+      "paragraphs": [
+        "曹操的手臂的确烧伤了。回营后，他却叫士兵挂孝，传出一条假消息，说他伤得太重，天没亮就死了。",
+        "吕布听说曹操死了，立刻带兵赶往马陵山。眼看就要到曹营，山里鼓声一响，四面冲出曹操预先埋伏的人马。吕布好不容易冲出去，退回濮阳，紧守城门，不再出战。",
+        "这年又闹起蝗灾。蝗虫成群飞过田野，把庄稼吃了个精光。粮价飞涨，百姓挨饿。曹军断了粮，退回鄄城。吕布也带兵去山阳找吃的。两边只好暂时停战。"
+      ],
+      "words": [
+        {
+          "term": "挂孝",
+          "meaning": "穿戴表示哀悼的衣物，表示家里或军中有人去世。"
+        },
+        {
+          "term": "蝗灾",
+          "meaning": "大群蝗虫吃掉庄稼，造成收成大减的灾害。"
+        },
+        {
+          "term": "断了粮",
+          "meaning": "储备的粮食吃完了，又没有新的粮食送来。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/012/scene-03.webp",
+        "alt": "儿童绘本插画，吕布勒住赤兔马，山坡上出现两队人马。",
+        "caption": "第3幕 · 假消息遇上真灾荒 · 据小说创作",
+        "characters": [
+          "lv-bu"
+        ]
+      },
+      "question": "马陵山这一仗曹操赢了，怎么最后他也得退兵？",
+      "insight": "战场上设下的埋伏能让吕布退走，却没法补回被蝗虫吃掉的庄稼。士兵每天都得吃饭，两军谁也躲不过这场粮荒。"
+    },
+    {
+      "section": 4,
+      "title": "陶谦的最后一次托付",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "tao-qian",
+        "liu-bei",
+        "mi-zhu",
+        "chen-deng",
+        "sun-qian",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "徐州的陶谦病重了。他把刘备从小沛请到床前，第三次托付徐州。刘备问：“您有两个儿子，为什么不交给他们？”",
+        "“他们都担不起这份重任。”陶谦推荐孙乾来帮刘备，又请糜竺好好辅佐他。刘备仍旧推辞。陶谦抬手指了指自己的心口，就去世了。",
+        "第二天，百姓挤到府门前，哭着恳求：“您要是不管徐州，我们哪能过上安稳日子！”关羽、张飞也一再相劝。刘备这才答应暂管徐州，请孙乾、糜竺、陈登帮忙，贴出告示安抚百姓，又为陶谦安排丧事。"
+      ],
+      "words": [
+        {
+          "term": "托付",
+          "meaning": "把重要的事情交给信得过的人。"
+        },
+        {
+          "term": "辅佐",
+          "meaning": "在身边出主意、办事情，帮助人治理一方。"
+        },
+        {
+          "term": "推辞",
+          "meaning": "别人请自己做一件事，自己表示不能接受。"
+        },
+        {
+          "term": "告示",
+          "meaning": "贴出来让大家知道的通知。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/012/scene-04.webp",
+        "alt": "儿童绘本插画，陶谦把徐州的官印交给刘备，糜竺在旁看着。",
+        "caption": "第4幕 · 陶谦的最后一次托付 · 据小说创作",
+        "characters": [
+          "tao-qian",
+          "liu-bei",
+          "mi-zhu"
+        ]
+      },
+      "question": "前两次让徐州，陶谦还能自己管事。这一次，府门外多了哪些人？",
+      "insight": "前两次刘备推辞后，还能回到小沛帮陶谦守城。这次陶谦已经去世，百姓亲自到府门前请他留下，徐州急需有人接手。"
+    },
+    {
+      "section": 5,
+      "title": "壮士挡住典韦",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "xun-yu",
+        "he-yi",
+        "huang-shao",
+        "dian-wei",
+        "xu-chu"
+      ],
+      "paragraphs": [
+        "军中缺粮，荀彧给曹操出了个主意：“汝南、颍川一带，黄巾军的何仪、黄劭抢了不少粮食。打败他们，能帮百姓除害，也能让军队吃上饭。”",
+        "曹军果然夺到了粮食，活捉了黄劭。何仪领着几百人逃到葛陂。山后冲出一位提大刀的壮士，只一个回合，就把何仪生擒了。",
+        "典韦一路追来，壮士说：“人都在我的寨子里。”典韦要他交人，他却把刀一举：“先赢了我这口刀！”",
+        "双戟对大刀，从早上打到中午，歇了一阵又打到黄昏。两匹马都跑累了，两个人还没分出胜负。"
+      ],
+      "words": [
+        {
+          "term": "颍川",
+          "meaning": "汉代的一个郡，在今天的河南一带。"
+        },
+        {
+          "term": "壮士",
+          "meaning": "勇敢有力的人。"
+        },
+        {
+          "term": "生擒",
+          "meaning": "活着捉住对手。"
+        },
+        {
+          "term": "寨子",
+          "meaning": "这里指四周建了围墙、能防守的住处。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/012/scene-05.webp",
+        "alt": "儿童绘本插画，典韦提戟，许褚持刀，两人在田野上对望。",
+        "caption": "第5幕 · 壮士挡住典韦 · 据小说创作",
+        "characters": [
+          "dian-wei",
+          "xu-chu"
+        ]
+      },
+      "question": "作者让这位壮士先碰上何仪，再碰上典韦，两个对手各衬出了他什么本事？",
+      "insight": "一个回合就擒住何仪，写出他出手有多快。和典韦从早打到晚还难分高下，又让人看见他的力气和耐力。"
+    },
+    {
+      "section": 6,
+      "title": "许褚有了新去处",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "dian-wei",
+        "xu-chu"
+      ],
+      "paragraphs": [
+        "曹操见了壮士，暗暗喜欢。他让典韦连着两天诈败。头一天，壮士追到曹军阵前，被弓箭挡了回去。第二天，他笑道：“手下败将，还敢来？”追着追着，连人带马掉进了陷坑。",
+        "士兵押他进帐，曹操却亲手替他解了绳子，拿衣服给他穿，请他坐下。",
+        "壮士名叫许褚。他说，有一回寨里缺粮，他拿耕牛换米。牛刚出寨又跑回来，他一手扯住一条牛尾巴，倒退着走了一百多步！对方吓得连牛都不敢要了。",
+        "许褚答应跟随曹操，带来几百名族人，还在夺回兖州时打了头阵。"
+      ],
+      "words": [
+        {
+          "term": "诈败",
+          "meaning": "明明还有力气打，却故意装作输了。"
+        },
+        {
+          "term": "陷坑",
+          "meaning": "挖在地上、让人不留神跌进去的坑。"
+        },
+        {
+          "term": "族人",
+          "meaning": "同一个家族里的人。"
+        },
+        {
+          "term": "打了头阵",
+          "meaning": "打仗时抢先出战。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/012/scene-06.webp",
+        "alt": "儿童绘本插画，曹操拿来干净衣裳，许褚向他拱手。",
+        "caption": "第6幕 · 许褚有了新去处 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "xu-chu"
+        ]
+      },
+      "question": "许褚为什么第二天一见典韦就笑了？这声笑和他落进陷坑有什么关系？",
+      "insight": "头一天典韦已经假装输给他，第二天又很快掉头就跑。许褚以为自己稳能取胜，只管向前追，没留心脚下早有人挖了坑。"
+    },
+    {
+      "section": 7,
+      "title": "吕布回不了城",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "lv-bu",
+        "chen-gong",
+        "cao-cao",
+        "xu-chu",
+        "dian-wei",
+        "tian-house"
+      ],
+      "paragraphs": [
+        "曹军到了濮阳。陈宫劝吕布等部下到齐再出战。吕布一声“我怕谁”，提戟就走。许褚迎上去，战了二十个回合，不分胜负。",
+        "曹操说：“一个人赢不了吕布。”典韦上前助战，左右又各来两员将领。六人围攻，吕布招架不住，拨马回城。谁知吊桥竟在眼前慢慢升起！",
+        "“开门！”吕布仰头大喊。城上回话的，正是上回挂白旗的田家人：“我们已经归顺曹将军了！”",
+        "吕布只得逃往定陶。陈宫赶紧从东门护送吕布一家出城。曹操进了濮阳，没再追究田家当初骗他的事。"
+      ],
+      "words": [
+        {
+          "term": "招架",
+          "meaning": "挡住对手的进攻。"
+        },
+        {
+          "term": "拨马",
+          "meaning": "掉转马头，改变方向。"
+        },
+        {
+          "term": "归顺",
+          "meaning": "这里指转而投靠曹操，听从他的命令。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/012/scene-07.webp",
+        "alt": "儿童绘本插画，吕布骑赤兔马在城下叫门，田家人从城头答话。",
+        "caption": "第7幕 · 吕布回不了城 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "tian-house"
+        ]
+      },
+      "question": "同一座城，同一家人，两次动吊桥。你还记得上回谁能进去，这回谁进不去吗？",
+      "insight": "上回田家放下吊桥，引曹操进城，好让吕布围住他。这回田家拉起吊桥，把吕布挡在城外。两次开关城门，帮的恰好是相反的两方。"
+    },
+    {
+      "section": 8,
+      "title": "树林里只有旗",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "cao-cao",
+        "lv-bu",
+        "chen-gong",
+        "gao-shun"
+      ],
+      "paragraphs": [
+        "曹操追到定陶，又退了四十里扎营。吕布出城赶来，远远看见曹营旁有片密林，怕有埋伏，就退了回去。曹操猜中了他的心思，让人在林子里多插些旗，把精兵藏到另一边的长堤后。",
+        "第二天，吕布见树梢露出一面面旗子，立刻派兵放火。火烧起来了，林子里竟没跑出一个人！",
+        "曹营里鼓声震天。吕布正拿不定主意，营后冲出一队人马。他纵马追去，长堤后的伏兵一下子全出来了。",
+        "吕布损失了大半人马，定陶也丢了。等他和陈宫等人会合，竟还想再跟曹操打一仗。"
+      ],
+      "words": [
+        {
+          "term": "精兵",
+          "meaning": "训练有素、善于作战的士兵。"
+        },
+        {
+          "term": "长堤",
+          "meaning": "沿着河岸等地方筑起的长土墙，用来挡水。"
+        },
+        {
+          "term": "纵马",
+          "meaning": "催马快跑。"
+        },
+        {
+          "term": "会合",
+          "meaning": "分散的人又聚到了一起。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/012/scene-08.webp",
+        "alt": "儿童绘本插画，吕布策马回望，只见林梢上旗子在飘。",
+        "caption": "第8幕 · 树林里只有旗 · 据小说创作",
+        "characters": [
+          "lv-bu"
+        ]
+      },
+      "question": "吕布第一天没看到旗子就退了，第二天看见那么多旗子，怎么反而敢进攻？",
+      "insight": "第一天他不知道伏兵在哪里。第二天看见旗子，他以为已经找到了藏兵之处，能用火攻。曹操偏偏在他最留心的地方，只留下了旗子。"
+    }
+  ],
+  "pinyin": {
+    "陶恭祖三让徐州 曹孟德大战吕布": "táo gōng zǔ sān ràng xú zhōu cáo mèng dé dà zhàn lǚ bù",
+    "濮阳城头的白旗": "pú yáng chéng tóu de bái qí",
+    "正当吕布追上曹操，夏侯惇带兵赶到，拦住吕布。大雨倾盆，两军各自退走。曹操回到营里，重重奖赏了救他的典韦。": "zhèng dāng lǚ bù zhuī shàng cáo cāo xià hóu dūn dài bīng gǎn dào lán zhù lǚ bù dà yǔ qīng pén liǎng jūn gè zì tuì zǒu cáo cāo huí dào yíng lǐ zhòng zhòng jiǎng shǎng le jiù tā de diǎn wéi",
+    "濮阳城里，陈宫替吕布想了个计策。城中有户姓田的大户人家，照着陈宫的主意，给曹操送去一封密信：“吕布已走，城里空虚。请赶快来，我们做内应。城头插一面写着‘义’字的白旗，便是暗号。”": "pú yáng chéng lǐ chén gōng tì lǚ bù xiǎng le gè jì cè chéng zhōng yǒu hù xìng tián de dà hù rén jiā zhào zhe chén gōng de zhǔ yi gěi cáo cāo sòng qù yī fēng mì xìn lǚ bù yǐ zǒu chéng lǐ kōng xū qǐng gǎn kuài lái wǒ men zuò nèi yìng chéng tóu chā yī miàn xiě zhe yì zì de bái qí biàn shì àn hào",
+    "曹操大喜。刘晔怕有圈套，劝他把兵分成三队，留两队在城外接应。曹操依计来到濮阳，西门角上，果然飘着那面白旗。": "cáo cāo dà xǐ liú yè pà yǒu quān tào quàn tā bǎ bīng fēn chéng sān duì liú liǎng duì zài chéng wài jiē yìng cáo cāo yī jì lái dào pú yáng xī mén jiǎo shàng guǒ rán piāo zhe nà miàn bái qí",
+    "大户人家": "dà hù rén jiā",
+    "这里指家里有钱、仆人也多的人家。": "zhè lǐ zhǐ jiā lǐ yǒu qián pú rén yě duō de rén jiā",
+    "密信": "mì xìn",
+    "只给约定的人看、内容要保密的信。": "zhǐ gěi yuē dìng de rén kàn nèi róng yào bǎo mì de xìn",
+    "内应": "nèi yìng",
+    "从对方内部暗中帮忙的人。": "cóng duì fāng nèi bù àn zhōng bāng máng de rén",
+    "暗号": "àn hào",
+    "事先约好的信号，旁人看见也不知道是什么意思。": "shì xiān yuē hǎo de xìn hào páng rén kàn jiàn yě bù zhī dào shì shén me yì si",
+    "白旗上的“义”字和信里说的一模一样，为什么还不能放心进城？": "bái qí shàng de yì zì hé xìn lǐ shuō de yī mú yī yàng wèi shén me hái bù néng fàng xīn jìn chéng",
+    "送信和插旗的都是田家。白旗能证明田家做了约好的事，至于吕布是不是真走了，光看旗子可看不出来。": "sòng xìn hé chā qí de dōu shì tián jiā bái qí néng zhèng míng tián jiā zuò le yuē hǎo de shì zhì yú lǚ bù shì bù shì zhēn zǒu le guāng kàn qí zi kě kàn bù chū lái",
+    "火光里认错人": "huǒ guāng lǐ rèn cuò rén",
+    "夜里，西门大开，吊桥放下。曹操抢先冲进城，一直跑到官府，路上竟没见一个人。“退兵！”话音刚落，四门火起，两边巷子里涌出伏兵。": "yè lǐ xī mén dà kāi diào qiáo fàng xià cáo cāo qiǎng xiān chōng jìn chéng yī zhí pǎo dào guān fǔ lù shàng jìng méi jiàn yī gè rén tuì bīng huà yīn gāng luò sì mén huǒ qǐ liǎng biān xiàng zi lǐ yǒng chū fú bīng",
+    "典韦冲到桥边，没见曹操，又掉头回城去找。曹操正往北门逃，迎面撞见吕布，赶忙用手遮住脸。吕布追上来，用戟敲了敲他的头盔：“曹操在哪里？”": "diǎn wéi chōng dào qiáo biān méi jiàn cáo cāo yòu diào tóu huí chéng qù zhǎo cáo cāo zhèng wǎng běi mén táo yíng miàn zhuàng jiàn lǚ bù gǎn máng yòng shǒu zhē zhù liǎn lǚ bù zhuī shàng lái yòng jǐ qiāo le qiāo tā de tóu kuī cáo cāo zài nǎ lǐ",
+    "“前面骑黄马的就是！”吕布竟丢下曹操，追黄马去了。": "qián miàn qí huáng mǎ de jiù shì lǚ bù jìng diū xià cáo cāo zhuī huáng mǎ qù le",
+    "曹操转向东门，遇到了典韦。一根烧着的木梁砸倒战马，曹操的手臂也烧伤了。典韦和赶来的夏侯渊一起把他救了出去。": "cáo cāo zhuǎn xiàng dōng mén yù dào le diǎn wéi yī gēn shāo zháo de mù liáng zá dǎo zhàn mǎ cáo cāo de shǒu bì yě shāo shāng le diǎn wéi hé gǎn lái de xià hóu yuān yī qǐ bǎ tā jiù le chū qù",
+    "吊桥": "diào qiáo",
+    "城门外跨过护城河的桥，可以拉起或放下。": "chéng mén wài kuà guò hù chéng hé de qiáo kě yǐ lā qǐ huò fàng xià",
+    "伏兵": "fú bīng",
+    "预先藏起来，等机会突然出击的士兵。": "yù xiān cáng qǐ lái děng jī huì tū rán chū jī de shì bīng",
+    "木梁": "mù liáng",
+    "架在高处，用来撑住房顶等地方的长木头。": "jià zài gāo chù yòng lái chēng zhù fáng dǐng děng dì fāng de cháng mù tou",
+    "吕布的戟已经碰到曹操的头盔，曹操怎么反倒在这时逃脱了？": "lǚ bù de jǐ yǐ jīng pèng dào cáo cāo de tóu kuī cáo cāo zěn me fǎn dào zài zhè shí táo tuō le",
+    "吕布这一问，露出了一个破绽。他还没认出眼前的人！曹操马上指了个容易辨认的目标，借着吕布追黄马的工夫转向东门。": "lǚ bù zhè yī wèn lù chū le yī gè pò zhàn tā hái méi rèn chū yǎn qián de rén cáo cāo mǎ shàng zhǐ le gè róng yì biàn rèn de mù biāo jiè zhe lǚ bù zhuī huáng mǎ de gōng fu zhuǎn xiàng dōng mén",
+    "假消息遇上真灾荒": "jiǎ xiāo xi yù shàng zhēn zāi huāng",
+    "曹操的手臂的确烧伤了。回营后，他却叫士兵挂孝，传出一条假消息，说他伤得太重，天没亮就死了。": "cáo cāo de shǒu bì dí què shāo shāng le huí yíng hòu tā què jiào shì bīng guà xiào chuán chū yī tiáo jiǎ xiāo xi shuō tā shāng de tài zhòng tiān méi liàng jiù sǐ le",
+    "吕布听说曹操死了，立刻带兵赶往马陵山。眼看就要到曹营，山里鼓声一响，四面冲出曹操预先埋伏的人马。吕布好不容易冲出去，退回濮阳，紧守城门，不再出战。": "lǚ bù tīng shuō cáo cāo sǐ le lì kè dài bīng gǎn wǎng mǎ líng shān yǎn kàn jiù yào dào cáo yíng shān lǐ gǔ shēng yī xiǎng sì miàn chōng chū cáo cāo yù xiān mái fú de rén mǎ lǚ bù hǎo bù róng yì chōng chū qù tuì huí pú yáng jǐn shǒu chéng mén bù zài chū zhàn",
+    "这年又闹起蝗灾。蝗虫成群飞过田野，把庄稼吃了个精光。粮价飞涨，百姓挨饿。曹军断了粮，退回鄄城。吕布也带兵去山阳找吃的。两边只好暂时停战。": "zhè nián yòu nào qǐ huáng zāi huáng chóng chéng qún fēi guò tián yě bǎ zhuāng jia chī le gè jīng guāng liáng jià fēi zhǎng bǎi xìng ái è cáo jūn duàn le liáng tuì huí juàn chéng lǚ bù yě dài bīng qù shān yáng zhǎo chī de liǎng biān zhǐ hǎo zàn shí tíng zhàn",
+    "挂孝": "guà xiào",
+    "穿戴表示哀悼的衣物，表示家里或军中有人去世。": "chuān dài biǎo shì āi dào de yī wù biǎo shì jiā lǐ huò jūn zhōng yǒu rén qù shì",
+    "蝗灾": "huáng zāi",
+    "大群蝗虫吃掉庄稼，造成收成大减的灾害。": "dà qún huáng chóng chī diào zhuāng jia zào chéng shōu chéng dà jiǎn de zāi hài",
+    "断了粮": "duàn le liáng",
+    "储备的粮食吃完了，又没有新的粮食送来。": "chǔ bèi de liáng shi chī wán le yòu méi yǒu xīn de liáng shi sòng lái",
+    "马陵山这一仗曹操赢了，怎么最后他也得退兵？": "mǎ líng shān zhè yī zhàng cáo cāo yíng le zěn me zuì hòu tā yě děi tuì bīng",
+    "战场上设下的埋伏能让吕布退走，却没法补回被蝗虫吃掉的庄稼。士兵每天都得吃饭，两军谁也躲不过这场粮荒。": "zhàn chǎng shàng shè xià de mái fú néng ràng lǚ bù tuì zǒu què méi fǎ bǔ huí bèi huáng chóng chī diào de zhuāng jia shì bīng měi tiān dōu děi chī fàn liǎng jūn shéi yě duǒ bù guò zhè cháng liáng huāng",
+    "陶谦的最后一次托付": "táo qiān de zuì hòu yī cì tuō fù",
+    "徐州的陶谦病重了。他把刘备从小沛请到床前，第三次托付徐州。刘备问：“您有两个儿子，为什么不交给他们？”": "xú zhōu de táo qiān bìng zhòng le tā bǎ liú bèi cóng xiǎo pèi qǐng dào chuáng qián dì sān cì tuō fù xú zhōu liú bèi wèn nín yǒu liǎng gè ér zi wèi shén me bù jiāo gěi tā men",
+    "“他们都担不起这份重任。”陶谦推荐孙乾来帮刘备，又请糜竺好好辅佐他。刘备仍旧推辞。陶谦抬手指了指自己的心口，就去世了。": "tā men dōu dān bù qǐ zhè fèn zhòng rèn táo qiān tuī jiàn sūn qián lái bāng liú bèi yòu qǐng mí zhú hǎo hǎo fǔ zuǒ tā liú bèi réng jiù tuī cí táo qiān tái shǒu zhǐ le zhǐ zì jǐ de xīn kǒu jiù qù shì le",
+    "第二天，百姓挤到府门前，哭着恳求：“您要是不管徐州，我们哪能过上安稳日子！”关羽、张飞也一再相劝。刘备这才答应暂管徐州，请孙乾、糜竺、陈登帮忙，贴出告示安抚百姓，又为陶谦安排丧事。": "dì èr tiān bǎi xìng jǐ dào fǔ mén qián kū zhe kěn qiú nín yào shì bù guǎn xú zhōu wǒ men nǎ néng guò shàng ān wěn rì zi guān yǔ zhāng fēi yě yī zài xiāng quàn liú bèi zhè cái dā ying zàn guǎn xú zhōu qǐng sūn qián mí zhú chén dēng bāng máng tiē chū gào shì ān fǔ bǎi xìng yòu wèi táo qiān ān pái sāng shì",
+    "托付": "tuō fù",
+    "把重要的事情交给信得过的人。": "bǎ zhòng yào de shì qing jiāo gěi xìn de guò de rén",
+    "辅佐": "fǔ zuǒ",
+    "在身边出主意、办事情，帮助人治理一方。": "zài shēn biān chū zhǔ yi bàn shì qing bāng zhù rén zhì lǐ yī fāng",
+    "推辞": "tuī cí",
+    "别人请自己做一件事，自己表示不能接受。": "bié rén qǐng zì jǐ zuò yī jiàn shì zì jǐ biǎo shì bù néng jiē shòu",
+    "告示": "gào shì",
+    "贴出来让大家知道的通知。": "tiē chū lái ràng dà jiā zhī dào de tōng zhī",
+    "前两次让徐州，陶谦还能自己管事。这一次，府门外多了哪些人？": "qián liǎng cì ràng xú zhōu táo qiān hái néng zì jǐ guǎn shì zhè yī cì fǔ mén wài duō le nǎ xiē rén",
+    "前两次刘备推辞后，还能回到小沛帮陶谦守城。这次陶谦已经去世，百姓亲自到府门前请他留下，徐州急需有人接手。": "qián liǎng cì liú bèi tuī cí hòu hái néng huí dào xiǎo pèi bāng táo qiān shǒu chéng zhè cì táo qiān yǐ jīng qù shì bǎi xìng qīn zì dào fǔ mén qián qǐng tā liú xià xú zhōu jí xū yǒu rén jiē shǒu",
+    "壮士挡住典韦": "zhuàng shì dǎng zhù diǎn wéi",
+    "军中缺粮，荀彧给曹操出了个主意：“汝南、颍川一带，黄巾军的何仪、黄劭抢了不少粮食。打败他们，能帮百姓除害，也能让军队吃上饭。”": "jūn zhōng quē liáng xún yù gěi cáo cāo chū le gè zhǔ yi rǔ nán yǐng chuān yī dài huáng jīn jūn de hé yí huáng shào qiǎng le bù shǎo liáng shi dǎ bài tā men néng bāng bǎi xìng chú hài yě néng ràng jūn duì chī shàng fàn",
+    "曹军果然夺到了粮食，活捉了黄劭。何仪领着几百人逃到葛陂。山后冲出一位提大刀的壮士，只一个回合，就把何仪生擒了。": "cáo jūn guǒ rán duó dào le liáng shi huó zhuō le huáng shào hé yí lǐng zhe jǐ bǎi rén táo dào gé bēi shān hòu chōng chū yī wèi tí dà dāo de zhuàng shì zhǐ yī gè huí hé jiù bǎ hé yí shēng qín le",
+    "典韦一路追来，壮士说：“人都在我的寨子里。”典韦要他交人，他却把刀一举：“先赢了我这口刀！”": "diǎn wéi yī lù zhuī lái zhuàng shì shuō rén dōu zài wǒ de zhài zi lǐ diǎn wéi yào tā jiāo rén tā què bǎ dāo yī jǔ xiān yíng le wǒ zhè kǒu dāo",
+    "双戟对大刀，从早上打到中午，歇了一阵又打到黄昏。两匹马都跑累了，两个人还没分出胜负。": "shuāng jǐ duì dà dāo cóng zǎo shàng dǎ dào zhōng wǔ xiē le yī zhèn yòu dǎ dào huáng hūn liǎng pǐ mǎ dōu pǎo lèi le liǎng gè rén hái méi fēn chū shèng fù",
+    "颍川": "yǐng chuān",
+    "汉代的一个郡，在今天的河南一带。": "hàn dài de yī gè jùn zài jīn tiān de hé nán yī dài",
+    "壮士": "zhuàng shì",
+    "勇敢有力的人。": "yǒng gǎn yǒu lì de rén",
+    "生擒": "shēng qín",
+    "活着捉住对手。": "huó zhe zhuō zhù duì shǒu",
+    "寨子": "zhài zi",
+    "这里指四周建了围墙、能防守的住处。": "zhè lǐ zhǐ sì zhōu jiàn le wéi qiáng néng fáng shǒu de zhù chù",
+    "作者让这位壮士先碰上何仪，再碰上典韦，两个对手各衬出了他什么本事？": "zuò zhě ràng zhè wèi zhuàng shì xiān pèng shàng hé yí zài pèng shàng diǎn wéi liǎng gè duì shǒu gè chèn chū le tā shén me běn shi",
+    "一个回合就擒住何仪，写出他出手有多快。和典韦从早打到晚还难分高下，又让人看见他的力气和耐力。": "yī gè huí hé jiù qín zhù hé yí xiě chū tā chū shǒu yǒu duō kuài hé diǎn wéi cóng zǎo dǎ dào wǎn hái nán fēn gāo xià yòu ràng rén kàn jiàn tā de lì qì hé nài lì",
+    "许褚有了新去处": "xǔ chǔ yǒu le xīn qù chù",
+    "曹操见了壮士，暗暗喜欢。他让典韦连着两天诈败。头一天，壮士追到曹军阵前，被弓箭挡了回去。第二天，他笑道：“手下败将，还敢来？”追着追着，连人带马掉进了陷坑。": "cáo cāo jiàn le zhuàng shì àn àn xǐ huan tā ràng diǎn wéi lián zhe liǎng tiān zhà bài tóu yī tiān zhuàng shì zhuī dào cáo jūn zhèn qián bèi gōng jiàn dǎng le huí qù dì èr tiān tā xiào dào shǒu xià bài jiàng hái gǎn lái zhuī zhe zhuī zhe lián rén dài mǎ diào jìn le xiàn kēng",
+    "士兵押他进帐，曹操却亲手替他解了绳子，拿衣服给他穿，请他坐下。": "shì bīng yā tā jìn zhàng cáo cāo què qīn shǒu tì tā jiě le shéng zi ná yī fu gěi tā chuān qǐng tā zuò xià",
+    "壮士名叫许褚。他说，有一回寨里缺粮，他拿耕牛换米。牛刚出寨又跑回来，他一手扯住一条牛尾巴，倒退着走了一百多步！对方吓得连牛都不敢要了。": "zhuàng shì míng jiào xǔ chǔ tā shuō yǒu yī huí zhài lǐ quē liáng tā ná gēng niú huàn mǐ niú gāng chū zhài yòu pǎo huí lái tā yī shǒu chě zhù yī tiáo niú wěi ba dào tuì zhe zǒu le yī bǎi duō bù duì fāng xià de lián niú dōu bù gǎn yào le",
+    "许褚答应跟随曹操，带来几百名族人，还在夺回兖州时打了头阵。": "xǔ chǔ dā ying gēn suí cáo cāo dài lái jǐ bǎi míng zú rén hái zài duó huí yǎn zhōu shí dǎ le tóu zhèn",
+    "诈败": "zhà bài",
+    "明明还有力气打，却故意装作输了。": "míng míng hái yǒu lì qì dǎ què gù yì zhuāng zuò shū le",
+    "陷坑": "xiàn kēng",
+    "挖在地上、让人不留神跌进去的坑。": "wā zài dì shàng ràng rén bù liú shén diē jìn qù de kēng",
+    "族人": "zú rén",
+    "同一个家族里的人。": "tóng yī gè jiā zú lǐ de rén",
+    "打了头阵": "dǎ le tóu zhèn",
+    "打仗时抢先出战。": "dǎ zhàng shí qiǎng xiān chū zhàn",
+    "许褚为什么第二天一见典韦就笑了？这声笑和他落进陷坑有什么关系？": "xǔ chǔ wèi shén me dì èr tiān yī jiàn diǎn wéi jiù xiào le zhè shēng xiào hé tā luò jìn xiàn kēng yǒu shén me guān xi",
+    "头一天典韦已经假装输给他，第二天又很快掉头就跑。许褚以为自己稳能取胜，只管向前追，没留心脚下早有人挖了坑。": "tóu yī tiān diǎn wéi yǐ jīng jiǎ zhuāng shū gěi tā dì èr tiān yòu hěn kuài diào tóu jiù pǎo xǔ chǔ yǐ wéi zì jǐ wěn néng qǔ shèng zhǐ guǎn xiàng qián zhuī méi liú xīn jiǎo xià zǎo yǒu rén wā le kēng",
+    "吕布回不了城": "lǚ bù huí bù liǎo chéng",
+    "曹军到了濮阳。陈宫劝吕布等部下到齐再出战。吕布一声“我怕谁”，提戟就走。许褚迎上去，战了二十个回合，不分胜负。": "cáo jūn dào le pú yáng chén gōng quàn lǚ bù děng bù xià dào qí zài chū zhàn lǚ bù yī shēng wǒ pà shéi tí jǐ jiù zǒu xǔ chǔ yíng shàng qù zhàn le èr shí gè huí hé bù fēn shèng fù",
+    "曹操说：“一个人赢不了吕布。”典韦上前助战，左右又各来两员将领。六人围攻，吕布招架不住，拨马回城。谁知吊桥竟在眼前慢慢升起！": "cáo cāo shuō yī gè rén yíng bù liǎo lǚ bù diǎn wéi shàng qián zhù zhàn zuǒ yòu yòu gè lái liǎng yuán jiàng lǐng liù rén wéi gōng lǚ bù zhāo jià bù zhù bō mǎ huí chéng shéi zhī diào qiáo jìng zài yǎn qián màn màn shēng qǐ",
+    "“开门！”吕布仰头大喊。城上回话的，正是上回挂白旗的田家人：“我们已经归顺曹将军了！”": "kāi mén lǚ bù yǎng tóu dà hǎn chéng shàng huí huà de zhèng shì shàng huí guà bái qí de tián jiā rén wǒ men yǐ jīng guī shùn cáo jiāng jūn le",
+    "吕布只得逃往定陶。陈宫赶紧从东门护送吕布一家出城。曹操进了濮阳，没再追究田家当初骗他的事。": "lǚ bù zhǐ dé táo wǎng dìng táo chén gōng gǎn jǐn cóng dōng mén hù sòng lǚ bù yī jiā chū chéng cáo cāo jìn le pú yáng méi zài zhuī jiū tián jiā dāng chū piàn tā de shì",
+    "招架": "zhāo jià",
+    "挡住对手的进攻。": "dǎng zhù duì shǒu de jìn gōng",
+    "拨马": "bō mǎ",
+    "掉转马头，改变方向。": "diào zhuǎn mǎ tóu gǎi biàn fāng xiàng",
+    "归顺": "guī shùn",
+    "这里指转而投靠曹操，听从他的命令。": "zhè lǐ zhǐ zhuǎn ér tóu kào cáo cāo tīng cóng tā de mìng lìng",
+    "同一座城，同一家人，两次动吊桥。你还记得上回谁能进去，这回谁进不去吗？": "tóng yī zuò chéng tóng yī jiā rén liǎng cì dòng diào qiáo nǐ hái jì de shàng huí shéi néng jìn qù zhè huí shéi jìn bù qù ma",
+    "上回田家放下吊桥，引曹操进城，好让吕布围住他。这回田家拉起吊桥，把吕布挡在城外。两次开关城门，帮的恰好是相反的两方。": "shàng huí tián jiā fàng xià diào qiáo yǐn cáo cāo jìn chéng hǎo ràng lǚ bù wéi zhù tā zhè huí tián jiā lā qǐ diào qiáo bǎ lǚ bù dǎng zài chéng wài liǎng cì kāi guān chéng mén bāng de qià hǎo shì xiāng fǎn de liǎng fāng",
+    "树林里只有旗": "shù lín lǐ zhǐ yǒu qí",
+    "曹操追到定陶，又退了四十里扎营。吕布出城赶来，远远看见曹营旁有片密林，怕有埋伏，就退了回去。曹操猜中了他的心思，让人在林子里多插些旗，把精兵藏到另一边的长堤后。": "cáo cāo zhuī dào dìng táo yòu tuì le sì shí lǐ zhā yíng lǚ bù chū chéng gǎn lái yuǎn yuǎn kàn jiàn cáo yíng páng yǒu piàn mì lín pà yǒu mái fú jiù tuì le huí qù cáo cāo cāi zhòng le tā de xīn si ràng rén zài lín zi lǐ duō chā xiē qí bǎ jīng bīng cáng dào lìng yī biān de cháng dī hòu",
+    "第二天，吕布见树梢露出一面面旗子，立刻派兵放火。火烧起来了，林子里竟没跑出一个人！": "dì èr tiān lǚ bù jiàn shù shāo lù chū yī miàn miàn qí zi lì kè pài bīng fàng huǒ huǒ shāo qǐ lái le lín zi lǐ jìng méi pǎo chū yī gè rén",
+    "曹营里鼓声震天。吕布正拿不定主意，营后冲出一队人马。他纵马追去，长堤后的伏兵一下子全出来了。": "cáo yíng lǐ gǔ shēng zhèn tiān lǚ bù zhèng ná bù dìng zhǔ yi yíng hòu chōng chū yī duì rén mǎ tā zòng mǎ zhuī qù cháng dī hòu de fú bīng yī xià zi quán chū lái le",
+    "吕布损失了大半人马，定陶也丢了。等他和陈宫等人会合，竟还想再跟曹操打一仗。": "lǚ bù sǔn shī le dà bàn rén mǎ dìng táo yě diū le děng tā hé chén gōng děng rén huì hé jìng hái xiǎng zài gēn cáo cāo dǎ yī zhàng",
+    "精兵": "jīng bīng",
+    "训练有素、善于作战的士兵。": "xùn liàn yǒu sù shàn yú zuò zhàn de shì bīng",
+    "长堤": "cháng dī",
+    "沿着河岸等地方筑起的长土墙，用来挡水。": "yán zhe hé àn děng dì fāng zhù qǐ de cháng tǔ qiáng yòng lái dǎng shuǐ",
+    "纵马": "zòng mǎ",
+    "催马快跑。": "cuī mǎ kuài pǎo",
+    "会合": "huì hé",
+    "分散的人又聚到了一起。": "fēn sàn de rén yòu jù dào le yī qǐ",
+    "吕布第一天没看到旗子就退了，第二天看见那么多旗子，怎么反而敢进攻？": "lǚ bù dì yī tiān méi kàn dào qí zi jiù tuì le dì èr tiān kàn jiàn nà me duō qí zi zěn me fǎn ér gǎn jìn gōng",
+    "第一天他不知道伏兵在哪里。第二天看见旗子，他以为已经找到了藏兵之处，能用火攻。曹操偏偏在他最留心的地方，只留下了旗子。": "dì yī tiān tā bù zhī dào fú bīng zài nǎ lǐ dì èr tiān kàn jiàn qí zi tā yǐ wéi yǐ jīng zhǎo dào le cáng bīng zhī chù néng yòng huǒ gōng cáo cāo piān piān zài tā zuì liú xīn de dì fāng zhǐ liú xià le qí zi"
+  }
+}

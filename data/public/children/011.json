@@ -1,0 +1,479 @@
+{
+  "number": 11,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第11回改写。顺着徐州求援、曹操回救兖州和濮阳交战三段来讲，保留陶谦、刘备与曹操各自面对的难题。",
+  "characterNames": {
+    "tao-qian": "陶谦",
+    "mi-zhu": "糜竺",
+    "chen-deng": "陈登",
+    "kong-rong": "孔融",
+    "guan-hai": "管亥",
+    "taishi-ci": "太史慈",
+    "liu-bei": "刘备",
+    "guan-yu": "关羽",
+    "zhang-fei": "张飞",
+    "gong-sun-zan": "公孙瓒",
+    "zhao-yun": "赵云",
+    "tian-kai": "田楷",
+    "yu-jin": "于禁",
+    "cao-cao": "曹操",
+    "guo-jia": "郭嘉",
+    "lv-bu": "吕布",
+    "chen-gong": "陈宫",
+    "zhang-miao": "张邈",
+    "zhang-liao": "张辽",
+    "xiahou-dun": "夏侯惇",
+    "gao-shun": "高顺",
+    "dian-wei": "典韦"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "两封求救信",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "tao-qian",
+        "mi-zhu",
+        "chen-deng",
+        "kong-rong",
+        "guan-hai"
+      ],
+      "paragraphs": [
+        "徐州城外，曹操的大军越围越紧。糜竺向陶谦献计：“我去北海请孔融，再派个人去青州请田楷。两路援兵一齐赶来，曹操就得退兵了。”陈登应声说：“我去青州！”陶谦赶紧写了两封信。",
+        "北海太守孔融读完信，答应救老朋友陶谦。他一边调兵，一边打算写信劝曹操讲和。",
+        "忽然，黄巾军的管亥领兵来讨粮，不给就要攻城。孔融不肯，出城迎战，败退回来。管亥分兵，从四面围住北海。糜竺来请救兵，这下连自己也出不去了！"
+      ],
+      "words": [
+        {
+          "term": "献计",
+          "meaning": "把想好的办法说出来，供人采用。"
+        },
+        {
+          "term": "援兵",
+          "meaning": "赶来帮忙打仗的军队。"
+        },
+        {
+          "term": "太守",
+          "meaning": "汉代负责管理一个郡的长官。"
+        },
+        {
+          "term": "讲和",
+          "meaning": "商量停战，结束争斗。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/011/scene-01.webp",
+        "alt": "儿童绘本插画，陶谦备好两封求救信，糜竺和陈登在堂上听命。",
+        "caption": "第1幕 · 两封求救信 · 据小说创作",
+        "characters": [
+          "tao-qian",
+          "mi-zhu",
+          "chen-deng"
+        ]
+      },
+      "question": "假如两封信都送到了北海，徐州眼下会少哪一线希望？",
+      "insight": "北海也被围了，糜竺一时送不出消息。好在陈登走的是另一条路，还能向青州的田楷求援。"
+    },
+    {
+      "section": 2,
+      "title": "太史慈闯出城",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "kong-rong",
+        "taishi-ci",
+        "liu-bei",
+        "guan-hai"
+      ],
+      "paragraphs": [
+        "第二天，孔融在城头望见一个人单枪匹马闯过敌阵，在城下大喊：“开门！”孔融不认得他，直到看见他击退追兵，才叫人放他进来。",
+        "“我叫太史慈。我出远门时，您常给我母亲送粮食和布。昨天我刚回家，母亲就催我来救您！”",
+        "孔融想请平原的刘备解围，正愁没人送信。太史慈接了信，又冲出城去，拉弓放箭逼退追兵，连夜赶到平原。",
+        "刘备读完信，惊讶地问：“孔融竟然知道有我刘备？”他立刻和关羽、张飞带了三千人，赶往北海。"
+      ],
+      "words": [
+        {
+          "term": "单枪匹马",
+          "meaning": "一个人骑着马，带着枪，独自行动。"
+        },
+        {
+          "term": "太史",
+          "meaning": "由两个字组成的姓。太史慈姓太史，名慈。"
+        },
+        {
+          "term": "解围",
+          "meaning": "帮助被困的人摆脱包围。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/011/scene-02.webp",
+        "alt": "儿童绘本插画，太史慈手持长枪，独自策马冲出北海城。",
+        "caption": "第2幕 · 太史慈闯出城 · 据小说创作",
+        "characters": [
+          "taishi-ci"
+        ]
+      },
+      "question": "太史慈和孔融头一次见面，怎么已经有一份人情要还了？",
+      "insight": "孔融早听说过太史慈，也知道他远在辽东，就派人照看他的母亲。母亲记着这份好意，一听北海有难，就请儿子赶去帮忙。"
+    },
+    {
+      "section": 3,
+      "title": "答应了，就得去",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "taishi-ci",
+        "kong-rong",
+        "guan-hai",
+        "mi-zhu",
+        "gong-sun-zan",
+        "zhao-yun"
+      ],
+      "paragraphs": [
+        "管亥见刘备兵少，没放在心上。交手几十个回合，他就败在关羽刀下。太史慈和张飞挺枪冲上去，孔融也从城里领兵出来。两面夹攻，北海终于解了围。",
+        "糜竺把徐州的难处告诉刘备。孔融邀他一同去救陶谦，刘备说：“请您先走，我去借兵。借得到，借不到，我一定去！”",
+        "见了公孙瓒，刘备一说来意，公孙瓒就问：“曹操跟你又没仇，何苦替人出力？”",
+        "“我已经答应了人家，不能失信。”公孙瓒借给他两千人，还答应让赵云一同去。"
+      ],
+      "words": [
+        {
+          "term": "回合",
+          "meaning": "这里指两人交战时一来一往。"
+        },
+        {
+          "term": "夹攻",
+          "meaning": "从两面同时进攻。"
+        },
+        {
+          "term": "失信",
+          "meaning": "答应别人的事没有做到。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/011/scene-03.webp",
+        "alt": "儿童绘本插画，刘备在帐里拱手向公孙瓒借兵，案上摊着地图。",
+        "caption": "第3幕 · 答应了，就得去 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "gong-sun-zan"
+        ]
+      },
+      "question": "刘备为什么先请孔融动身，自己却拐了个弯去借兵？",
+      "insight": "三千人刚救了北海，面对曹操的大军却未必够用。刘备既怕耽误救援，又想多带些帮手，便和孔融分头行动。"
+    },
+    {
+      "section": 4,
+      "title": "刘备进徐州",
+      "originalSections": [
+        2,
+        3
+      ],
+      "characters": [
+        "liu-bei",
+        "kong-rong",
+        "tian-kai",
+        "guan-yu",
+        "zhang-fei",
+        "zhao-yun",
+        "yu-jin",
+        "tao-qian",
+        "mi-zhu"
+      ],
+      "paragraphs": [
+        "孔融和田楷的两路兵马到了徐州，远远靠山扎营。曹操只好分兵防备，不敢再往前攻城。孔融还想等一等，刘备却担心：“万一城里没粮了，能撑多久？”",
+        "他留下四千人，交给关羽和赵云接应。自己和张飞带着一千人，直奔徐州。曹将于禁拦路，张飞挺枪迎战，刘备挥动双剑，领兵冲了过去。",
+        "城头望见一面红旗，上面五个白字“平原刘玄德”。陶谦忙开门迎接，还请糜竺取出掌管徐州的官印，要交给刘备。刘备大吃一惊：“我是来帮忙的，您以为我想占徐州吗？”"
+      ],
+      "words": [
+        {
+          "term": "扎营",
+          "meaning": "选好地方，搭起帐篷，让军队驻下来。"
+        },
+        {
+          "term": "接应",
+          "meaning": "守在附近，遇到危险就赶来帮忙。"
+        },
+        {
+          "term": "玄德",
+          "meaning": "刘备的字，古人常用字来称呼别人。"
+        },
+        {
+          "term": "官印",
+          "meaning": "官府办事用的印章，这里也代表管理徐州的权力。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/011/scene-04.webp",
+        "alt": "儿童绘本插画，刘备和张飞骑马冲向徐州城门。",
+        "caption": "第4幕 · 刘备进徐州 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "zhang-fei"
+        ]
+      },
+      "question": "刘备一共带来五千人，只有一千人进城。剩下的人由谁带领，留在了哪里？",
+      "insight": "刘备原有三千人，加上借来的两千人，共有五千。四千人留在外面接应，带队的就有公孙瓒借给他的赵云。"
+    },
+    {
+      "section": 5,
+      "title": "曹操为什么退兵",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "liu-bei",
+        "tao-qian",
+        "cao-cao",
+        "guo-jia",
+        "lv-bu",
+        "chen-gong",
+        "zhang-miao",
+        "zhao-yun"
+      ],
+      "paragraphs": [
+        "刘备先把让徐州的事放下，写信劝曹操：“害死您父亲的是张闿，陶谦并没有罪。请您先救国家的危难，把私仇放一放。”",
+        "曹操气得要下令攻城。谋士郭嘉劝他先回封客气的信，让刘备放松戒备。正商量着，快马来报，吕布趁曹操东征，占了兖州大半地方，连濮阳也丢了！",
+        "曹操急了：“丢了兖州，我可就无家可归了！”郭嘉这回劝他顺水推舟，答应刘备，赶快撤军。",
+        "陶谦又要让出徐州。刘备仍旧推辞，只答应驻守附近的小沛，帮他保卫徐州。"
+      ],
+      "words": [
+        {
+          "term": "私仇",
+          "meaning": "个人或自家的仇怨。"
+        },
+        {
+          "term": "谋士",
+          "meaning": "替人分析形势、出主意的人。"
+        },
+        {
+          "term": "戒备",
+          "meaning": "提防可能发生的危险。"
+        },
+        {
+          "term": "顺水推舟",
+          "meaning": "顺着水流推船，比喻借着眼前的机会办事。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/011/scene-05.webp",
+        "alt": "儿童绘本插画，曹操看着告急的军报，郭嘉在地图旁提醒他当心后方。",
+        "caption": "第5幕 · 曹操为什么退兵 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "guo-jia"
+        ]
+      },
+      "question": "郭嘉两次都劝曹操好好回信，两次想办的事一样吗？",
+      "insight": "头一次，他想让刘备放松警惕，方便曹军攻城。兖州告急后，他想让曹操顺着刘备的话撤兵，赶回去守住自己的地盘。"
+    },
+    {
+      "section": 6,
+      "title": "濮阳城外又打起来",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "cao-cao",
+        "lv-bu",
+        "chen-gong",
+        "zhang-liao",
+        "xiahou-dun",
+        "yu-jin",
+        "gao-shun"
+      ],
+      "paragraphs": [
+        "陈宫指着泰山的险路劝吕布：“曹操急着赶回来，咱们把兵埋伏在这里，等曹军走过一半再打。”吕布偏要去濮阳，还放话让曹操安好营再交手。",
+        "第一仗，吕布亲自冲锋，曹军果然败退了几十里。可是，曹将于禁在山上望见濮阳城西有座营寨，守兵很少。他劝曹操趁夜去夺西寨。",
+        "另一边，陈宫也想到了西寨。吕布起初还笑曹操刚打了败仗，哪敢再来？听了陈宫的劝告，才派高顺等人去增援。等高顺赶到，西寨已经换了主人。"
+      ],
+      "words": [
+        {
+          "term": "埋伏",
+          "meaning": "藏好人马，等对方走近再突然出击。"
+        },
+        {
+          "term": "冲锋",
+          "meaning": "带头向敌阵冲过去。"
+        },
+        {
+          "term": "营寨",
+          "meaning": "军队停驻的地方，四周有栅栏等防护。"
+        },
+        {
+          "term": "增援",
+          "meaning": "加派人手去支援。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/011/scene-06.webp",
+        "alt": "儿童绘本插画，陈宫在地图旁劝吕布改变驻兵的地方。",
+        "caption": "第6幕 · 濮阳城外又打起来 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "chen-gong"
+        ]
+      },
+      "question": "于禁和陈宫都盯上了西寨，两人各自在担心什么、盼什么？",
+      "insight": "于禁盼着守兵以为曹军刚败、不敢再来，好趁他们松懈夺寨。陈宫担心的恰好是这件事。吕布开头那句话，正好让于禁猜中了。"
+    },
+    {
+      "section": 7,
+      "title": "典韦回身救曹操",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "cao-cao",
+        "lv-bu",
+        "dian-wei"
+      ],
+      "paragraphs": [
+        "高顺连夜来夺西寨。天快亮时，西边战鼓响起，吕布也到了。曹操弃寨往北，山后闪出一队兵马。他又往西，四员将领拦住去路，箭像急雨一样射来。",
+        "“谁来救我！”曹操大喊。典韦跳下马，把一双大铁戟插在地上，手里换了十几支短戟，吩咐随从：“追兵到了十步远，叫我！”",
+        "“十步了！”“五步再叫我！”“五步了！”典韦这才接连掷出短戟，逼退追兵。他翻身上马，挺起双戟，护着曹操冲出重围。",
+        "好不容易熬到傍晚，身后又是一声大喊。吕布追来了！"
+      ],
+      "words": [
+        {
+          "term": "弃寨",
+          "meaning": "放弃原来占据的营寨。"
+        },
+        {
+          "term": "戟",
+          "meaning": "古代的一种兵器，尖头旁边还有横着伸出的刃。"
+        },
+        {
+          "term": "随从",
+          "meaning": "跟在身边办事、帮忙的人。"
+        },
+        {
+          "term": "重围",
+          "meaning": "一层又一层的包围。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/011/scene-07.webp",
+        "alt": "儿童绘本插画，山路上，典韦手持短戟护住骑马撤退的曹操。",
+        "caption": "第7幕 · 典韦回身救曹操 · 据小说创作",
+        "characters": [
+          "dian-wei",
+          "cao-cao"
+        ]
+      },
+      "question": "典韦下了马又上马，手里的兵器也变了。你能顺着这两次动作讲讲他怎样救人吗？",
+      "insight": "追兵逼近时，他下马用短戟掷向追兵。追兵退开，他又上马用长柄的双戟开路。两次换兵器，一次为了挡住身后的人，一次为了冲过前面的拦截。"
+    }
+  ],
+  "pinyin": {
+    "刘皇叔北海救孔融 吕温侯濮阳破曹操": "liú huáng shū běi hǎi jiù kǒng róng lǚ wēn hóu pú yáng pò cáo cāo",
+    "两封求救信": "liǎng fēng qiú jiù xìn",
+    "徐州城外，曹操的大军越围越紧。糜竺向陶谦献计：“我去北海请孔融，再派个人去青州请田楷。两路援兵一齐赶来，曹操就得退兵了。”陈登应声说：“我去青州！”陶谦赶紧写了两封信。": "xú zhōu chéng wài cáo cāo de dà jūn yuè wéi yuè jǐn mí zhú xiàng táo qiān xiàn jì wǒ qù běi hǎi qǐng kǒng róng zài pài gè rén qù qīng zhōu qǐng tián kǎi liǎng lù yuán bīng yī qí gǎn lái cáo cāo jiù děi tuì bīng le chén dēng yìng shēng shuō wǒ qù qīng zhōu táo qiān gǎn jǐn xiě le liǎng fēng xìn",
+    "北海太守孔融读完信，答应救老朋友陶谦。他一边调兵，一边打算写信劝曹操讲和。": "běi hǎi tài shǒu kǒng róng dú wán xìn dā ying jiù lǎo péng you táo qiān tā yī biān diào bīng yī biān dǎ suan xiě xìn quàn cáo cāo jiǎng hé",
+    "忽然，黄巾军的管亥领兵来讨粮，不给就要攻城。孔融不肯，出城迎战，败退回来。管亥分兵，从四面围住北海。糜竺来请救兵，这下连自己也出不去了！": "hū rán huáng jīn jūn de guǎn hài lǐng bīng lái tǎo liáng bù gěi jiù yào gōng chéng kǒng róng bù kěn chū chéng yíng zhàn bài tuì huí lái guǎn hài fēn bīng cóng sì miàn wéi zhù běi hǎi mí zhú lái qǐng jiù bīng zhè xià lián zì jǐ yě chū bù qù le",
+    "献计": "xiàn jì",
+    "把想好的办法说出来，供人采用。": "bǎ xiǎng hǎo de bàn fǎ shuō chū lái gōng rén cǎi yòng",
+    "援兵": "yuán bīng",
+    "赶来帮忙打仗的军队。": "gǎn lái bāng máng dǎ zhàng de jūn duì",
+    "太守": "tài shǒu",
+    "汉代负责管理一个郡的长官。": "hàn dài fù zé guǎn lǐ yī gè jùn de zhǎng guān",
+    "讲和": "jiǎng hé",
+    "商量停战，结束争斗。": "shāng liang tíng zhàn jié shù zhēng dòu",
+    "假如两封信都送到了北海，徐州眼下会少哪一线希望？": "jiǎ rú liǎng fēng xìn dōu sòng dào le běi hǎi xú zhōu yǎn xià huì shǎo nǎ yī xiàn xī wàng",
+    "北海也被围了，糜竺一时送不出消息。好在陈登走的是另一条路，还能向青州的田楷求援。": "běi hǎi yě bèi wéi le mí zhú yī shí sòng bù chū xiāo xi hǎo zài chén dēng zǒu de shì lìng yī tiáo lù hái néng xiàng qīng zhōu de tián kǎi qiú yuán",
+    "太史慈闯出城": "tài shǐ cí chuǎng chū chéng",
+    "第二天，孔融在城头望见一个人单枪匹马闯过敌阵，在城下大喊：“开门！”孔融不认得他，直到看见他击退追兵，才叫人放他进来。": "dì èr tiān kǒng róng zài chéng tóu wàng jiàn yī gè rén dān qiāng pǐ mǎ chuǎng guò dí zhèn zài chéng xià dà hǎn kāi mén kǒng róng bù rèn de tā zhí dào kàn jiàn tā jī tuì zhuī bīng cái jiào rén fàng tā jìn lái",
+    "“我叫太史慈。我出远门时，您常给我母亲送粮食和布。昨天我刚回家，母亲就催我来救您！”": "wǒ jiào tài shǐ cí wǒ chū yuǎn mén shí nín cháng gěi wǒ mǔ qin sòng liáng shi hé bù zuó tiān wǒ gāng huí jiā mǔ qin jiù cuī wǒ lái jiù nín",
+    "孔融想请平原的刘备解围，正愁没人送信。太史慈接了信，又冲出城去，拉弓放箭逼退追兵，连夜赶到平原。": "kǒng róng xiǎng qǐng píng yuán de liú bèi jiě wéi zhèng chóu méi rén sòng xìn tài shǐ cí jiē le xìn yòu chōng chū chéng qù lā gōng fàng jiàn bī tuì zhuī bīng lián yè gǎn dào píng yuán",
+    "刘备读完信，惊讶地问：“孔融竟然知道有我刘备？”他立刻和关羽、张飞带了三千人，赶往北海。": "liú bèi dú wán xìn jīng yà de wèn kǒng róng jìng rán zhī dào yǒu wǒ liú bèi tā lì kè hé guān yǔ zhāng fēi dài le sān qiān rén gǎn wǎng běi hǎi",
+    "单枪匹马": "dān qiāng pǐ mǎ",
+    "一个人骑着马，带着枪，独自行动。": "yī gè rén qí zhe mǎ dài zhe qiāng dú zì xíng dòng",
+    "太史": "tài shǐ",
+    "由两个字组成的姓。太史慈姓太史，名慈。": "yóu liǎng gè zì zǔ chéng de xìng tài shǐ cí xìng tài shǐ míng cí",
+    "解围": "jiě wéi",
+    "帮助被困的人摆脱包围。": "bāng zhù bèi kùn de rén bǎi tuō bāo wéi",
+    "太史慈和孔融头一次见面，怎么已经有一份人情要还了？": "tài shǐ cí hé kǒng róng tóu yī cì jiàn miàn zěn me yǐ jīng yǒu yī fèn rén qíng yào huán le",
+    "孔融早听说过太史慈，也知道他远在辽东，就派人照看他的母亲。母亲记着这份好意，一听北海有难，就请儿子赶去帮忙。": "kǒng róng zǎo tīng shuō guò tài shǐ cí yě zhī dào tā yuǎn zài liáo dōng jiù pài rén zhào kàn tā de mǔ qin mǔ qin jì zhe zhè fèn hǎo yì yī tīng běi hǎi yǒu nán jiù qǐng ér zi gǎn qù bāng máng",
+    "答应了，就得去": "dā ying le jiù děi qù",
+    "管亥见刘备兵少，没放在心上。交手几十个回合，他就败在关羽刀下。太史慈和张飞挺枪冲上去，孔融也从城里领兵出来。两面夹攻，北海终于解了围。": "guǎn hài jiàn liú bèi bīng shǎo méi fàng zài xīn shàng jiāo shǒu jǐ shí gè huí hé tā jiù bài zài guān yǔ dāo xià tài shǐ cí hé zhāng fēi tǐng qiāng chōng shàng qù kǒng róng yě cóng chéng lǐ lǐng bīng chū lái liǎng miàn jiā gōng běi hǎi zhōng yú jiě le wéi",
+    "糜竺把徐州的难处告诉刘备。孔融邀他一同去救陶谦，刘备说：“请您先走，我去借兵。借得到，借不到，我一定去！”": "mí zhú bǎ xú zhōu de nán chu gào su liú bèi kǒng róng yāo tā yī tóng qù jiù táo qiān liú bèi shuō qǐng nín xiān zǒu wǒ qù jiè bīng jiè de dào jiè bù dào wǒ yī dìng qù",
+    "见了公孙瓒，刘备一说来意，公孙瓒就问：“曹操跟你又没仇，何苦替人出力？”": "jiàn le gōng sūn zàn liú bèi yī shuō lái yì gōng sūn zàn jiù wèn cáo cāo gēn nǐ yòu méi chóu hé kǔ tì rén chū lì",
+    "“我已经答应了人家，不能失信。”公孙瓒借给他两千人，还答应让赵云一同去。": "wǒ yǐ jīng dā ying le rén jiā bù néng shī xìn gōng sūn zàn jiè gěi tā liǎng qiān rén hái dā ying ràng zhào yún yī tóng qù",
+    "回合": "huí hé",
+    "这里指两人交战时一来一往。": "zhè lǐ zhǐ liǎng rén jiāo zhàn shí yī lái yī wǎng",
+    "夹攻": "jiā gōng",
+    "从两面同时进攻。": "cóng liǎng miàn tóng shí jìn gōng",
+    "失信": "shī xìn",
+    "答应别人的事没有做到。": "dā ying bié rén de shì méi yǒu zuò dào",
+    "刘备为什么先请孔融动身，自己却拐了个弯去借兵？": "liú bèi wèi shén me xiān qǐng kǒng róng dòng shēn zì jǐ què guǎi le gè wān qù jiè bīng",
+    "三千人刚救了北海，面对曹操的大军却未必够用。刘备既怕耽误救援，又想多带些帮手，便和孔融分头行动。": "sān qiān rén gāng jiù le běi hǎi miàn duì cáo cāo de dà jūn què wèi bì gòu yòng liú bèi jì pà dān wù jiù yuán yòu xiǎng duō dài xiē bāng shǒu biàn hé kǒng róng fēn tóu xíng dòng",
+    "刘备进徐州": "liú bèi jìn xú zhōu",
+    "孔融和田楷的两路兵马到了徐州，远远靠山扎营。曹操只好分兵防备，不敢再往前攻城。孔融还想等一等，刘备却担心：“万一城里没粮了，能撑多久？”": "kǒng róng hé tián kǎi de liǎng lù bīng mǎ dào le xú zhōu yuǎn yuǎn kào shān zhā yíng cáo cāo zhǐ hǎo fēn bīng fáng bèi bù gǎn zài wǎng qián gōng chéng kǒng róng hái xiǎng děng yī děng liú bèi què dān xīn wàn yī chéng lǐ méi liáng le néng chēng duō jiǔ",
+    "他留下四千人，交给关羽和赵云接应。自己和张飞带着一千人，直奔徐州。曹将于禁拦路，张飞挺枪迎战，刘备挥动双剑，领兵冲了过去。": "tā liú xià sì qiān rén jiāo gěi guān yǔ hé zhào yún jiē yìng zì jǐ hé zhāng fēi dài zhe yī qiān rén zhí bèn xú zhōu cáo jiàng yú jìn lán lù zhāng fēi tǐng qiāng yíng zhàn liú bèi huī dòng shuāng jiàn lǐng bīng chōng le guò qù",
+    "城头望见一面红旗，上面五个白字“平原刘玄德”。陶谦忙开门迎接，还请糜竺取出掌管徐州的官印，要交给刘备。刘备大吃一惊：“我是来帮忙的，您以为我想占徐州吗？”": "chéng tóu wàng jiàn yī miàn hóng qí shàng miàn wǔ gè bái zì píng yuán liú xuán dé táo qiān máng kāi mén yíng jiē hái qǐng mí zhú qǔ chū zhǎng guǎn xú zhōu de guān yìn yào jiāo gěi liú bèi liú bèi dà chī yī jīng wǒ shì lái bāng máng de nín yǐ wéi wǒ xiǎng zhàn xú zhōu ma",
+    "扎营": "zhā yíng",
+    "选好地方，搭起帐篷，让军队驻下来。": "xuǎn hǎo dì fāng dā qǐ zhàng peng ràng jūn duì zhù xià lái",
+    "接应": "jiē yìng",
+    "守在附近，遇到危险就赶来帮忙。": "shǒu zài fù jìn yù dào wēi xiǎn jiù gǎn lái bāng máng",
+    "玄德": "xuán dé",
+    "刘备的字，古人常用字来称呼别人。": "liú bèi de zì gǔ rén cháng yòng zì lái chēng hu bié rén",
+    "官印": "guān yìn",
+    "官府办事用的印章，这里也代表管理徐州的权力。": "guān fǔ bàn shì yòng de yìn zhāng zhè lǐ yě dài biǎo guǎn lǐ xú zhōu de quán lì",
+    "刘备一共带来五千人，只有一千人进城。剩下的人由谁带领，留在了哪里？": "liú bèi yī gòng dài lái wǔ qiān rén zhǐ yǒu yī qiān rén jìn chéng shèng xià de rén yóu shéi dài lǐng liú zài le nǎ lǐ",
+    "刘备原有三千人，加上借来的两千人，共有五千。四千人留在外面接应，带队的就有公孙瓒借给他的赵云。": "liú bèi yuán yǒu sān qiān rén jiā shàng jiè lái de liǎng qiān rén gòng yǒu wǔ qiān sì qiān rén liú zài wài miàn jiē yìng dài duì de jiù yǒu gōng sūn zàn jiè gěi tā de zhào yún",
+    "曹操为什么退兵": "cáo cāo wèi shén me tuì bīng",
+    "刘备先把让徐州的事放下，写信劝曹操：“害死您父亲的是张闿，陶谦并没有罪。请您先救国家的危难，把私仇放一放。”": "liú bèi xiān bǎ ràng xú zhōu de shì fàng xià xiě xìn quàn cáo cāo hài sǐ nín fù qin de shì zhāng kǎi táo qiān bìng méi yǒu zuì qǐng nín xiān jiù guó jiā de wēi nàn bǎ sī chóu fàng yī fàng",
+    "曹操气得要下令攻城。谋士郭嘉劝他先回封客气的信，让刘备放松戒备。正商量着，快马来报，吕布趁曹操东征，占了兖州大半地方，连濮阳也丢了！": "cáo cāo qì de yào xià lìng gōng chéng móu shì guō jiā quàn tā xiān huí fēng kè qì de xìn ràng liú bèi fàng sōng jiè bèi zhèng shāng liang zhe kuài mǎ lái bào lǚ bù chèn cáo cāo dōng zhēng zhàn le yǎn zhōu dà bàn dì fāng lián pú yáng yě diū le",
+    "曹操急了：“丢了兖州，我可就无家可归了！”郭嘉这回劝他顺水推舟，答应刘备，赶快撤军。": "cáo cāo jí le diū le yǎn zhōu wǒ kě jiù wú jiā kě guī le guō jiā zhè huí quàn tā shùn shuǐ tuī zhōu dā ying liú bèi gǎn kuài chè jūn",
+    "陶谦又要让出徐州。刘备仍旧推辞，只答应驻守附近的小沛，帮他保卫徐州。": "táo qiān yòu yào ràng chū xú zhōu liú bèi réng jiù tuī cí zhǐ dā ying zhù shǒu fù jìn de xiǎo pèi bāng tā bǎo wèi xú zhōu",
+    "私仇": "sī chóu",
+    "个人或自家的仇怨。": "gè rén huò zì jiā de chóu yuàn",
+    "谋士": "móu shì",
+    "替人分析形势、出主意的人。": "tì rén fēn xī xíng shì chū zhǔ yi de rén",
+    "戒备": "jiè bèi",
+    "提防可能发生的危险。": "dī fáng kě néng fā shēng de wēi xiǎn",
+    "顺水推舟": "shùn shuǐ tuī zhōu",
+    "顺着水流推船，比喻借着眼前的机会办事。": "shùn zhe shuǐ liú tuī chuán bǐ yù jiè zhe yǎn qián de jī huì bàn shì",
+    "郭嘉两次都劝曹操好好回信，两次想办的事一样吗？": "guō jiā liǎng cì dōu quàn cáo cāo hǎo hǎo huí xìn liǎng cì xiǎng bàn de shì yī yàng ma",
+    "头一次，他想让刘备放松警惕，方便曹军攻城。兖州告急后，他想让曹操顺着刘备的话撤兵，赶回去守住自己的地盘。": "tóu yī cì tā xiǎng ràng liú bèi fàng sōng jǐng tì fāng biàn cáo jūn gōng chéng yǎn zhōu gào jí hòu tā xiǎng ràng cáo cāo shùn zhe liú bèi de huà chè bīng gǎn huí qù shǒu zhù zì jǐ de dì pán",
+    "濮阳城外又打起来": "pú yáng chéng wài yòu dǎ qǐ lái",
+    "陈宫指着泰山的险路劝吕布：“曹操急着赶回来，咱们把兵埋伏在这里，等曹军走过一半再打。”吕布偏要去濮阳，还放话让曹操安好营再交手。": "chén gōng zhǐ zhe tài shān de xiǎn lù quàn lǚ bù cáo cāo jí zhe gǎn huí lái zán men bǎ bīng mái fú zài zhè lǐ děng cáo jūn zǒu guò yī bàn zài dǎ lǚ bù piān yào qù pú yáng hái fàng huà ràng cáo cāo ān hǎo yíng zài jiāo shǒu",
+    "第一仗，吕布亲自冲锋，曹军果然败退了几十里。可是，曹将于禁在山上望见濮阳城西有座营寨，守兵很少。他劝曹操趁夜去夺西寨。": "dì yī zhàng lǚ bù qīn zì chōng fēng cáo jūn guǒ rán bài tuì le jǐ shí lǐ kě shì cáo jiàng yú jìn zài shān shàng wàng jiàn pú yáng chéng xī yǒu zuò yíng zhài shǒu bīng hěn shǎo tā quàn cáo cāo chèn yè qù duó xī zhài",
+    "另一边，陈宫也想到了西寨。吕布起初还笑曹操刚打了败仗，哪敢再来？听了陈宫的劝告，才派高顺等人去增援。等高顺赶到，西寨已经换了主人。": "lìng yī biān chén gōng yě xiǎng dào le xī zhài lǚ bù qǐ chū hái xiào cáo cāo gāng dǎ le bài zhàng nǎ gǎn zài lái tīng le chén gōng de quàn gào cái pài gāo shùn děng rén qù zēng yuán děng gāo shùn gǎn dào xī zhài yǐ jīng huàn le zhǔ rén",
+    "埋伏": "mái fú",
+    "藏好人马，等对方走近再突然出击。": "cáng hǎo rén mǎ děng duì fāng zǒu jìn zài tū rán chū jī",
+    "冲锋": "chōng fēng",
+    "带头向敌阵冲过去。": "dài tóu xiàng dí zhèn chōng guò qù",
+    "营寨": "yíng zhài",
+    "军队停驻的地方，四周有栅栏等防护。": "jūn duì tíng zhù de dì fāng sì zhōu yǒu zhà lán děng fáng hù",
+    "增援": "zēng yuán",
+    "加派人手去支援。": "jiā pài rén shǒu qù zhī yuán",
+    "于禁和陈宫都盯上了西寨，两人各自在担心什么、盼什么？": "yú jìn hé chén gōng dōu dīng shàng le xī zhài liǎng rén gè zì zài dān xīn shén me pàn shén me",
+    "于禁盼着守兵以为曹军刚败、不敢再来，好趁他们松懈夺寨。陈宫担心的恰好是这件事。吕布开头那句话，正好让于禁猜中了。": "yú jìn pàn zhe shǒu bīng yǐ wéi cáo jūn gāng bài bù gǎn zài lái hǎo chèn tā men sōng xiè duó zhài chén gōng dān xīn de qià hǎo shì zhè jiàn shì lǚ bù kāi tóu nà jù huà zhèng hǎo ràng yú jìn cāi zhòng le",
+    "典韦回身救曹操": "diǎn wéi huí shēn jiù cáo cāo",
+    "高顺连夜来夺西寨。天快亮时，西边战鼓响起，吕布也到了。曹操弃寨往北，山后闪出一队兵马。他又往西，四员将领拦住去路，箭像急雨一样射来。": "gāo shùn lián yè lái duó xī zhài tiān kuài liàng shí xī biān zhàn gǔ xiǎng qǐ lǚ bù yě dào le cáo cāo qì zhài wǎng běi shān hòu shǎn chū yī duì bīng mǎ tā yòu wǎng xī sì yuán jiàng lǐng lán zhù qù lù jiàn xiàng jí yǔ yī yàng shè lái",
+    "“谁来救我！”曹操大喊。典韦跳下马，把一双大铁戟插在地上，手里换了十几支短戟，吩咐随从：“追兵到了十步远，叫我！”": "shéi lái jiù wǒ cáo cāo dà hǎn diǎn wéi tiào xià mǎ bǎ yī shuāng dà tiě jǐ chā zài dì shàng shǒu lǐ huàn le shí jǐ zhī duǎn jǐ fēn fu suí cóng zhuī bīng dào le shí bù yuǎn jiào wǒ",
+    "“十步了！”“五步再叫我！”“五步了！”典韦这才接连掷出短戟，逼退追兵。他翻身上马，挺起双戟，护着曹操冲出重围。": "shí bù le wǔ bù zài jiào wǒ wǔ bù le diǎn wéi zhè cái jiē lián zhì chū duǎn jǐ bī tuì zhuī bīng tā fān shēn shàng mǎ tǐng qǐ shuāng jǐ hù zhe cáo cāo chōng chū chóng wéi",
+    "好不容易熬到傍晚，身后又是一声大喊。吕布追来了！": "hǎo bù róng yì áo dào bàng wǎn shēn hòu yòu shì yī shēng dà hǎn lǚ bù zhuī lái le",
+    "弃寨": "qì zhài",
+    "放弃原来占据的营寨。": "fàng qì yuán lái zhàn jù de yíng zhài",
+    "戟": "jǐ",
+    "古代的一种兵器，尖头旁边还有横着伸出的刃。": "gǔ dài de yī zhǒng bīng qì jiān tóu páng biān hái yǒu héng zhe shēn chū de rèn",
+    "随从": "suí cóng",
+    "跟在身边办事、帮忙的人。": "gēn zài shēn biān bàn shì bāng máng de rén",
+    "重围": "chóng wéi",
+    "一层又一层的包围。": "yī céng yòu yī céng de bāo wéi",
+    "典韦下了马又上马，手里的兵器也变了。你能顺着这两次动作讲讲他怎样救人吗？": "diǎn wéi xià le mǎ yòu shàng mǎ shǒu lǐ de bīng qì yě biàn le nǐ néng shùn zhe zhè liǎng cì dòng zuò jiǎng jiǎng tā zěn yàng jiù rén ma",
+    "追兵逼近时，他下马用短戟掷向追兵。追兵退开，他又上马用长柄的双戟开路。两次换兵器，一次为了挡住身后的人，一次为了冲过前面的拦截。": "zhuī bīng bī jìn shí tā xià mǎ yòng duǎn jǐ zhì xiàng zhuī bīng zhuī bīng tuì kāi tā yòu shàng mǎ yòng cháng bǐng de shuāng jǐ kāi lù liǎng cì huàn bīng qì yī cì wèi le dǎng zhù shēn hòu de rén yī cì wèi le chōng guò qián miàn de lán jié"
+  }
+}

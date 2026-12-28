@@ -1,0 +1,334 @@
+{
+  "number": 4,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "这六幕故事根据《三国演义》第四回改写。保留董卓废立、曹操献刀、陈宫放走曹操以及吕伯奢一家的悲剧。涉及死亡的部分用平实语言交代。",
+  "characterNames": {
+    "dong-zhuo": "董卓",
+    "lv-bu": "吕布",
+    "cao-cao": "曹操",
+    "wang-yun": "王允",
+    "chen-gong": "陈宫"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "九岁的新皇帝",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "dong-zhuo",
+        "emperor-xian"
+      ],
+      "paragraphs": [
+        "董卓正要杀袁绍，李儒把他拦住了。袁绍提剑离席，把代表官职的符节往洛阳东门一挂，直奔冀州。董卓怕把他逼急了，反倒派人去任命他做渤海太守。",
+        "九月初一，董卓拔剑站在殿上，让李儒当众宣读文书。少帝刘辩被人扶下殿，交出印信，跪下称臣。大臣丁管怒骂董卓，举起手中的象牙板朝他打去，当场被抓，随后遇害。",
+        "九岁的刘协登上皇位，就是汉献帝。刘辩被降为弘农王，和母亲何太后、唐妃一道被锁在永安宫。董卓做了相国，连上殿都能带着剑。"
+      ],
+      "words": [
+        {
+          "term": "符节",
+          "meaning": "古时朝廷授给官员、用来表明身份或权力的凭证。"
+        },
+        {
+          "term": "印信",
+          "meaning": "这里指皇帝用来证明命令有效的印章。"
+        },
+        {
+          "term": "称臣",
+          "meaning": "承认自己是君主的臣子，要服从君主的命令。"
+        },
+        {
+          "term": "相国",
+          "meaning": "古时辅佐君主、总管国家大事的高级官员。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/004/scene-01.webp",
+        "alt": "儿童绘本插画：董卓握剑站在朝堂中央，年幼的刘协走向皇位，大臣们低头站在两旁",
+        "caption": "第1幕 · 董卓换了皇帝 · 据小说创作"
+      },
+      "question": "袁绍已经拔剑顶撞董卓，怎么反倒当上了太守？",
+      "insight": "袁家好几代人做大官，旧部和门生遍布各地。有人提醒董卓，逼得越紧，袁绍越可能召集这些人起兵。给他一个官职，是想用安抚的办法稳住他。"
+    },
+    {
+      "section": 2,
+      "title": "越来越没有人敢说话",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "dong-zhuo",
+        "lv-bu"
+      ],
+      "paragraphs": [
+        "永安宫里，吃的穿的越来越少。刘辩看见一对燕子飞过院子，写诗怀念从前的宫殿。诗传到董卓手里，他便抓住诗里的怨言，派李儒带人进宫。",
+        "李儒端上一杯毒酒，说是董卓送的寿酒。何太后立刻说：“既是寿酒，你先喝！”唐妃跪下，求他让自己替刘辩喝。李儒不答应，三个人都遇害了。",
+        "董卓又命士兵袭击正在过节的村民，回城却说自己打了胜仗。军官伍孚把短刀藏进朝服，趁董卓上朝时行刺。董卓抓住了他，吕布赶来将他按倒。伍孚被杀后，董卓出入总带着披甲的卫兵。"
+      ],
+      "words": [
+        {
+          "term": "寿酒",
+          "meaning": "为祝人健康长寿而敬的酒。"
+        },
+        {
+          "term": "朝服",
+          "meaning": "古时官员上朝时穿的礼服。"
+        },
+        {
+          "term": "行刺",
+          "meaning": "趁人没有防备，设法杀害对方。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/004/scene-02.webp",
+        "alt": "儿童绘本插画：董卓在士兵保护下走过朝堂，吕布持戟随行，大臣们低头退到两旁",
+        "caption": "第2幕 · 大臣们害怕董卓 · 据小说创作"
+      },
+      "question": "何太后只说了一句“你先喝”，就让李儒的话露出了什么破绽？",
+      "insight": "按李儒的说法，这是一杯祝人长寿的好酒。何太后请他先喝，他却发了怒，还叫武士拿来短刀和白绸。这下，连他自己也没法把送酒说成是祝福了。"
+    },
+    {
+      "section": 3,
+      "title": "别人哭，曹操却笑了",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "wang-yun",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "袁绍从渤海送来一封密信，请王允找机会除掉董卓。王允想和老臣们商量，又怕董卓起疑，便说自己过生日，请大家晚上来喝酒。",
+        "客人们赶来祝寿，主人却捂着脸哭了。王允说出实情，叹道：“大汉的江山就要断送在董卓手里了！”众人跟着落泪，忽听一阵拍手大笑：“从晚上哭到天亮，再从天亮哭到晚上，能把董卓哭死吗？”",
+        "王允一看，是曹操！曹操说：“我替董卓办事，为的就是能走到他身边。请把您的七星宝刀借给我！”他把酒洒在地上发了誓，王允便把刀交给了他。"
+      ],
+      "words": [
+        {
+          "term": "密信",
+          "meaning": "只有特定的人才能知道内容的信。"
+        },
+        {
+          "term": "祝寿",
+          "meaning": "向过生日的长辈道贺，祝他长寿。"
+        },
+        {
+          "term": "七星宝刀",
+          "meaning": "小说中王允珍藏的一把短刀，刀上镶着珍宝。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/004/scene-03.webp",
+        "alt": "儿童绘本插画：王允把七星宝刀交给曹操，桌边的大臣们神情紧张",
+        "caption": "第3幕 · 王允把刀借给曹操 · 据小说创作"
+      },
+      "question": "王允装作过生日，曹操装作替董卓做事。他们各自想靠近谁？",
+      "insight": "王允得找个由头，才能把大臣们聚到一处。曹操得先让董卓信任自己，才有机会接近他。都是借一件平常事，藏起一件危险的事。"
+    },
+    {
+      "section": 4,
+      "title": "拔刀变成了献刀",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "dong-zhuo",
+        "lv-bu"
+      ],
+      "paragraphs": [
+        "第二天，曹操带刀走进相府。董卓问他怎么来迟了。曹操说马瘦，跑不快。董卓便叫吕布去给他挑匹好马。",
+        "吕布走了，董卓力气大，曹操还不敢动手。等董卓转身面朝里躺下，曹操赶紧拔刀。不料董卓从穿衣镜里看得清清楚楚，猛一回身：“孟德，你干什么？”门外，吕布已牵马回来了！",
+        "曹操顺势跪下，双手捧刀：“我有一把宝刀，特来献给您！”董卓接过刀，带他去看马。曹操说想试骑，出了相府便快马加鞭，直奔东门。等董卓派人去找他，他早已逃出了洛阳。"
+      ],
+      "words": [
+        {
+          "term": "相府",
+          "meaning": "这里指董卓担任相国时住的府邸。"
+        },
+        {
+          "term": "孟德",
+          "meaning": "曹操的字。古人除了名，还有一个供别人称呼自己的字。"
+        },
+        {
+          "term": "快马加鞭",
+          "meaning": "给跑得很快的马再加一鞭，催它跑得更快。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/004/scene-04.webp",
+        "alt": "儿童绘本插画：曹操跪着双手托起七星宝刀，董卓回身盯着他，吕布牵马站在门外",
+        "caption": "第4幕 · 曹操临时改口献刀 · 据小说创作"
+      },
+      "question": "同一匹好马，怎么前后帮了曹操两次？",
+      "insight": "为了给曹操挑马，吕布离开了董卓身边，曹操才等到拔刀的机会。吕布把马牵回来后，曹操又借试马离开相府。开头那一句“马瘦”，到这里又派上了用场。"
+    },
+    {
+      "section": 5,
+      "title": "县令打开了牢门",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "cao-cao",
+        "chen-gong"
+      ],
+      "paragraphs": [
+        "董卓命人画下曹操的相貌，悬赏捉人。曹操在中牟县被守关士兵拿住。他自称是个姓皇甫的客商，县令盯着他看了好一会儿：“我在洛阳见过你，你是曹操！先关起来，明天送京领赏。”",
+        "到了半夜，县令悄悄带他到后院，叫身边的人退下，问他为什么要刺杀董卓。曹操说：“我想为国除害。这次没成，我打算回乡，借皇帝的名义发一道假诏书，请各地诸侯一起起兵。”",
+        "县令亲手给他松绑，请他上座，向他行礼。曹操这才知道他叫陈宫。当天夜里，陈宫弃了官，换下官服，和曹操各骑一匹马走了。"
+      ],
+      "words": [
+        {
+          "term": "悬赏",
+          "meaning": "公开说好，谁能办成指定的事，就给谁奖赏。"
+        },
+        {
+          "term": "客商",
+          "meaning": "到外地做买卖的人。"
+        },
+        {
+          "term": "诏书",
+          "meaning": "皇帝发布的书面命令。"
+        },
+        {
+          "term": "诸侯",
+          "meaning": "这里指在各地掌握军队和地盘的首领。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/004/scene-05.webp",
+        "alt": "儿童绘本插画：夜里的县衙后院，陈宫解开曹操手上的绳子，两匹马停在门边",
+        "caption": "第5幕 · 陈宫放走曹操 · 据小说创作"
+      },
+      "question": "白天县令说要送京领赏，夜里他做了哪些让曹操意外的事？",
+      "insight": "他把人带到后院单独问话，听完曹操的打算，又亲自松绑、让座、行礼。等他说出自己的名字，两人已从审问者和囚犯变成了同路人。"
+    },
+    {
+      "section": 6,
+      "title": "一句话听错以后",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "cao-cao",
+        "chen-gong"
+      ],
+      "paragraphs": [
+        "两人到吕伯奢家借宿。他是曹操父亲的结义兄弟，骑驴出门买酒。庄后传来磨刀声，有人问：“绑起来再杀，怎么样？”曹操认定对方要抓他们，和陈宫拔剑闯入，错杀了八口人。到了厨房，才看见一头捆好的猪。",
+        "半路碰上吕伯奢，驴鞍上挂着两瓶酒。他热情地招呼两人回去吃饭。曹操怕他到家后带人来追，竟又掉头杀了他。陈宫惊问：“刚才是误会，这回呢？”",
+        "曹操说：“宁可我对不起天下人，也不让天下人对不起我。”夜里，曹操在客店睡着了。陈宫越想越心寒，起了拔剑杀他的念头。"
+      ],
+      "words": [
+        {
+          "term": "借宿",
+          "meaning": "在别人家暂住一晚。"
+        },
+        {
+          "term": "驴鞍",
+          "meaning": "装在驴背上、方便人骑坐的用具。"
+        },
+        {
+          "term": "心寒",
+          "meaning": "因别人的做法感到害怕和失望。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/004/scene-06.webp",
+        "alt": "儿童绘本插画：月夜客店里曹操已经睡着，陈宫坐在灯边神情失望，剑放在身旁",
+        "caption": "第6幕 · 陈宫开始怀疑曹操 · 据小说创作"
+      },
+      "question": "磨刀声、“绑起来再杀”、驴鞍上的两瓶酒，哪一处能帮你发现曹操猜错了？",
+      "insight": "前两条线索都没有说要杀谁。厨房里的猪解开了谜，两瓶酒又证实吕伯奢确实去买酒待客。陈宫难以接受的是，曹操已经知道真相，仍然杀了回来的主人。"
+    }
+  ],
+  "pinyin": {
+    "废汉帝陈留为皇 谋董贼孟德献刀": "fèi hàn dì chén liú wéi huáng móu dǒng zéi mèng dé xiàn dāo",
+    "九岁的新皇帝": "jiǔ suì de xīn huáng dì",
+    "董卓换了皇帝": "dǒng zhuó huàn le huáng dì",
+    "董卓正要杀袁绍，李儒把他拦住了。袁绍提剑离席，把代表官职的符节往洛阳东门一挂，直奔冀州。董卓怕把他逼急了，反倒派人去任命他做渤海太守。": "dǒng zhuó zhèng yào shā yuán shào lǐ rú bǎ tā lán zhù le yuán shào tí jiàn lí xí bǎ dài biǎo guān zhí de fú jié wǎng luò yáng dōng mén yī guà zhí bèn jì zhōu dǒng zhuó pà bǎ tā bī jí le fǎn dào pài rén qù rèn mìng tā zuò bó hǎi tài shǒu",
+    "九月初一，董卓拔剑站在殿上，让李儒当众宣读文书。少帝刘辩被人扶下殿，交出印信，跪下称臣。大臣丁管怒骂董卓，举起手中的象牙板朝他打去，当场被抓，随后遇害。": "jiǔ yuè chū yī dǒng zhuó bá jiàn zhàn zài diàn shàng ràng lǐ rú dāng zhòng xuān dú wén shū shào dì liú biàn bèi rén fú xià diàn jiāo chū yìn xìn guì xià chēng chén dà chén dīng guǎn nù mà dǒng zhuó jǔ qǐ shǒu zhōng de xiàng yá bǎn cháo tā dǎ qù dāng chǎng bèi zhuā suí hòu yù hài",
+    "九岁的刘协登上皇位，就是汉献帝。刘辩被降为弘农王，和母亲何太后、唐妃一道被锁在永安宫。董卓做了相国，连上殿都能带着剑。": "jiǔ suì de liú xié dēng shàng huáng wèi jiù shì hàn xiàn dì liú biàn bèi jiàng wéi hóng nóng wáng hé mǔ qin hé tài hòu táng fēi yī dào bèi suǒ zài yǒng ān gōng dǒng zhuó zuò le xiàng guó lián shàng diàn dōu néng dài zhe jiàn",
+    "符节": "fú jié",
+    "古时朝廷授给官员、用来表明身份或权力的凭证。": "gǔ shí cháo tíng shòu gěi guān yuán yòng lái biǎo míng shēn fèn huò quán lì de píng zhèng",
+    "印信": "yìn xìn",
+    "这里指皇帝用来证明命令有效的印章。": "zhè lǐ zhǐ huáng dì yòng lái zhèng míng mìng lìng yǒu xiào de yìn zhāng",
+    "称臣": "chēng chén",
+    "承认自己是君主的臣子，要服从君主的命令。": "chéng rèn zì jǐ shì jūn zhǔ de chén zǐ yào fú cóng jūn zhǔ de mìng lìng",
+    "相国": "xiàng guó",
+    "古时辅佐君主、总管国家大事的高级官员。": "gǔ shí fǔ zuǒ jūn zhǔ zǒng guǎn guó jiā dà shì de gāo jí guān yuán",
+    "袁绍已经拔剑顶撞董卓，怎么反倒当上了太守？": "yuán shào yǐ jīng bá jiàn dǐng zhuàng dǒng zhuó zěn me fǎn dào dāng shàng le tài shǒu",
+    "袁家好几代人做大官，旧部和门生遍布各地。有人提醒董卓，逼得越紧，袁绍越可能召集这些人起兵。给他一个官职，是想用安抚的办法稳住他。": "yuán jiā hǎo jǐ dài rén zuò dà guān jiù bù hé mén shēng biàn bù gè dì yǒu rén tí xǐng dǒng zhuó bī de yuè jǐn yuán shào yuè kě néng zhào jí zhè xiē rén qǐ bīng gěi tā yī gè guān zhí shì xiǎng yòng ān fǔ de bàn fǎ wěn zhù tā",
+    "越来越没有人敢说话": "yuè lái yuè méi yǒu rén gǎn shuō huà",
+    "大臣们害怕董卓": "dà chén men hài pà dǒng zhuó",
+    "永安宫里，吃的穿的越来越少。刘辩看见一对燕子飞过院子，写诗怀念从前的宫殿。诗传到董卓手里，他便抓住诗里的怨言，派李儒带人进宫。": "yǒng ān gōng lǐ chī de chuān de yuè lái yuè shǎo liú biàn kàn jiàn yī duì yàn zi fēi guò yuàn zi xiě shī huái niàn cóng qián de gōng diàn shī chuán dào dǒng zhuó shǒu lǐ tā biàn zhuā zhù shī lǐ de yuàn yán pài lǐ rú dài rén jìn gōng",
+    "李儒端上一杯毒酒，说是董卓送的寿酒。何太后立刻说：“既是寿酒，你先喝！”唐妃跪下，求他让自己替刘辩喝。李儒不答应，三个人都遇害了。": "lǐ rú duān shàng yī bēi dú jiǔ shuō shì dǒng zhuó sòng de shòu jiǔ hé tài hòu lì kè shuō jì shì shòu jiǔ nǐ xiān hē táng fēi guì xià qiú tā ràng zì jǐ tì liú biàn hē lǐ rú bù dā ying sān gè rén dōu yù hài le",
+    "董卓又命士兵袭击正在过节的村民，回城却说自己打了胜仗。军官伍孚把短刀藏进朝服，趁董卓上朝时行刺。董卓抓住了他，吕布赶来将他按倒。伍孚被杀后，董卓出入总带着披甲的卫兵。": "dǒng zhuó yòu mìng shì bīng xí jī zhèng zài guò jié de cūn mín huí chéng què shuō zì jǐ dǎ le shèng zhàng jūn guān wǔ fú bǎ duǎn dāo cáng jìn cháo fú chèn dǒng zhuó shàng cháo shí xíng cì dǒng zhuó zhuā zhù le tā lǚ bù gǎn lái jiāng tā àn dǎo wǔ fú bèi shā hòu dǒng zhuó chū rù zǒng dài zhe pī jiǎ de wèi bīng",
+    "寿酒": "shòu jiǔ",
+    "为祝人健康长寿而敬的酒。": "wèi zhù rén jiàn kāng cháng shòu ér jìng de jiǔ",
+    "朝服": "cháo fú",
+    "古时官员上朝时穿的礼服。": "gǔ shí guān yuán shàng cháo shí chuān de lǐ fú",
+    "行刺": "xíng cì",
+    "趁人没有防备，设法杀害对方。": "chèn rén méi yǒu fáng bèi shè fǎ shā hài duì fāng",
+    "何太后只说了一句“你先喝”，就让李儒的话露出了什么破绽？": "hé tài hòu zhǐ shuō le yī jù nǐ xiān hē jiù ràng lǐ rú de huà lù chū le shén me pò zhàn",
+    "按李儒的说法，这是一杯祝人长寿的好酒。何太后请他先喝，他却发了怒，还叫武士拿来短刀和白绸。这下，连他自己也没法把送酒说成是祝福了。": "àn lǐ rú de shuō fǎ zhè shì yī bēi zhù rén cháng shòu de hǎo jiǔ hé tài hòu qǐng tā xiān hē tā què fā le nù hái jiào wǔ shì ná lái duǎn dāo hé bái chóu zhè xià lián tā zì jǐ yě méi fǎ bǎ sòng jiǔ shuō chéng shì zhù fú le",
+    "别人哭，曹操却笑了": "bié rén kū cáo cāo què xiào le",
+    "王允把刀借给曹操": "wáng yǔn bǎ dāo jiè gěi cáo cāo",
+    "袁绍从渤海送来一封密信，请王允找机会除掉董卓。王允想和老臣们商量，又怕董卓起疑，便说自己过生日，请大家晚上来喝酒。": "yuán shào cóng bó hǎi sòng lái yī fēng mì xìn qǐng wáng yǔn zhǎo jī huì chú diào dǒng zhuó wáng yǔn xiǎng hé lǎo chén men shāng liang yòu pà dǒng zhuó qǐ yí biàn shuō zì jǐ guò shēng rì qǐng dà jiā wǎn shàng lái hē jiǔ",
+    "客人们赶来祝寿，主人却捂着脸哭了。王允说出实情，叹道：“大汉的江山就要断送在董卓手里了！”众人跟着落泪，忽听一阵拍手大笑：“从晚上哭到天亮，再从天亮哭到晚上，能把董卓哭死吗？”": "kè rén men gǎn lái zhù shòu zhǔ rén què wǔ zhe liǎn kū le wáng yǔn shuō chū shí qíng tàn dào dà hàn de jiāng shān jiù yào duàn sòng zài dǒng zhuó shǒu lǐ le zhòng rén gēn zhe luò lèi hū tīng yī zhèn pāi shǒu dà xiào cóng wǎn shàng kū dào tiān liàng zài cóng tiān liàng kū dào wǎn shàng néng bǎ dǒng zhuó kū sǐ ma",
+    "王允一看，是曹操！曹操说：“我替董卓办事，为的就是能走到他身边。请把您的七星宝刀借给我！”他把酒洒在地上发了誓，王允便把刀交给了他。": "wáng yǔn yī kàn shì cáo cāo cáo cāo shuō wǒ tì dǒng zhuó bàn shì wèi de jiù shì néng zǒu dào tā shēn biān qǐng bǎ nín de qī xīng bǎo dāo jiè gěi wǒ tā bǎ jiǔ sǎ zài dì shàng fā le shì wáng yǔn biàn bǎ dāo jiāo gěi le tā",
+    "密信": "mì xìn",
+    "只有特定的人才能知道内容的信。": "zhǐ yǒu tè dìng de rén cái néng zhī dào nèi róng de xìn",
+    "祝寿": "zhù shòu",
+    "向过生日的长辈道贺，祝他长寿。": "xiàng guò shēng rì de zhǎng bèi dào hè zhù tā cháng shòu",
+    "七星宝刀": "qī xīng bǎo dāo",
+    "小说中王允珍藏的一把短刀，刀上镶着珍宝。": "xiǎo shuō zhōng wáng yǔn zhēn cáng de yī bǎ duǎn dāo dāo shàng xiāng zhe zhēn bǎo",
+    "王允装作过生日，曹操装作替董卓做事。他们各自想靠近谁？": "wáng yǔn zhuāng zuò guò shēng rì cáo cāo zhuāng zuò tì dǒng zhuó zuò shì tā men gè zì xiǎng kào jìn shéi",
+    "王允得找个由头，才能把大臣们聚到一处。曹操得先让董卓信任自己，才有机会接近他。都是借一件平常事，藏起一件危险的事。": "wáng yǔn děi zhǎo gè yóu tou cái néng bǎ dà chén men jù dào yī chù cáo cāo děi xiān ràng dǒng zhuó xìn rèn zì jǐ cái yǒu jī huì jiē jìn tā dōu shì jiè yī jiàn píng cháng shì cáng qǐ yī jiàn wēi xiǎn de shì",
+    "拔刀变成了献刀": "bá dāo biàn chéng le xiàn dāo",
+    "曹操临时改口献刀": "cáo cāo lín shí gǎi kǒu xiàn dāo",
+    "第二天，曹操带刀走进相府。董卓问他怎么来迟了。曹操说马瘦，跑不快。董卓便叫吕布去给他挑匹好马。": "dì èr tiān cáo cāo dài dāo zǒu jìn xiàng fǔ dǒng zhuó wèn tā zěn me lái chí le cáo cāo shuō mǎ shòu pǎo bù kuài dǒng zhuó biàn jiào lǚ bù qù gěi tā tiāo pǐ hǎo mǎ",
+    "吕布走了，董卓力气大，曹操还不敢动手。等董卓转身面朝里躺下，曹操赶紧拔刀。不料董卓从穿衣镜里看得清清楚楚，猛一回身：“孟德，你干什么？”门外，吕布已牵马回来了！": "lǚ bù zǒu le dǒng zhuó lì qì dà cáo cāo hái bù gǎn dòng shǒu děng dǒng zhuó zhuǎn shēn miàn cháo lǐ tǎng xià cáo cāo gǎn jǐn bá dāo bù liào dǒng zhuó cóng chuān yī jìng lǐ kàn de qīng qīng chǔ chǔ měng yī huí shēn mèng dé nǐ gàn shén me mén wài lǚ bù yǐ qiān mǎ huí lái le",
+    "曹操顺势跪下，双手捧刀：“我有一把宝刀，特来献给您！”董卓接过刀，带他去看马。曹操说想试骑，出了相府便快马加鞭，直奔东门。等董卓派人去找他，他早已逃出了洛阳。": "cáo cāo shùn shì guì xià shuāng shǒu pěng dāo wǒ yǒu yī bǎ bǎo dāo tè lái xiàn gěi nín dǒng zhuó jiē guò dāo dài tā qù kàn mǎ cáo cāo shuō xiǎng shì qí chū le xiàng fǔ biàn kuài mǎ jiā biān zhí bèn dōng mén děng dǒng zhuó pài rén qù zhǎo tā tā zǎo yǐ táo chū le luò yáng",
+    "相府": "xiàng fǔ",
+    "这里指董卓担任相国时住的府邸。": "zhè lǐ zhǐ dǒng zhuó dān rèn xiàng guó shí zhù de fǔ dǐ",
+    "孟德": "mèng dé",
+    "曹操的字。古人除了名，还有一个供别人称呼自己的字。": "cáo cāo de zì gǔ rén chú le míng hái yǒu yī gè gōng bié rén chēng hu zì jǐ de zì",
+    "快马加鞭": "kuài mǎ jiā biān",
+    "给跑得很快的马再加一鞭，催它跑得更快。": "gěi pǎo de hěn kuài de mǎ zài jiā yī biān cuī tā pǎo de gèng kuài",
+    "同一匹好马，怎么前后帮了曹操两次？": "tóng yī pǐ hǎo mǎ zěn me qián hòu bāng le cáo cāo liǎng cì",
+    "为了给曹操挑马，吕布离开了董卓身边，曹操才等到拔刀的机会。吕布把马牵回来后，曹操又借试马离开相府。开头那一句“马瘦”，到这里又派上了用场。": "wèi le gěi cáo cāo tiāo mǎ lǚ bù lí kāi le dǒng zhuó shēn biān cáo cāo cái děng dào bá dāo de jī huì lǚ bù bǎ mǎ qiān huí lái hòu cáo cāo yòu jiè shì mǎ lí kāi xiàng fǔ kāi tóu nà yī jù mǎ shòu dào zhè lǐ yòu pài shàng le yòng chǎng",
+    "县令打开了牢门": "xiàn lìng dǎ kāi le láo mén",
+    "陈宫放走曹操": "chén gōng fàng zǒu cáo cāo",
+    "董卓命人画下曹操的相貌，悬赏捉人。曹操在中牟县被守关士兵拿住。他自称是个姓皇甫的客商，县令盯着他看了好一会儿：“我在洛阳见过你，你是曹操！先关起来，明天送京领赏。”": "dǒng zhuó mìng rén huà xià cáo cāo de xiàng mào xuán shǎng zhuō rén cáo cāo zài zhōng mù xiàn bèi shǒu guān shì bīng ná zhù tā zì chēng shì gè xìng huáng fǔ de kè shāng xiàn lìng dīng zhe tā kàn le hǎo yī huì er wǒ zài luò yáng jiàn guò nǐ nǐ shì cáo cāo xiān guān qǐ lái míng tiān sòng jīng lǐng shǎng",
+    "到了半夜，县令悄悄带他到后院，叫身边的人退下，问他为什么要刺杀董卓。曹操说：“我想为国除害。这次没成，我打算回乡，借皇帝的名义发一道假诏书，请各地诸侯一起起兵。”": "dào le bàn yè xiàn lìng qiāo qiāo dài tā dào hòu yuàn jiào shēn biān de rén tuì xià wèn tā wèi shén me yào cì shā dǒng zhuó cáo cāo shuō wǒ xiǎng wèi guó chú hài zhè cì méi chéng wǒ dǎ suan huí xiāng jiè huáng dì de míng yì fā yī dào jiǎ zhào shū qǐng gè dì zhū hóu yī qǐ qǐ bīng",
+    "县令亲手给他松绑，请他上座，向他行礼。曹操这才知道他叫陈宫。当天夜里，陈宫弃了官，换下官服，和曹操各骑一匹马走了。": "xiàn lìng qīn shǒu gěi tā sōng bǎng qǐng tā shàng zuò xiàng tā xíng lǐ cáo cāo zhè cái zhī dào tā jiào chén gōng dàng tiān yè lǐ chén gōng qì le guān huàn xià guān fú hé cáo cāo gè qí yī pǐ mǎ zǒu le",
+    "悬赏": "xuán shǎng",
+    "公开说好，谁能办成指定的事，就给谁奖赏。": "gōng kāi shuō hǎo shéi néng bàn chéng zhǐ dìng de shì jiù gěi shéi jiǎng shǎng",
+    "客商": "kè shāng",
+    "到外地做买卖的人。": "dào wài dì zuò mǎi mai de rén",
+    "诏书": "zhào shū",
+    "皇帝发布的书面命令。": "huáng dì fā bù de shū miàn mìng lìng",
+    "诸侯": "zhū hóu",
+    "这里指在各地掌握军队和地盘的首领。": "zhè lǐ zhǐ zài gè dì zhǎng wò jūn duì hé dì pán de shǒu lǐng",
+    "白天县令说要送京领赏，夜里他做了哪些让曹操意外的事？": "bái tiān xiàn lìng shuō yào sòng jīng lǐng shǎng yè lǐ tā zuò le nǎ xiē ràng cáo cāo yì wài de shì",
+    "他把人带到后院单独问话，听完曹操的打算，又亲自松绑、让座、行礼。等他说出自己的名字，两人已从审问者和囚犯变成了同路人。": "tā bǎ rén dài dào hòu yuàn dān dú wèn huà tīng wán cáo cāo de dǎ suan yòu qīn zì sōng bǎng ràng zuò xíng lǐ děng tā shuō chū zì jǐ de míng zi liǎng rén yǐ cóng shěn wèn zhě hé qiú fàn biàn chéng le tóng lù rén",
+    "一句话听错以后": "yī jù huà tīng cuò yǐ hòu",
+    "陈宫开始怀疑曹操": "chén gōng kāi shǐ huái yí cáo cāo",
+    "两人到吕伯奢家借宿。他是曹操父亲的结义兄弟，骑驴出门买酒。庄后传来磨刀声，有人问：“绑起来再杀，怎么样？”曹操认定对方要抓他们，和陈宫拔剑闯入，错杀了八口人。到了厨房，才看见一头捆好的猪。": "liǎng rén dào lǚ bó shē jiā jiè sù tā shì cáo cāo fù qin de jié yì xiōng dì qí lǘ chū mén mǎi jiǔ zhuāng hòu chuán lái mó dāo shēng yǒu rén wèn bǎng qǐ lái zài shā zěn me yàng cáo cāo rèn dìng duì fāng yào zhuā tā men hé chén gōng bá jiàn chuǎng rù cuò shā le bā kǒu rén dào le chú fáng cái kàn jiàn yī tóu kǔn hǎo de zhū",
+    "半路碰上吕伯奢，驴鞍上挂着两瓶酒。他热情地招呼两人回去吃饭。曹操怕他到家后带人来追，竟又掉头杀了他。陈宫惊问：“刚才是误会，这回呢？”": "bàn lù pèng shàng lǚ bó shē lǘ ān shàng guà zhe liǎng píng jiǔ tā rè qíng de zhāo hu liǎng rén huí qù chī fàn cáo cāo pà tā dào jiā hòu dài rén lái zhuī jìng yòu diào tóu shā le tā chén gōng jīng wèn gāng cái shì wù huì zhè huí ne",
+    "曹操说：“宁可我对不起天下人，也不让天下人对不起我。”夜里，曹操在客店睡着了。陈宫越想越心寒，起了拔剑杀他的念头。": "cáo cāo shuō nìng kě wǒ duì bù qǐ tiān xià rén yě bù ràng tiān xià rén duì bù qǐ wǒ yè lǐ cáo cāo zài kè diàn shuì zháo le chén gōng yuè xiǎng yuè xīn hán qǐ le bá jiàn shā tā de niàn tou",
+    "借宿": "jiè sù",
+    "在别人家暂住一晚。": "zài bié rén jiā zàn zhù yī wǎn",
+    "驴鞍": "lǘ ān",
+    "装在驴背上、方便人骑坐的用具。": "zhuāng zài lǘ bèi shàng fāng biàn rén qí zuò de yòng jù",
+    "心寒": "xīn hán",
+    "因别人的做法感到害怕和失望。": "yīn bié rén de zuò fǎ gǎn dào hài pà hé shī wàng",
+    "磨刀声、“绑起来再杀”、驴鞍上的两瓶酒，哪一处能帮你发现曹操猜错了？": "mó dāo shēng bǎng qǐ lái zài shā lǘ ān shàng de liǎng píng jiǔ nǎ yī chù néng bāng nǐ fā xiàn cáo cāo cāi cuò le",
+    "前两条线索都没有说要杀谁。厨房里的猪解开了谜，两瓶酒又证实吕伯奢确实去买酒待客。陈宫难以接受的是，曹操已经知道真相，仍然杀了回来的主人。": "qián liǎng tiáo xiàn suǒ dōu méi yǒu shuō yào shā shéi chú fáng lǐ de zhū jiě kāi le mí liǎng píng jiǔ yòu zhèng shí lǚ bó shē què shí qù mǎi jiǔ dài kè chén gōng nán yǐ jiē shòu de shì cáo cāo yǐ jīng zhī dào zhēn xiàng réng rán shā le huí lái de zhǔ rén"
+  }
+}

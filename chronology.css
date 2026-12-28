@@ -1,0 +1,778 @@
+/* The seven woodcuts share one horizon and a single moving solar disc. */
+.timeline-band {
+  --scene: 65px;
+  --node: 20px;
+  --date: 31px;
+  --event: 23px;
+  --ease-out: cubic-bezier(0.22, 0.71, 0.22, 1);
+  position: relative;
+  isolation: isolate;
+  padding: 5px 0 11px;
+  background: linear-gradient(#faf6ed 0%, #f6efdf 48%, #f9f4e9 78%, #f7f1e6);
+  border-bottom: 1px solid #cfc1aa;
+}
+.timeline-band::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: url('assets/patterns/chronology.svg') center top / max(1200px, 100%) 100% no-repeat;
+  opacity: 0.34;
+  mask-image: linear-gradient(
+    90deg,
+    #000,
+    #0005 var(--page-inset),
+    #0005 calc(var(--page-inset) + 148px),
+    #000 calc(var(--page-inset) + 245px)
+  );
+}
+.timeline-layout {
+  display: grid;
+  grid-template-columns: 188px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+}
+.chronology-caption {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  padding: 3px 0;
+  font-family: var(--serif);
+  margin-top: 6px;
+}
+.chronology-caption::after {
+  content: '';
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 1px;
+  background: linear-gradient(transparent, #b39c76 20% 80%, transparent);
+}
+.chronology-kicker {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: #85643a;
+}
+.chronology-caption h2 {
+  font-size: 23px;
+  letter-spacing: 0.055em;
+  margin: 0;
+}
+.chronology-range,
+.chronology-hint {
+  grid-area: 3/1;
+  color: #776550;
+  font: 14px/1.5 var(--serif);
+  letter-spacing: 0.085em;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  transition:
+    opacity 0.25s,
+    transform 0.35s var(--ease-out);
+}
+.chronology-range i {
+  width: 34px;
+  height: 1px;
+  background: #b69b6e;
+}
+.chronology-hint {
+  opacity: 0;
+  color: var(--red);
+  transform: translateY(4px);
+  letter-spacing: 0.04em;
+}
+.era-toggle {
+  grid-area: 3/1;
+  justify-self: end;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: -6px 18px -6px 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #906933;
+  border-radius: 50%;
+}
+.era-toggle::before,
+.era-toggle::after {
+  content: '';
+  grid-area: 1/1;
+}
+.era-toggle::before {
+  width: 19px;
+  height: 19px;
+  border: 1px solid currentColor;
+  opacity: 0.72;
+  border-radius: 50%;
+}
+.era-toggle::after {
+  width: 6px;
+  height: 8px;
+  border-inline: 2px solid currentColor;
+}
+.era-toggle.stopped::after {
+  width: 7px;
+  height: 9px;
+  border: 0;
+  background: currentColor;
+  clip-path: polygon(12% 0, 100% 50%, 12% 100%);
+}
+.era-toggle:is(:hover, :focus-visible, .stopped) {
+  color: var(--red);
+}
+.timeline-band.still :is(.era-toggle, .era-river) {
+  display: none;
+}
+.era-arrows {
+  display: none;
+}
+.timeline-scroll {
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: none;
+}
+.timeline-scroll::-webkit-scrollbar {
+  display: none;
+}
+.timeline {
+  position: relative;
+  display: grid;
+  overflow: clip;
+  grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+  --rail-y: calc(var(--scene) + var(--node) / 2);
+}
+.era-rail,
+.era-marker {
+  position: absolute;
+  pointer-events: none;
+}
+.era-rail {
+  top: var(--rail-y);
+  left: 0;
+  right: 0;
+  height: 1px;
+  transform-origin: left;
+  background: linear-gradient(90deg, transparent, #b69965 6%, #9c7b4f 52%, #b69965 94%, transparent);
+}
+.era-rail::before {
+  content: '';
+  position: absolute;
+  inset: -2px 0;
+  opacity: 0.57;
+  background: repeating-linear-gradient(90deg, #a48451 0 1px, transparent 1px 12.5%) center /
+    calc(100% / var(--count)) 100%;
+  mask-image: linear-gradient(90deg, transparent, #000 9% 91%, transparent);
+}
+.era-river {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.era-boat {
+  position: absolute;
+  width: calc(100% / var(--count));
+  top: var(--rail-y);
+  height: 1px;
+  display: grid;
+  justify-items: center;
+  opacity: 0;
+}
+.era-boat svg {
+  position: absolute;
+  bottom: -3px;
+  width: clamp(24px, 31%, 34px);
+  height: auto;
+  transform-origin: 50% 86%;
+  filter: drop-shadow(0 -1px 1px #fffae6) drop-shadow(0 0 3px #fff4cb);
+}
+.era-boat::before {
+  content: '';
+  position: absolute;
+  right: 50%;
+  top: -2px;
+  width: 48%;
+  height: 6px;
+  background: linear-gradient(90deg, transparent, #c67228 52%, #ffda77 80%, #ecc580);
+  clip-path: polygon(0 26%, 100% 15%, 100% 70%, 31% 100%, 72% 61%);
+}
+.era-marker {
+  top: 0;
+  left: 0;
+  width: calc(100% / var(--count));
+  height: var(--scene);
+  transform: translateX(calc(var(--index) * 100%));
+  transition: transform 0.62s var(--ease-out);
+}
+.timeline.restart .era-marker {
+  transition: none;
+  animation: era-arrive 0.7s ease-out;
+}
+.era-sun {
+  position: absolute;
+  width: calc(var(--scene) * 0.8);
+  aspect-ratio: 1;
+  left: 53%;
+  top: 8%;
+  border-radius: 50%;
+  background: linear-gradient(#c45132, #ec9860 68%, #f5ddaf);
+  box-shadow: 0 0 26px #eeb6758a;
+  mask-image: linear-gradient(#000 48%, #0009 78%, transparent);
+}
+.era-sun::after {
+  content: '';
+  position: absolute;
+  width: 130%;
+  height: 100%;
+  top: 0;
+  left: -10%;
+  background: linear-gradient(
+    transparent 27%,
+    #fff3da9c 28% 30%,
+    transparent 31% 56%,
+    #fff3daaa 57% 60%,
+    transparent 61%
+  );
+  clip-path: polygon(48% 0, 100% 0, 100% 38%, 64% 50%, 69% 100%, 0 100%, 0 48%, 63% 37%);
+}
+.era-birds {
+  position: absolute;
+  top: 20%;
+  right: 65%;
+  width: 12px;
+  height: 7px;
+}
+.era-birds i,
+.era-birds::before,
+.era-birds::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #51462e;
+  clip-path: polygon(0 10%, 34% 26%, 53% 54%, 70% 18%, 100% 0, 71% 40%, 54% 91%, 30% 46%);
+}
+.era-birds::before {
+  inset: 7px 12px -5px -9px;
+}
+.era-birds::after {
+  inset: -4px 16px 7px -11px;
+}
+.era-seal {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: var(--rail-y);
+  width: 12px;
+  height: 12px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background: var(--red);
+  box-shadow:
+    0 0 0 2px #fff5e1,
+    0 0 0 3px #a63824;
+}
+.era-seal::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  background: #ffe7aa;
+}
+.era-seal::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border: 1px solid #ab4023;
+  opacity: 0;
+}
+.time-point {
+  display: grid;
+  grid-template-rows: var(--scene) var(--node) var(--date) var(--event);
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  min-width: 0;
+  font-family: var(--serif);
+  transition: color 0.28s;
+}
+.time-point:focus-visible {
+  outline: 1px solid var(--red);
+  outline-offset: -1px;
+  border-radius: 3px;
+}
+.era-scene {
+  display: block;
+  position: relative;
+  align-self: end;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.era-scene svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: center 96%;
+  transform: scale(0.84);
+  opacity: 0.86;
+  filter: sepia(0.25) saturate(0.76);
+  transition:
+    transform 0.58s var(--ease-out),
+    opacity 0.4s,
+    filter 0.38s;
+}
+.time-point.active .era-scene svg {
+  transform: scale(1.02);
+  opacity: 1;
+  filter: none;
+}
+.exploring .time-point.active .era-scene svg {
+  transform: translateY(-2px) scale(1.06);
+}
+.time-node {
+  position: relative;
+  width: 7px;
+  height: 7px;
+  background: #957343;
+  box-shadow: 0 0 0 3px #f6efdf;
+  transform: rotate(45deg);
+  transition: opacity 0.22s;
+}
+.time-year {
+  font-size: 27px;
+  line-height: 1;
+  letter-spacing: 0.025em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.time-year small {
+  font: 11px var(--sans);
+  margin-left: 3px;
+  opacity: 0.8;
+}
+.era-prologue .time-year {
+  font-size: calc(var(--date) * 0.68);
+  letter-spacing: 0.1em;
+  padding-left: 0.1em;
+}
+.time-event {
+  font-size: 15px;
+  letter-spacing: 0.075em;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.time-point.active {
+  color: var(--red);
+}
+.time-point.active .time-node {
+  opacity: 0;
+}
+.time-point.active .time-year,
+.time-point.active .time-event {
+  font-weight: 600;
+}
+
+/* Fade the preview into the painted river, below the existing text veil. */
+.era-painting {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 68%;
+  height: 100%;
+  object-fit: cover;
+  mask-image: linear-gradient(90deg, transparent 0%, #0005 21%, #000 48%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.85s ease 0.2s;
+  animation: era-drift 6s ease-out both;
+}
+.era-painting.shown {
+  opacity: 1;
+  transition-delay: 0s;
+}
+@media (min-width: 761px) {
+  /* Keep the standard-bearer and the crowd together in a very wide banner. */
+  .era-painting[data-year='184'] {
+    width: min(56%, calc(var(--banner-height) * 2.22));
+    object-position: center 28%;
+    mask-image: linear-gradient(90deg, transparent, #0005 13%, #000 37%);
+    filter: saturate(0.83) sepia(0.09);
+  }
+  .era-painting[data-year='190'] {
+    object-position: center 55%;
+  }
+  .era-painting[data-year='200'] {
+    object-position: center 44%;
+  }
+}
+[data-era-paused] .era-painting {
+  animation-play-state: paused;
+}
+@keyframes era-drift {
+  from {
+    transform: translateX(1.5%) scale(1.034);
+  }
+  to {
+    transform: translateX(-0.8%) scale(1.034);
+  }
+}
+@keyframes era-arrive {
+  from {
+    opacity: 0;
+  }
+}
+@media (min-width: 761px) {
+  .exploring .chronology-range {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  .exploring .chronology-hint {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .timeline-layout {
+    grid-template-columns: 154px minmax(0, 1fr);
+    gap: 10px;
+  }
+  .era-toggle {
+    margin-right: 5px;
+  }
+  .chronology-caption h2 {
+    font-size: 20px;
+    letter-spacing: 0.02em;
+  }
+  .time-year {
+    font-size: 24px;
+  }
+  .time-event {
+    font-size: 14px;
+    letter-spacing: 0.01em;
+  }
+}
+@media (min-width: 761px) and (max-height: 894px) {
+  .timeline-band {
+    --scene: 53px;
+    --node: 17px;
+    --date: 28px;
+    --event: 21px;
+    padding-block: 4px 8px;
+  }
+  .time-year {
+    font-size: 24px;
+  }
+  .time-event {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .timeline-band {
+    --scene: 55px;
+    --node: 17px;
+    --date: 28px;
+    padding-block: 9px 12px;
+  }
+  .timeline-band::before {
+    background-size: 900px 86%;
+    background-position: 48% 43px;
+    mask-image: none;
+  }
+  .timeline-layout {
+    display: block;
+  }
+  .chronology-caption {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 4px;
+    padding: 0;
+    height: 40px;
+  }
+  .chronology-kicker,
+  .chronology-caption::after,
+  .chronology-hint {
+    display: none;
+  }
+  .chronology-caption h2 {
+    font-size: 20px;
+    letter-spacing: 0.025em;
+  }
+  .chronology-range {
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    gap: 4px;
+  }
+  .chronology-range i {
+    width: 15px;
+  }
+  .era-toggle {
+    flex: none;
+    margin: 0 -8px 0 auto;
+    height: 40px;
+  }
+  .era-arrows {
+    display: flex;
+  }
+  .timeline-band.still .era-arrows {
+    margin-left: auto;
+  }
+  .era-arrows button {
+    width: 38px;
+    height: 40px;
+    background: none;
+    border: 0;
+    color: var(--red);
+  }
+  .era-arrows button::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border: solid currentColor;
+    border-width: 1.5px 1.5px 0 0;
+    transform: rotate(45deg);
+  }
+  .era-arrows button:first-child::before {
+    transform: rotate(-135deg);
+  }
+  .era-arrows button:disabled {
+    color: var(--muted);
+    opacity: 0.43;
+  }
+  .timeline-scroll {
+    scroll-snap-type: x proximity;
+  }
+  .timeline {
+    --slots: 4;
+    width: calc(100% * var(--count) / var(--slots));
+  }
+  .era-sun {
+    width: min(43%, 42px);
+    left: 51%;
+    top: 15%;
+  }
+  .era-scene svg {
+    margin: auto;
+    width: 96%;
+  }
+  .time-point {
+    scroll-snap-align: start;
+  }
+  .time-year {
+    font-size: 23px;
+  }
+  .time-event {
+    font-size: 14px;
+    letter-spacing: 0.04em;
+  }
+  .era-painting {
+    width: 90%;
+  }
+  .home-hero .subtitle {
+    position: relative;
+    width: fit-content;
+  }
+  .home-hero:has(.era-painting) .subtitle::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: -12px -22px;
+    pointer-events: none;
+    background: radial-gradient(ellipse farthest-side, #fbf3dfca 40%, #fbf3df99 72%, transparent);
+    filter: blur(5px);
+  }
+}
+@media (min-width: 486px) and (max-width: 760px) {
+  .timeline {
+    --slots: 5;
+  }
+}
+@media (min-width: 576px) and (max-width: 760px) {
+  .timeline {
+    --slots: 6;
+  }
+}
+@media (min-width: 666px) and (max-width: 760px) {
+  .timeline {
+    --slots: 7;
+  }
+}
+@media (min-width: 741px) and (max-width: 760px) {
+  .timeline {
+    --slots: 8;
+  }
+}
+@media (max-width: 380px) {
+  .chronology-caption {
+    gap: 5px;
+  }
+  .chronology-caption h2 {
+    font-size: 18px;
+  }
+  .era-toggle {
+    margin-right: 0;
+  }
+  .era-arrows button {
+    width: 33px;
+  }
+}
+@media (max-width: 345px) {
+  .chronology-range {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .timeline-band:not(.still) .era-rail {
+    animation: era-draw 1.3s var(--ease-out) both;
+  }
+  .era-boat svg {
+    animation: era-rock 1.85s ease-in-out infinite alternate;
+  }
+  .timeline-band:not(.still) .era-scene {
+    animation: era-rise 0.85s calc(80ms * var(--step)) var(--ease-out) backwards;
+  }
+  .timeline-band:not(.still) .era-seal::after {
+    animation: era-ripple 3.8s 1s ease-out infinite;
+  }
+  .timeline-band:not(.still) .era-birds {
+    animation: era-glide 7s ease-in-out infinite;
+  }
+  .timeline-band:not(.still) .era-birds i,
+  .timeline-band:not(.still) .era-birds::before,
+  .timeline-band:not(.still) .era-birds::after {
+    animation: era-wings 0.92s ease-in-out infinite;
+  }
+  .timeline-band:not(.still) .era-birds::before {
+    animation-delay: -0.24s;
+  }
+  .timeline-band:not(.still) .era-sun::after {
+    animation: era-haze 9s ease-in-out infinite alternate;
+  }
+  .era-banner {
+    transform-origin: 55px 15px;
+    animation: era-wave 1.9s alternate ease-in-out infinite;
+  }
+  .era-fire {
+    transform-origin: 90px 48px;
+    animation: era-flame 0.88s ease-in-out infinite alternate;
+  }
+  .era-ship {
+    transform-origin: 64px 63px;
+    animation: era-sail 4.8s ease-in-out infinite alternate;
+  }
+  .timeline-band.holding .era-boat svg {
+    animation-play-state: paused;
+  }
+  .timeline-band.paused *,
+  .timeline-band.paused *::before,
+  .timeline-band.paused *::after {
+    animation-play-state: paused !important;
+  }
+}
+@keyframes era-rock {
+  from {
+    transform: translateY(0.6px) rotate(-3deg);
+  }
+  to {
+    transform: translateY(-0.6px) rotate(2deg);
+  }
+}
+@keyframes era-wings {
+  0%,
+  48%,
+  100% {
+    transform: scaleY(1);
+  }
+  24% {
+    transform: scaleY(-0.55);
+  }
+}
+@keyframes era-draw {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes era-rise {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+@keyframes era-glide {
+  0% {
+    opacity: 0;
+    transform: translate(-14px, 10px) rotate(5deg) scale(0.6);
+  }
+  20%,
+  75% {
+    opacity: 0.8;
+  }
+  45% {
+    transform: translate(3px, -2px) rotate(-10deg) scale(1, 0.65);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(24px, -7px) rotate(6deg) scale(0.75);
+  }
+}
+@keyframes era-haze {
+  from {
+    transform: translateX(-18%);
+  }
+  to {
+    transform: translateX(14%);
+  }
+}
+@keyframes era-ripple {
+  0% {
+    transform: scale(0.86);
+    opacity: 0.7;
+  }
+  55%,
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+@keyframes era-wave {
+  from {
+    transform: skewY(-4deg) scaleX(0.93);
+  }
+  to {
+    transform: skewY(5deg);
+  }
+}
+@keyframes era-flame {
+  from {
+    transform: scale(0.89, 0.75) skewX(8deg);
+  }
+  to {
+    transform: scale(1.05) skewX(-4deg);
+  }
+}
+@keyframes era-sail {
+  from {
+    transform: translate(-3px, 1px) rotate(-2deg);
+  }
+  to {
+    transform: translate(3px, -1px) rotate(2deg);
+  }
+}
+.timeline-band.still *,
+.timeline-band.still *::after {
+  animation: none;
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .era-painting,
+  .timeline-band *,
+  .timeline-band *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

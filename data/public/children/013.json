@@ -1,0 +1,489 @@
+{
+  "number": 13,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第13回改写。以吕布投奔刘备开头，接着追随献帝离开长安。部分将领和交战过程作了压缩。",
+  "characterNames": {
+    "lv-bu": "吕布",
+    "chen-gong": "陈宫",
+    "yuan-shao": "袁绍",
+    "liu-bei": "刘备",
+    "mi-zhu": "糜竺",
+    "zhang-fei": "张飞",
+    "guan-yu": "关羽",
+    "emperor-xian": "汉献帝",
+    "yang-biao": "杨彪",
+    "lady-yang-biao": "杨彪夫人",
+    "lady-guo-si": "郭汜夫人",
+    "li-jue": "李傕",
+    "guo-si": "郭汜",
+    "empress-fu": "伏皇后",
+    "zhu-jun": "朱儁",
+    "jia-xu": "贾诩",
+    "huangfu-li": "皇甫郦",
+    "yang-feng": "杨奉",
+    "song-guo": "宋果",
+    "zhang-ji": "张济",
+    "xu-huang": "徐晃",
+    "dong-cheng": "董承",
+    "li-yue": "李乐",
+    "fu-de": "伏德",
+    "han-rong": "韩融"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "吕布来到小沛",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "lv-bu",
+        "chen-gong",
+        "yuan-shao",
+        "liu-bei",
+        "mi-zhu",
+        "zhang-fei",
+        "guan-yu"
+      ],
+      "paragraphs": [
+        "吕布打了败仗，想投奔袁绍。一打听，袁绍竟派了五万兵去帮曹操！陈宫劝他改去徐州找刘备。",
+        "糜竺担心收留吕布会惹祸。刘备却记着：“上回要不是他攻打兖州，曹操怎么肯从徐州撤兵？”刘备出城三十里迎接吕布，两人并马入城。",
+        "到了官府，刘备竟捧出牌印，要把徐州让给吕布。吕布正想接，一看刘备身后的关羽、张飞满脸怒气，忙笑着推辞了。",
+        "第二天，吕布在酒席上叫了声“贤弟”，张飞气得要跟他比武。刘备拦住张飞，后来请吕布去小沛驻军，答应供给粮草。"
+      ],
+      "words": [
+        {
+          "term": "投奔",
+          "meaning": "前去找一个人，盼着能得到收留和帮助。"
+        },
+        {
+          "term": "并马",
+          "meaning": "两个人骑着马并排走。"
+        },
+        {
+          "term": "牌印",
+          "meaning": "官员掌权的凭证和印章。"
+        },
+        {
+          "term": "贤弟",
+          "meaning": "对比自己年轻的男子的亲切称呼，说话人把自己当作兄长。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/013/scene-01.webp",
+        "alt": "儿童绘本插画，刘备骑白马到城外迎接吕布。",
+        "caption": "第1幕 · 吕布来到小沛 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "lv-bu"
+        ]
+      },
+      "question": "“贤弟”听起来很亲切，张飞为什么气得要跟吕布比武？",
+      "insight": "张飞看重哥哥是汉室宗亲，听见来投奔的吕布竟以兄长自居，觉得他怠慢了刘备。一个称呼，三个人听了，心思却各不相同。"
+    },
+    {
+      "section": 2,
+      "title": "两个将军吵翻了",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "emperor-xian",
+        "yang-biao",
+        "lady-yang-biao",
+        "lady-guo-si",
+        "li-jue",
+        "guo-si"
+      ],
+      "paragraphs": [
+        "再说长安。李傕和郭汜各自掌兵，汉献帝受尽了欺负。太尉杨彪想用反间计，先叫两人闹翻，再请曹操领兵来对付他们。",
+        "杨彪托夫人去郭家，说郭汜和李傕的夫人走得太近。郭汜的妻子信了，想拦住丈夫，不让他再去李家。",
+        "一天，李傕派人送来酒菜。郭汜的妻子偷偷往里面下了毒，故意让狗先吃。狗一倒下，郭汜就疑心是李傕害他。",
+        "后来，郭汜有一次赴宴回来肚子疼，便认定自己中了毒，急着调兵。李傕得了消息也领兵赶来。两军在城下混战，士兵趁乱抢掠百姓。"
+      ],
+      "words": [
+        {
+          "term": "太尉",
+          "meaning": "汉代朝廷里地位很高的官员，原来主管军事。"
+        },
+        {
+          "term": "反间计",
+          "meaning": "设法让对方自己人互相猜疑、争斗的计策。"
+        },
+        {
+          "term": "赴宴",
+          "meaning": "应别人的邀请去参加宴席。"
+        },
+        {
+          "term": "抢掠",
+          "meaning": "用武力夺走别人的财物。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/013/scene-02.webp",
+        "alt": "儿童绘本插画，李傕和郭汜在两队兵马前争执。",
+        "caption": "第2幕 · 两个将军吵翻了 · 据小说创作",
+        "characters": [
+          "li-jue",
+          "guo-si"
+        ]
+      },
+      "question": "同是看见狗吃了酒菜倒下，郭汜和读故事的你，知道的事差在哪里？",
+      "insight": "郭汜只知道酒菜从李家送来。我们还看到了酒菜进门以后发生的事，知道是谁动了手脚。少了这一步，郭汜连后来肚子疼也算到了李傕头上。"
+    },
+    {
+      "section": 3,
+      "title": "皇帝也会挨饿",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "emperor-xian",
+        "empress-fu",
+        "li-jue",
+        "guo-si",
+        "yang-biao",
+        "zhu-jun"
+      ],
+      "paragraphs": [
+        "李傕派人围住皇宫，用两辆车分别押走汉献帝和伏皇后。郭汜带兵闯进宫，放火烧了宫殿，又赶去和李傕争夺皇帝。",
+        "李傕把帝后关在郿坞。献帝见身边的人都饿得变了样，派人去要些米和牛骨。送来的却是发臭的肉和变坏的粮食，一口也吃不得。",
+        "忽听外头锣鼓齐响，有人欢呼：“救驾的来了！”献帝一打听，来的是郭汜，心里更忧愁了。",
+        "杨彪和朱儁带着六十多位官员去劝和。郭汜竟把众人全扣下了：“李傕能抓走皇帝，我就不能扣下公卿吗？”"
+      ],
+      "words": [
+        {
+          "term": "帝后",
+          "meaning": "皇帝和皇后两个人。"
+        },
+        {
+          "term": "郿坞",
+          "meaning": "董卓从前在郿地修建的坚固堡垒。"
+        },
+        {
+          "term": "救驾",
+          "meaning": "在皇帝遇到危险时赶来救他。"
+        },
+        {
+          "term": "公卿",
+          "meaning": "古代朝廷里地位很高的大臣。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/013/scene-03.webp",
+        "alt": "儿童绘本插画，献帝和伏皇后对着案上一碗粗饭发愁。",
+        "caption": "第3幕 · 皇帝也会挨饿 · 据小说创作",
+        "characters": [
+          "emperor-xian",
+          "empress-fu"
+        ]
+      },
+      "question": "听见“救驾”，献帝为什么反倒更忧愁了？",
+      "insight": "郭汜上次冲进皇宫，放火烧了宫殿。现在他带兵来，想把皇帝从李傕手里抢过去。就算李傕被打败，献帝也未必能走得了。"
+    },
+    {
+      "section": 4,
+      "title": "李傕身边的人少了",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "emperor-xian",
+        "jia-xu",
+        "huangfu-li",
+        "li-jue",
+        "yang-feng",
+        "song-guo",
+        "zhang-ji"
+      ],
+      "paragraphs": [
+        "两军接连打了五十多天。献帝屏退左右，悄悄问李傕的心腹贾诩：“你能救救我吗？”贾诩俯身答道：“这正是我想做的事。请陛下先别声张。”",
+        "献帝又派皇甫郦去劝和。李傕不听，皇甫郦就提醒西凉的将士，跟着李傕扣押皇帝，自己也会惹祸。军心渐渐散了。贾诩又劝走了前来助战的羌兵。",
+        "李傕得了封赏，只赏女巫，不赏将士。部将杨奉想救出献帝，消息走漏，只得撤走。这时张济带兵来劝和，谁不肯就打谁。李傕、郭汜终于点头，献帝的车队得以向东出发。"
+      ],
+      "words": [
+        {
+          "term": "屏退左右",
+          "meaning": "请身边伺候的人先离开，好私下说话。"
+        },
+        {
+          "term": "心腹",
+          "meaning": "一个人特别信任、常托付重要事情的人。"
+        },
+        {
+          "term": "声张",
+          "meaning": "把消息传出去，让别人知道。"
+        },
+        {
+          "term": "军心",
+          "meaning": "军中将士们的想法和士气。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/013/scene-04.webp",
+        "alt": "儿童绘本插画，献帝悄悄向贾诩求助，贾诩俯身侧耳倾听。",
+        "caption": "第4幕 · 李傕身边的人少了 · 据小说创作",
+        "characters": [
+          "emperor-xian",
+          "jia-xu"
+        ]
+      },
+      "question": "同样是劝和，皇甫郦没能说服李傕，张济来时为什么就容易多了？",
+      "insight": "皇甫郦走后，李傕手下有人动摇，有人离开，连杨奉也反对他。这时张济又带着大军，说谁不停手就打谁。李傕再打下去，能靠的人更少了。"
+    },
+    {
+      "section": 5,
+      "title": "一路走，一路有人追",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "emperor-xian",
+        "guo-si",
+        "yang-feng",
+        "xu-huang",
+        "dong-cheng",
+        "li-jue"
+      ],
+      "paragraphs": [
+        "车队刚到桥头，郭汜的守兵拦住去路。杨琦掀起珠帘，众人看清车里坐的真是皇帝，齐呼万岁，让开了路。谁知郭汜本想把献帝抢回郿坞，听说车队过了桥，立刻领兵追来。",
+        "到了华阴，献帝听见背后的喊声，急得流泪：“才出狼窝，又进虎口，怎么办？”",
+        "山后忽然转出一面大旗，上写“大汉杨奉”。杨奉高喊：“公明在哪里？”一员大将手提大斧，飞马冲出，打退追兵。他就是徐晃，字公明。",
+        "第二天，郭汜又围住车队。国戚董承及时赶到，和徐晃一同击退郭汜，护送献帝奔向弘农。"
+      ],
+      "words": [
+        {
+          "term": "珠帘",
+          "meaning": "用一串串珠子穿成的帘子。"
+        },
+        {
+          "term": "华阴",
+          "meaning": "县名，在华山北面。古人把山的北面叫作阴。"
+        },
+        {
+          "term": "国戚",
+          "meaning": "皇帝的亲戚。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/013/scene-05.webp",
+        "alt": "儿童绘本插画，徐晃手持大斧，和杨奉骑马来援。",
+        "caption": "第5幕 · 一路走，一路有人追 · 据小说创作",
+        "characters": [
+          "xu-huang",
+          "yang-feng"
+        ]
+      },
+      "question": "桥头的守将和后面的追兵都听郭汜的，怎么一边放人，一边追人？",
+      "insight": "守将以为任务是拦住冒充皇帝的人，见到献帝本人，自然让路。等他们回去报告，才知道郭汜想拦下的恰好就是皇帝。"
+    },
+    {
+      "section": 6,
+      "title": "黄河边只有一只船",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "emperor-xian",
+        "empress-fu",
+        "dong-cheng",
+        "yang-feng",
+        "li-yue",
+        "fu-de"
+      ],
+      "paragraphs": [
+        "李傕、郭汜怕献帝到了东边，召各路诸侯讨伐自己，竟又合兵追来。董承和杨奉请来李乐等人救援。郭汜故意叫人把衣物丢在路上，李乐的士兵争着去捡，队伍一乱，就被冲散了。",
+        "李乐催献帝骑马先走。献帝说：“我不能丢下百官！”大伙儿弃车步行，赶到黄河边。天寒地冻，只有一条小船，河岸又高得下不去。",
+        "皇后的哥哥伏德拿出十几匹白绢。众人用绢裹住献帝，慢慢把他放下去。伏德又背着皇后上了船。岸上还有许多人争着过河。",
+        "到了对岸，献帝身边只剩十几个人。直到夜里，一位老人才给帝后送来小米饭。"
+      ],
+      "words": [
+        {
+          "term": "合兵",
+          "meaning": "两支或几支军队合在一起行动。"
+        },
+        {
+          "term": "百官",
+          "meaning": "朝廷里的官员们，不一定刚好有一百人。"
+        },
+        {
+          "term": "匹",
+          "meaning": "量布料时用的单位，一整卷布可以叫一匹。"
+        },
+        {
+          "term": "白绢",
+          "meaning": "白色的丝织品，轻而结实。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/013/scene-06.webp",
+        "alt": "儿童绘本插画，黄河边，献帝和伏皇后攥着长绢下到岸边，伏德在船头伸手接应。",
+        "caption": "第6幕 · 黄河边只有一只船 · 据小说创作",
+        "characters": [
+          "emperor-xian",
+          "empress-fu",
+          "fu-de"
+        ]
+      },
+      "question": "献帝明明说不能丢下百官，怎么过河时身边只剩十几个人？",
+      "insight": "他肯下车和大家一起走，可岸边只有一条小船，岸高难下，身后的追兵又越来越近。想让所有人一起脱险，在这里有多难！"
+    },
+    {
+      "section": 7,
+      "title": "山上的火又亮了",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "emperor-xian",
+        "empress-fu",
+        "li-yue",
+        "yang-feng",
+        "dong-cheng",
+        "han-rong"
+      ],
+      "paragraphs": [
+        "车队到了安邑。献帝和皇后只能住进茅屋，连扇门也没有，四周插些荆棘挡一挡。献帝在屋前和大臣商议国事，李乐等人就带兵守在篱笆外，动不动就当着皇帝的面打骂大臣。",
+        "董承、杨奉想护送献帝回东都洛阳。李乐说：“你们送他去吧，我留在这里。”转过身，他却悄悄约李傕、郭汜一起来抢皇帝。",
+        "董承等人得到消息，连夜出发。李乐等不及帮手，自己领兵追到箕山脚下，大喊：“停车！李傕、郭汜在此！”献帝吓了一跳。只见山上到处亮起了火光。"
+      ],
+      "words": [
+        {
+          "term": "荆棘",
+          "meaning": "丛生的带刺小树和灌木。"
+        },
+        {
+          "term": "篱笆",
+          "meaning": "用树枝或竹条等编成的围栏。"
+        },
+        {
+          "term": "东都",
+          "meaning": "东边的都城。洛阳在长安以东，这里指洛阳。"
+        },
+        {
+          "term": "箕山",
+          "meaning": "小说里献帝东行途中经过的一座山。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/013/scene-07.webp",
+        "alt": "儿童绘本插画，献帝在车中望向远处的火把，董承和杨奉在车旁戒备。",
+        "caption": "第7幕 · 山上的火又亮了 · 据小说创作",
+        "characters": [
+          "emperor-xian",
+          "dong-cheng",
+          "yang-feng"
+        ]
+      },
+      "question": "李乐明明等不及帮手，为什么一追上车队就喊那两个人的名字？",
+      "insight": "献帝才从李傕、郭汜手里逃出来，最怕再被他们赶上。李乐借他们的名头吓人。夜里又有满山火光，车里的人一时哪里看得清来了多少兵！"
+    }
+  ],
+  "pinyin": {
+    "李傕郭汜大交兵 杨奉董承双救驾": "lǐ jué guō sì dà jiāo bīng yáng fèng dǒng chéng shuāng jiù jià",
+    "吕布来到小沛": "lǚ bù lái dào xiǎo pèi",
+    "吕布打了败仗，想投奔袁绍。一打听，袁绍竟派了五万兵去帮曹操！陈宫劝他改去徐州找刘备。": "lǚ bù dǎ le bài zhàng xiǎng tóu bèn yuán shào yī dǎ ting yuán shào jìng pài le wǔ wàn bīng qù bāng cáo cāo chén gōng quàn tā gǎi qù xú zhōu zhǎo liú bèi",
+    "糜竺担心收留吕布会惹祸。刘备却记着：“上回要不是他攻打兖州，曹操怎么肯从徐州撤兵？”刘备出城三十里迎接吕布，两人并马入城。": "mí zhú dān xīn shōu liú lǚ bù huì rě huò liú bèi què jì zhe shàng huí yào bù shì tā gōng dǎ yǎn zhōu cáo cāo zěn me kěn cóng xú zhōu chè bīng liú bèi chū chéng sān shí lǐ yíng jiē lǚ bù liǎng rén bìng mǎ rù chéng",
+    "到了官府，刘备竟捧出牌印，要把徐州让给吕布。吕布正想接，一看刘备身后的关羽、张飞满脸怒气，忙笑着推辞了。": "dào le guān fǔ liú bèi jìng pěng chū pái yìn yào bǎ xú zhōu ràng gěi lǚ bù lǚ bù zhèng xiǎng jiē yī kàn liú bèi shēn hòu de guān yǔ zhāng fēi mǎn liǎn nù qì máng xiào zhe tuī cí le",
+    "第二天，吕布在酒席上叫了声“贤弟”，张飞气得要跟他比武。刘备拦住张飞，后来请吕布去小沛驻军，答应供给粮草。": "dì èr tiān lǚ bù zài jiǔ xí shàng jiào le shēng xián dì zhāng fēi qì de yào gēn tā bǐ wǔ liú bèi lán zhù zhāng fēi hòu lái qǐng lǚ bù qù xiǎo pèi zhù jūn dā ying gōng jǐ liáng cǎo",
+    "投奔": "tóu bèn",
+    "前去找一个人，盼着能得到收留和帮助。": "qián qù zhǎo yī gè rén pàn zhe néng dé dào shōu liú hé bāng zhù",
+    "并马": "bìng mǎ",
+    "两个人骑着马并排走。": "liǎng gè rén qí zhe mǎ bìng pái zǒu",
+    "牌印": "pái yìn",
+    "官员掌权的凭证和印章。": "guān yuán zhǎng quán de píng zhèng hé yìn zhāng",
+    "贤弟": "xián dì",
+    "对比自己年轻的男子的亲切称呼，说话人把自己当作兄长。": "duì bǐ zì jǐ nián qīng de nán zǐ de qīn qiè chēng hu shuō huà rén bǎ zì jǐ dàng zuò xiōng zhǎng",
+    "“贤弟”听起来很亲切，张飞为什么气得要跟吕布比武？": "xián dì tīng qǐ lái hěn qīn qiè zhāng fēi wèi shén me qì de yào gēn lǚ bù bǐ wǔ",
+    "张飞看重哥哥是汉室宗亲，听见来投奔的吕布竟以兄长自居，觉得他怠慢了刘备。一个称呼，三个人听了，心思却各不相同。": "zhāng fēi kàn zhòng gē ge shì hàn shì zōng qīn tīng jiàn lái tóu bèn de lǚ bù jìng yǐ xiōng zhǎng zì jū jué de tā dài màn le liú bèi yī gè chēng hu sān gè rén tīng le xīn si què gè bù xiāng tóng",
+    "两个将军吵翻了": "liǎng gè jiāng jūn chǎo fān le",
+    "再说长安。李傕和郭汜各自掌兵，汉献帝受尽了欺负。太尉杨彪想用反间计，先叫两人闹翻，再请曹操领兵来对付他们。": "zài shuō cháng ān lǐ jué hé guō sì gè zì zhǎng bīng hàn xiàn dì shòu jìn le qī fù tài wèi yáng biāo xiǎng yòng fǎn jiàn jì xiān jiào liǎng rén nào fān zài qǐng cáo cāo lǐng bīng lái duì fù tā men",
+    "杨彪托夫人去郭家，说郭汜和李傕的夫人走得太近。郭汜的妻子信了，想拦住丈夫，不让他再去李家。": "yáng biāo tuō fū rén qù guō jiā shuō guō sì hé lǐ jué de fū rén zǒu de tài jìn guō sì de qī zi xìn le xiǎng lán zhù zhàng fu bù ràng tā zài qù lǐ jiā",
+    "一天，李傕派人送来酒菜。郭汜的妻子偷偷往里面下了毒，故意让狗先吃。狗一倒下，郭汜就疑心是李傕害他。": "yī tiān lǐ jué pài rén sòng lái jiǔ cài guō sì de qī zi tōu tōu wǎng lǐ miàn xià le dú gù yì ràng gǒu xiān chī gǒu yī dǎo xià guō sì jiù yí xīn shì lǐ jué hài tā",
+    "后来，郭汜有一次赴宴回来肚子疼，便认定自己中了毒，急着调兵。李傕得了消息也领兵赶来。两军在城下混战，士兵趁乱抢掠百姓。": "hòu lái guō sì yǒu yī cì fù yàn huí lái dù zi téng biàn rèn dìng zì jǐ zhòng le dú jí zhe diào bīng lǐ jué dé le xiāo xi yě lǐng bīng gǎn lái liǎng jūn zài chéng xià hùn zhàn shì bīng chèn luàn qiǎng lüè bǎi xìng",
+    "太尉": "tài wèi",
+    "汉代朝廷里地位很高的官员，原来主管军事。": "hàn dài cháo tíng lǐ dì wèi hěn gāo de guān yuán yuán lái zhǔ guǎn jūn shì",
+    "反间计": "fǎn jiàn jì",
+    "设法让对方自己人互相猜疑、争斗的计策。": "shè fǎ ràng duì fāng zì jǐ rén hù xiāng cāi yí zhēng dòu de jì cè",
+    "赴宴": "fù yàn",
+    "应别人的邀请去参加宴席。": "yìng bié rén de yāo qǐng qù cān jiā yàn xí",
+    "抢掠": "qiǎng lüè",
+    "用武力夺走别人的财物。": "yòng wǔ lì duó zǒu bié rén de cái wù",
+    "同是看见狗吃了酒菜倒下，郭汜和读故事的你，知道的事差在哪里？": "tóng shì kàn jiàn gǒu chī le jiǔ cài dǎo xià guō sì hé dú gù shì de nǐ zhī dào de shì chà zài nǎ lǐ",
+    "郭汜只知道酒菜从李家送来。我们还看到了酒菜进门以后发生的事，知道是谁动了手脚。少了这一步，郭汜连后来肚子疼也算到了李傕头上。": "guō sì zhǐ zhī dào jiǔ cài cóng lǐ jiā sòng lái wǒ men hái kàn dào le jiǔ cài jìn mén yǐ hòu fā shēng de shì zhī dào shì shéi dòng le shǒu jiǎo shǎo le zhè yī bù guō sì lián hòu lái dù zi téng yě suàn dào le lǐ jué tóu shàng",
+    "皇帝也会挨饿": "huáng dì yě huì ái è",
+    "李傕派人围住皇宫，用两辆车分别押走汉献帝和伏皇后。郭汜带兵闯进宫，放火烧了宫殿，又赶去和李傕争夺皇帝。": "lǐ jué pài rén wéi zhù huáng gōng yòng liǎng liàng chē fēn bié yā zǒu hàn xiàn dì hé fú huáng hòu guō sì dài bīng chuǎng jìn gōng fàng huǒ shāo le gōng diàn yòu gǎn qù hé lǐ jué zhēng duó huáng dì",
+    "李傕把帝后关在郿坞。献帝见身边的人都饿得变了样，派人去要些米和牛骨。送来的却是发臭的肉和变坏的粮食，一口也吃不得。": "lǐ jué bǎ dì hòu guān zài méi wù xiàn dì jiàn shēn biān de rén dōu è de biàn le yàng pài rén qù yào xiē mǐ hé niú gǔ sòng lái de què shì fā chòu de ròu hé biàn huài de liáng shi yī kǒu yě chī bù de",
+    "忽听外头锣鼓齐响，有人欢呼：“救驾的来了！”献帝一打听，来的是郭汜，心里更忧愁了。": "hū tīng wài tou luó gǔ qí xiǎng yǒu rén huān hū jiù jià de lái le xiàn dì yī dǎ ting lái de shì guō sì xīn lǐ gèng yōu chóu le",
+    "杨彪和朱儁带着六十多位官员去劝和。郭汜竟把众人全扣下了：“李傕能抓走皇帝，我就不能扣下公卿吗？”": "yáng biāo hé zhū jùn dài zhe liù shí duō wèi guān yuán qù quàn hé guō sì jìng bǎ zhòng rén quán kòu xià le lǐ jué néng zhuā zǒu huáng dì wǒ jiù bù néng kòu xià gōng qīng ma",
+    "帝后": "dì hòu",
+    "皇帝和皇后两个人。": "huáng dì hé huáng hòu liǎng gè rén",
+    "郿坞": "méi wù",
+    "董卓从前在郿地修建的坚固堡垒。": "dǒng zhuó cóng qián zài méi dì xiū jiàn de jiān gù bǎo lěi",
+    "救驾": "jiù jià",
+    "在皇帝遇到危险时赶来救他。": "zài huáng dì yù dào wēi xiǎn shí gǎn lái jiù tā",
+    "公卿": "gōng qīng",
+    "古代朝廷里地位很高的大臣。": "gǔ dài cháo tíng lǐ dì wèi hěn gāo de dà chén",
+    "听见“救驾”，献帝为什么反倒更忧愁了？": "tīng jiàn jiù jià xiàn dì wèi shén me fǎn dào gèng yōu chóu le",
+    "郭汜上次冲进皇宫，放火烧了宫殿。现在他带兵来，想把皇帝从李傕手里抢过去。就算李傕被打败，献帝也未必能走得了。": "guō sì shàng cì chōng jìn huáng gōng fàng huǒ shāo le gōng diàn xiàn zài tā dài bīng lái xiǎng bǎ huáng dì cóng lǐ jué shǒu lǐ qiǎng guò qù jiù suàn lǐ jué bèi dǎ bài xiàn dì yě wèi bì néng zǒu de liǎo",
+    "李傕身边的人少了": "lǐ jué shēn biān de rén shǎo le",
+    "两军接连打了五十多天。献帝屏退左右，悄悄问李傕的心腹贾诩：“你能救救我吗？”贾诩俯身答道：“这正是我想做的事。请陛下先别声张。”": "liǎng jūn jiē lián dǎ le wǔ shí duō tiān xiàn dì bǐng tuì zuǒ yòu qiāo qiāo wèn lǐ jué de xīn fù jiǎ xǔ nǐ néng jiù jiù wǒ ma jiǎ xǔ fǔ shēn dá dào zhè zhèng shì wǒ xiǎng zuò de shì qǐng bì xià xiān bié shēng zhāng",
+    "献帝又派皇甫郦去劝和。李傕不听，皇甫郦就提醒西凉的将士，跟着李傕扣押皇帝，自己也会惹祸。军心渐渐散了。贾诩又劝走了前来助战的羌兵。": "xiàn dì yòu pài huáng fǔ lì qù quàn hé lǐ jué bù tīng huáng fǔ lì jiù tí xǐng xī liáng de jiàng shì gēn zhe lǐ jué kòu yā huáng dì zì jǐ yě huì rě huò jūn xīn jiàn jiàn sàn le jiǎ xǔ yòu quàn zǒu le qián lái zhù zhàn de qiāng bīng",
+    "李傕得了封赏，只赏女巫，不赏将士。部将杨奉想救出献帝，消息走漏，只得撤走。这时张济带兵来劝和，谁不肯就打谁。李傕、郭汜终于点头，献帝的车队得以向东出发。": "lǐ jué dé le fēng shǎng zhǐ shǎng nǚ wū bù shǎng jiàng shì bù jiàng yáng fèng xiǎng jiù chū xiàn dì xiāo xi zǒu lòu zhǐ dé chè zǒu zhè shí zhāng jì dài bīng lái quàn hé shéi bù kěn jiù dǎ shéi lǐ jué guō sì zhōng yú diǎn tóu xiàn dì de chē duì dé yǐ xiàng dōng chū fā",
+    "屏退左右": "bǐng tuì zuǒ yòu",
+    "请身边伺候的人先离开，好私下说话。": "qǐng shēn biān cì hòu de rén xiān lí kāi hǎo sī xià shuō huà",
+    "心腹": "xīn fù",
+    "一个人特别信任、常托付重要事情的人。": "yī gè rén tè bié xìn rèn cháng tuō fù zhòng yào shì qing de rén",
+    "声张": "shēng zhāng",
+    "把消息传出去，让别人知道。": "bǎ xiāo xi chuán chū qù ràng bié rén zhī dào",
+    "军心": "jūn xīn",
+    "军中将士们的想法和士气。": "jūn zhōng jiàng shì men de xiǎng fǎ hé shì qì",
+    "同样是劝和，皇甫郦没能说服李傕，张济来时为什么就容易多了？": "tóng yàng shì quàn hé huáng fǔ lì méi néng shuō fú lǐ jué zhāng jì lái shí wèi shén me jiù róng yì duō le",
+    "皇甫郦走后，李傕手下有人动摇，有人离开，连杨奉也反对他。这时张济又带着大军，说谁不停手就打谁。李傕再打下去，能靠的人更少了。": "huáng fǔ lì zǒu hòu lǐ jué shǒu xià yǒu rén dòng yáo yǒu rén lí kāi lián yáng fèng yě fǎn duì tā zhè shí zhāng jì yòu dài zhe dà jūn shuō shéi bù tíng shǒu jiù dǎ shéi lǐ jué zài dǎ xià qù néng kào de rén gèng shǎo le",
+    "一路走，一路有人追": "yī lù zǒu yī lù yǒu rén zhuī",
+    "车队刚到桥头，郭汜的守兵拦住去路。杨琦掀起珠帘，众人看清车里坐的真是皇帝，齐呼万岁，让开了路。谁知郭汜本想把献帝抢回郿坞，听说车队过了桥，立刻领兵追来。": "chē duì gāng dào qiáo tóu guō sì de shǒu bīng lán zhù qù lù yáng qí xiān qǐ zhū lián zhòng rén kàn qīng chē lǐ zuò de zhēn shì huáng dì qí hū wàn suì ràng kāi le lù shéi zhī guō sì běn xiǎng bǎ xiàn dì qiǎng huí méi wù tīng shuō chē duì guò le qiáo lì kè lǐng bīng zhuī lái",
+    "到了华阴，献帝听见背后的喊声，急得流泪：“才出狼窝，又进虎口，怎么办？”": "dào le huà yīn xiàn dì tīng jiàn bèi hòu de hǎn shēng jí de liú lèi cái chū láng wō yòu jìn hǔ kǒu zěn me bàn",
+    "山后忽然转出一面大旗，上写“大汉杨奉”。杨奉高喊：“公明在哪里？”一员大将手提大斧，飞马冲出，打退追兵。他就是徐晃，字公明。": "shān hòu hū rán zhuǎn chū yī miàn dà qí shàng xiě dà hàn yáng fèng yáng fèng gāo hǎn gōng míng zài nǎ lǐ yī yuán dà jiàng shǒu tí dà fǔ fēi mǎ chōng chū dǎ tuì zhuī bīng tā jiù shì xú huàng zì gōng míng",
+    "第二天，郭汜又围住车队。国戚董承及时赶到，和徐晃一同击退郭汜，护送献帝奔向弘农。": "dì èr tiān guō sì yòu wéi zhù chē duì guó qī dǒng chéng jí shí gǎn dào hé xú huàng yī tóng jī tuì guō sì hù sòng xiàn dì bēn xiàng hóng nóng",
+    "珠帘": "zhū lián",
+    "用一串串珠子穿成的帘子。": "yòng yī chuàn chuàn zhū zi chuān chéng de lián zi",
+    "华阴": "huà yīn",
+    "县名，在华山北面。古人把山的北面叫作阴。": "xiàn míng zài huà shān běi miàn gǔ rén bǎ shān de běi miàn jiào zuò yīn",
+    "国戚": "guó qī",
+    "皇帝的亲戚。": "huáng dì de qīn qi",
+    "桥头的守将和后面的追兵都听郭汜的，怎么一边放人，一边追人？": "qiáo tóu de shǒu jiàng hé hòu miàn de zhuī bīng dōu tīng guō sì de zěn me yī biān fàng rén yī biān zhuī rén",
+    "守将以为任务是拦住冒充皇帝的人，见到献帝本人，自然让路。等他们回去报告，才知道郭汜想拦下的恰好就是皇帝。": "shǒu jiàng yǐ wéi rèn wù shì lán zhù mào chōng huáng dì de rén jiàn dào xiàn dì běn rén zì rán ràng lù děng tā men huí qù bào gào cái zhī dào guō sì xiǎng lán xià de qià hǎo jiù shì huáng dì",
+    "黄河边只有一只船": "huáng hé biān zhǐ yǒu yī zhī chuán",
+    "李傕、郭汜怕献帝到了东边，召各路诸侯讨伐自己，竟又合兵追来。董承和杨奉请来李乐等人救援。郭汜故意叫人把衣物丢在路上，李乐的士兵争着去捡，队伍一乱，就被冲散了。": "lǐ jué guō sì pà xiàn dì dào le dōng biān zhào gè lù zhū hóu tǎo fá zì jǐ jìng yòu hé bīng zhuī lái dǒng chéng hé yáng fèng qǐng lái lǐ lè děng rén jiù yuán guō sì gù yì jiào rén bǎ yī wù diū zài lù shàng lǐ lè de shì bīng zhēng zhe qù jiǎn duì wu yī luàn jiù bèi chōng sàn le",
+    "李乐催献帝骑马先走。献帝说：“我不能丢下百官！”大伙儿弃车步行，赶到黄河边。天寒地冻，只有一条小船，河岸又高得下不去。": "lǐ lè cuī xiàn dì qí mǎ xiān zǒu xiàn dì shuō wǒ bù néng diū xià bǎi guān dà huǒ ér qì chē bù xíng gǎn dào huáng hé biān tiān hán dì dòng zhǐ yǒu yī tiáo xiǎo chuán hé àn yòu gāo de xià bù qù",
+    "皇后的哥哥伏德拿出十几匹白绢。众人用绢裹住献帝，慢慢把他放下去。伏德又背着皇后上了船。岸上还有许多人争着过河。": "huáng hòu de gē ge fú dé ná chū shí jǐ pǐ bái juàn zhòng rén yòng juàn guǒ zhù xiàn dì màn màn bǎ tā fàng xià qù fú dé yòu bēi zhe huáng hòu shàng le chuán àn shàng hái yǒu xǔ duō rén zhēng zhe guò hé",
+    "到了对岸，献帝身边只剩十几个人。直到夜里，一位老人才给帝后送来小米饭。": "dào le duì àn xiàn dì shēn biān zhǐ shèng shí jǐ gè rén zhí dào yè lǐ yī wèi lǎo rén cái gěi dì hòu sòng lái xiǎo mǐ fàn",
+    "合兵": "hé bīng",
+    "两支或几支军队合在一起行动。": "liǎng zhī huò jǐ zhī jūn duì hé zài yī qǐ xíng dòng",
+    "百官": "bǎi guān",
+    "朝廷里的官员们，不一定刚好有一百人。": "cháo tíng lǐ de guān yuán men bù yī dìng gāng hǎo yǒu yī bǎi rén",
+    "匹": "pǐ",
+    "量布料时用的单位，一整卷布可以叫一匹。": "liáng bù liào shí yòng de dān wèi yī zhěng juǎn bù kě yǐ jiào yī pǐ",
+    "白绢": "bái juàn",
+    "白色的丝织品，轻而结实。": "bái sè de sī zhī pǐn qīng ér jiē shí",
+    "献帝明明说不能丢下百官，怎么过河时身边只剩十几个人？": "xiàn dì míng míng shuō bù néng diū xià bǎi guān zěn me guò hé shí shēn biān zhǐ shèng shí jǐ gè rén",
+    "他肯下车和大家一起走，可岸边只有一条小船，岸高难下，身后的追兵又越来越近。想让所有人一起脱险，在这里有多难！": "tā kěn xià chē hé dà jiā yī qǐ zǒu kě àn biān zhǐ yǒu yī tiáo xiǎo chuán àn gāo nán xià shēn hòu de zhuī bīng yòu yuè lái yuè jìn xiǎng ràng suǒ yǒu rén yī qǐ tuō xiǎn zài zhè lǐ yǒu duō nán",
+    "山上的火又亮了": "shān shàng de huǒ yòu liàng le",
+    "车队到了安邑。献帝和皇后只能住进茅屋，连扇门也没有，四周插些荆棘挡一挡。献帝在屋前和大臣商议国事，李乐等人就带兵守在篱笆外，动不动就当着皇帝的面打骂大臣。": "chē duì dào le ān yì xiàn dì hé huáng hòu zhǐ néng zhù jìn máo wū lián shàn mén yě méi yǒu sì zhōu chā xiē jīng jí dǎng yī dǎng xiàn dì zài wū qián hé dà chén shāng yì guó shì lǐ lè děng rén jiù dài bīng shǒu zài lí ba wài dòng bù dòng jiù dāng zhe huáng dì de miàn dǎ mà dà chén",
+    "董承、杨奉想护送献帝回东都洛阳。李乐说：“你们送他去吧，我留在这里。”转过身，他却悄悄约李傕、郭汜一起来抢皇帝。": "dǒng chéng yáng fèng xiǎng hù sòng xiàn dì huí dōng dū luò yáng lǐ lè shuō nǐ men sòng tā qù ba wǒ liú zài zhè lǐ zhuǎn guò shēn tā què qiāo qiāo yuē lǐ jué guō sì yī qǐ lái qiǎng huáng dì",
+    "董承等人得到消息，连夜出发。李乐等不及帮手，自己领兵追到箕山脚下，大喊：“停车！李傕、郭汜在此！”献帝吓了一跳。只见山上到处亮起了火光。": "dǒng chéng děng rén dé dào xiāo xi lián yè chū fā lǐ lè děng bù jí bāng shǒu zì jǐ lǐng bīng zhuī dào jī shān jiǎo xià dà hǎn tíng chē lǐ jué guō sì zài cǐ xiàn dì xià le yī tiào zhǐ jiàn shān shàng dào chù liàng qǐ le huǒ guāng",
+    "荆棘": "jīng jí",
+    "丛生的带刺小树和灌木。": "cóng shēng de dài cì xiǎo shù hé guàn mù",
+    "篱笆": "lí ba",
+    "用树枝或竹条等编成的围栏。": "yòng shù zhī huò zhú tiáo děng biān chéng de wéi lán",
+    "东都": "dōng dū",
+    "东边的都城。洛阳在长安以东，这里指洛阳。": "dōng biān de dū chéng luò yáng zài cháng ān yǐ dōng zhè lǐ zhǐ luò yáng",
+    "箕山": "jī shān",
+    "小说里献帝东行途中经过的一座山。": "xiǎo shuō lǐ xiàn dì dōng xíng tú zhōng jīng guò de yī zuò shān",
+    "李乐明明等不及帮手，为什么一追上车队就喊那两个人的名字？": "lǐ lè míng míng děng bù jí bāng shǒu wèi shén me yī zhuī shàng chē duì jiù hǎn nà liǎng gè rén de míng zi",
+    "献帝才从李傕、郭汜手里逃出来，最怕再被他们赶上。李乐借他们的名头吓人。夜里又有满山火光，车里的人一时哪里看得清来了多少兵！": "xiàn dì cái cóng lǐ jué guō sì shǒu lǐ táo chū lái zuì pà zài bèi tā men gǎn shàng lǐ lè jiè tā men de míng tou xià rén yè lǐ yòu yǒu mǎn shān huǒ guāng chē lǐ de rén yī shí nǎ lǐ kàn de qīng lái le duō shǎo bīng"
+  }
+}

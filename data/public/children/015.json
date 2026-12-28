@@ -1,0 +1,630 @@
+{
+  "number": 15,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第15回改写。从徐州风波转入孙策在江东的经历。合并部分战事，让借兵、太史慈守约和孙权遇险各有一幕。",
+  "characterNames": {
+    "liu-bei": "刘备",
+    "zhang-fei": "张飞",
+    "guan-yu": "关羽",
+    "yuan-shu": "袁术",
+    "lv-bu": "吕布",
+    "gao-shun": "高顺",
+    "ji-ling": "纪灵",
+    "chen-gong": "陈宫",
+    "lady-gan": "甘夫人",
+    "lady-mi": "糜夫人",
+    "sun-ce": "孙策",
+    "zhu-zhi": "朱治",
+    "lv-fan": "吕范",
+    "zhou-yu": "周瑜",
+    "zhang-zhao": "张昭",
+    "zhang-hong": "张纮",
+    "liu-yao": "刘繇",
+    "taishi-ci": "太史慈",
+    "huang-gai": "黄盖",
+    "jiang-qin": "蒋钦",
+    "zhou-tai": "周泰",
+    "zhang-ying": "张英",
+    "cheng-pu": "程普",
+    "chen-wu": "陈武",
+    "yan-baihu": "严白虎",
+    "yan-yu": "严舆",
+    "ling-cao": "凌操",
+    "wang-lang": "王朗",
+    "yu-fan": "虞翻",
+    "sun-jing": "孙静",
+    "dong-xi": "董袭",
+    "sun-quan": "孙权",
+    "hua-tuo": "华佗",
+    "yang-da-jiang": "杨大将"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "失信的约定",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "liu-bei",
+        "zhang-fei",
+        "guan-yu",
+        "yuan-shu",
+        "lv-bu",
+        "gao-shun",
+        "ji-ling",
+        "chen-gong"
+      ],
+      "paragraphs": [
+        "张飞丢了徐州，悔得拔出了剑。刘备一把抱住他，夺过剑扔到地上：“家眷还在城里，咱们能想办法救。要是少了你，咱们桃园结义的三兄弟怎么办？”说着哭了，关羽和张飞也跟着落泪。",
+        "袁术答应送吕布五百匹马，还有粮食、金银，请他一起夹攻刘备。吕布派高顺去抄后路，刘备却趁着阴雨撤了兵。",
+        "高顺找袁术的大将纪灵要东西，空手而回。袁术又来信说，抓到刘备才肯给。吕布气得要去打他。陈宫劝道：“何不请刘备回来，帮咱们守小沛？”"
+      ],
+      "words": [
+        {
+          "term": "家眷",
+          "meaning": "家里的亲人，这里指跟着刘备生活的家人。"
+        },
+        {
+          "term": "夹攻",
+          "meaning": "从两面同时进攻。"
+        },
+        {
+          "term": "抄后路",
+          "meaning": "绕到对手背后，堵住退路。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-01.webp",
+        "alt": "儿童绘本插画，刘备和关羽扶着懊悔落泪的张飞，剑已落在地上。",
+        "caption": "第1幕 · 失信的约定 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "zhang-fei",
+          "guan-yu"
+        ]
+      },
+      "question": "袁术答应送东西的时候，提过要先抓到刘备吗？",
+      "insight": "起初说好的是一起出兵。等高顺带兵去了，袁术才加上抓人的条件。吕布气的正是他临时改口。"
+    },
+    {
+      "section": 2,
+      "title": "换了住处",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "liu-bei",
+        "lv-bu",
+        "guan-yu",
+        "zhang-fei",
+        "lady-gan",
+        "lady-mi"
+      ],
+      "paragraphs": [
+        "刘备带兵去广陵，袁术又派人偷袭营寨，刘备损失了大半人马。这时，吕布来信请他回去。关羽、张飞都信不过吕布，刘备却答应了。",
+        "刚到徐州，吕布就把他的家人送了回来。甘夫人和糜夫人说，吕布派兵守住家门，不许旁人进来，吃用的东西也没少送。张飞不愿见吕布，先护送两位嫂嫂去了小沛。",
+        "刘备进城道谢。吕布假意把徐州让还给他，刘备再三推辞，带兵驻扎在小沛。原先刘备守徐州、吕布住小沛，如今两人正好换了个位置。"
+      ],
+      "words": [
+        {
+          "term": "营寨",
+          "meaning": "军队驻扎时搭起并设有防守的营地。"
+        },
+        {
+          "term": "推辞",
+          "meaning": "说自己不能接受对方的好意或安排。"
+        },
+        {
+          "term": "驻扎",
+          "meaning": "军队在一处住下，准备守卫或作战。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-02.webp",
+        "alt": "儿童绘本插画，甘夫人、糜夫人终于和刘备团聚。",
+        "caption": "第2幕 · 换了住处 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "lady-gan",
+          "lady-mi"
+        ]
+      },
+      "question": "守住徐州和保住手里的兵，刘备眼下更顾得上哪一件？",
+      "insight": "刘备刚损失了大半人马，家人也才脱险。小沛虽然小，却能让队伍安顿下来，等下一次机会。"
+    },
+    {
+      "section": 3,
+      "title": "孙策拿什么借兵",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "sun-ce",
+        "yuan-shu",
+        "zhu-zhi",
+        "lv-fan"
+      ],
+      "paragraphs": [
+        "寿春的酒席散了。孙坚的儿子孙策刚替袁术打了胜仗，回到营里，却在月光下哭了。他想接着做父亲没做完的事，如今连出兵都得听袁术的。",
+        "父亲的老部下朱治说：“何不向袁术借兵，就说去救舅舅？过了江，你就能自己做一番事业了。”吕范愿带一百人帮忙，只怕袁术不肯借兵。",
+        "“我有父亲留下的传国玉玺！”第二天，孙策果然捧出这方皇帝的大印，愿意留下作抵押。袁术早想得到它，一见大喜，借给孙策三千兵、五百匹马。"
+      ],
+      "words": [
+        {
+          "term": "部下",
+          "meaning": "听从某人指挥的人。"
+        },
+        {
+          "term": "传国玉玺",
+          "meaning": "相传由历代皇帝传下来的玉印。"
+        },
+        {
+          "term": "抵押",
+          "meaning": "借东西时先把有价值的东西交给对方，作为归还的保证。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-03.webp",
+        "alt": "儿童绘本插画，孙策郑重地把装着传国玉玺的木匣交给袁术。",
+        "caption": "第3幕 · 孙策拿什么借兵 · 据小说创作",
+        "characters": [
+          "sun-ce",
+          "yuan-shu"
+        ]
+      },
+      "question": "同一方玉玺，孙策和袁术各想用它换来什么？",
+      "insight": "孙策愿意暂时交出玉玺，换来能带走的人马。袁术嘴上说只是暂存，听说有玉玺就立刻答应借兵，露出了他真正感兴趣的东西。"
+    },
+    {
+      "section": 4,
+      "title": "老朋友带来新帮手",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "sun-ce",
+        "zhou-yu",
+        "zhang-zhao",
+        "zhang-hong"
+      ],
+      "paragraphs": [
+        "走到历阳，迎面来了一队人马。领头的年轻人下马就拜。孙策一看，是周瑜！两人同年出生，早就结为兄弟。孙策只大两个月，周瑜也一直叫他哥哥。",
+        "周瑜本是去探望叔父的。听了孙策的打算，他愿意留下来帮忙，又问：“哥哥听说过江东的二张吗？”",
+        "原来是张昭和张纮。他们为躲避战乱，隐居在这一带。孙策派人带着礼物去请，两人都不来。孙策索性亲自登门。几个人越谈越投机，二张这才答应出山，帮他商量怎样对付刘繇。"
+      ],
+      "words": [
+        {
+          "term": "隐居",
+          "meaning": "离开热闹的地方，过清静的日子。"
+        },
+        {
+          "term": "投机",
+          "meaning": "这里指谈得来，彼此的想法很合拍。"
+        },
+        {
+          "term": "出山",
+          "meaning": "本来过着隐居生活，后来答应出来做事。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-04.webp",
+        "alt": "儿童绘本插画，江边，孙策和周瑜相见，两人都笑了。",
+        "caption": "第4幕 · 老朋友带来新帮手 · 据小说创作",
+        "characters": [
+          "sun-ce",
+          "zhou-yu"
+        ]
+      },
+      "question": "孙策第二回去请二张，带去了头一回没有的什么？",
+      "insight": "头一回是使者和礼物到了。第二回孙策亲自来了，双方能当面说出想法，也能听听对方有怎样的打算。"
+    },
+    {
+      "section": 5,
+      "title": "太史慈追上山岭",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "sun-ce",
+        "liu-yao",
+        "taishi-ci",
+        "zhang-zhao",
+        "huang-gai",
+        "jiang-qin",
+        "zhou-tai",
+        "zhang-ying"
+      ],
+      "paragraphs": [
+        "太史慈想当先锋，刘繇却嫌他年轻，派张英去守牛渚。张英正跟孙策手下的黄盖交手，营寨后头忽然起了火！原来蒋钦、周泰带人来投奔孙策，先帮他赶走了张英。",
+        "两军隔着神亭岭扎营。孙策想上山拜庙，张昭怕山里有伏兵，劝不住他。孙策连自己在内，只带了十三个人。拜完庙，他还要翻过山岭，看看刘繇的营寨。",
+        "刘繇听说了，怕孙策故意引人上当，不许追。太史慈却喊：“现在不捉孙策，还等什么时候？”他催马就走，身后只跟来一名小将。"
+      ],
+      "words": [
+        {
+          "term": "先锋",
+          "meaning": "走在大队人马前头，最先接近敌人的将士。"
+        },
+        {
+          "term": "投奔",
+          "meaning": "前去依靠或跟随某人。"
+        },
+        {
+          "term": "伏兵",
+          "meaning": "藏起来等机会突然出击的兵。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-05.webp",
+        "alt": "儿童绘本插画，太史慈骑马越过山岭，手里紧握长枪。",
+        "caption": "第5幕 · 太史慈追上山岭 · 据小说创作",
+        "characters": [
+          "taishi-ci"
+        ]
+      },
+      "question": "听说孙策只带了十几个人来，刘繇和太史慈怎么想得正相反？",
+      "insight": "人少，可能容易捉住，也可能是个圈套。太史慈看中了机会，刘繇先想到了危险。两人都还没看见岭背后的情形。"
+    },
+    {
+      "section": 6,
+      "title": "两人都说自己赢了",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "sun-ce",
+        "taishi-ci",
+        "zhou-yu",
+        "liu-yao",
+        "cheng-pu",
+        "chen-wu"
+      ],
+      "paragraphs": [
+        "“哪个是孙策？”“我就是！”两人挺枪交手，打了五十个回合。太史慈见孙策身边帮手多，装作打不过，把他引到山背后。",
+        "又打了五十个回合。两人各自夹住对方的枪，用力一拉，一齐滚下马！孙策抢了太史慈背上的短戟，太史慈摘了孙策的头盔，拿来挡戟。两边援兵赶到，直到天降大雨才收兵。",
+        "第二天，两军阵前，一边挑起短戟，一边挑起头盔，都喊自己赢了。太史慈正和程普交手，刘繇忽然叫他退兵。原来陈武接应周瑜，已经拿下了曲阿！"
+      ],
+      "words": [
+        {
+          "term": "回合",
+          "meaning": "这里指交战双方你来我往地交手一次。"
+        },
+        {
+          "term": "短戟",
+          "meaning": "有尖头和横刃、柄比较短的兵器。"
+        },
+        {
+          "term": "接应",
+          "meaning": "在约好的地方帮同伴一把。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-06.webp",
+        "alt": "儿童绘本插画，孙策夺了太史慈的短戟，太史慈夺了孙策的头盔。",
+        "caption": "第6幕 · 两人都说自己赢了 · 据小说创作",
+        "characters": [
+          "sun-ce",
+          "taishi-ci"
+        ]
+      },
+      "question": "把两边的证物都摆出来看，一顶头盔能证明孙策输了吗？",
+      "insight": "头盔说明太史慈近得能伸手摘盔，短戟说明孙策也夺到了兵器。双方各拿出对自己有利的那一件，谁也没提自己丢了什么。"
+    },
+    {
+      "section": 7,
+      "title": "太阳上到正中",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "sun-ce",
+        "liu-yao",
+        "taishi-ci",
+        "zhou-yu"
+      ],
+      "paragraphs": [
+        "刘繇兵败，太史慈退到泾县。孙策在牛渚连胜两将，得了个外号叫“小霸王”。在秣陵，他中了冷箭，便假传死讯。守军出城追赶，他突然现身：“孙郎在此！”",
+        "攻泾县时，周瑜让人只留东门。太史慈从东门逃出，跑到人困马乏，被伏兵捉住。孙策亲手给他松绑，把自己的锦袍披在他身上。",
+        "太史慈愿意归顺，又想去找失散的旧部。他答应第二天正午回来，众将都不信。第二天，大家在营门前立竿看日影。将近正午，太史慈带着一千多人回来了！",
+        "孙策严禁抢掠，愿回乡种田的旧兵还能领到赏钱。"
+      ],
+      "words": [
+        {
+          "term": "冷箭",
+          "meaning": "趁人没有防备时暗中射来的箭。"
+        },
+        {
+          "term": "人困马乏",
+          "meaning": "人和马都累得没力气了。"
+        },
+        {
+          "term": "锦袍",
+          "meaning": "用织有花纹的丝绸做成的长衣。"
+        },
+        {
+          "term": "旧部",
+          "meaning": "从前跟随自己的人。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-07.webp",
+        "alt": "儿童绘本插画，营门边立着量日影的杆子，孙策迎接守时归来的太史慈。",
+        "caption": "第7幕 · 太阳上到正中 · 据小说创作",
+        "characters": [
+          "sun-ce",
+          "taishi-ci"
+        ]
+      },
+      "question": "两次放太史慈出门，孙策的打算一样吗？",
+      "insight": "头一回留东门，路上早有伏兵，等着捉人。后来让他出营，双方只定了回来的时辰。前一次看的是计策，后一次靠的是信用。"
+    },
+    {
+      "section": 8,
+      "title": "守吴郡的人退走了",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "sun-ce",
+        "yan-baihu",
+        "yan-yu",
+        "zhang-hong",
+        "taishi-ci",
+        "ling-cao",
+        "wang-lang",
+        "yu-fan"
+      ],
+      "paragraphs": [
+        "孙策带兵南下。占着吴郡的严白虎自称东吴德王，派弟弟严舆守桥。孙策正要亲自上阵，张纮劝他别轻易冒险。孙策手下两人乘小船绕过了桥。严舆只好退进城里。",
+        "孙策从水陆两面围城。太史慈一箭射中了城上一名将领的手。严白虎派弟弟出城求和。严舆开口就要平分江东。孙策大怒，杀了严舆。",
+        "严白虎弃城逃跑，沿路抢东西，被凌操带着乡亲们赶走。会稽太守王朗不听虞翻劝告，出兵帮严白虎。两人战败退进城里，打算等孙策的军粮吃光。"
+      ],
+      "words": [
+        {
+          "term": "上阵",
+          "meaning": "到两军交战的地方去作战。"
+        },
+        {
+          "term": "求和",
+          "meaning": "请求对方停战，商量怎样和好。"
+        },
+        {
+          "term": "太守",
+          "meaning": "古代主管一个郡的长官。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-08.webp",
+        "alt": "儿童绘本插画，孙策在城外指挥军队，太史慈在他身旁。",
+        "caption": "第8幕 · 守吴郡的人退走了 · 据小说创作",
+        "characters": [
+          "sun-ce",
+          "taishi-ci"
+        ]
+      },
+      "question": "严白虎想等孙策的军粮吃光，自己得先守住什么？",
+      "insight": "守城的人也得吃饭。他们能等多久，要看粮食够不够，还要看运粮的路能不能一直走得通。"
+    },
+    {
+      "section": 9,
+      "title": "粮食藏在另一处",
+      "originalSections": [
+        6
+      ],
+      "characters": [
+        "sun-ce",
+        "sun-jing",
+        "zhou-yu",
+        "wang-lang",
+        "yan-baihu",
+        "dong-xi"
+      ],
+      "paragraphs": [
+        "一连几天，孙策都攻不下会稽。叔父孙静说：“会稽大半的钱粮，都存在几十里外的查渎。何不先去占住那里？”周瑜提醒孙策，王朗很可能出城来追。",
+        "夜里，四座城门外火光熊熊，旗子排得整整齐齐。王朗登楼一望，拿不准孙策走没走。严白虎却想到了查渎。怕丢了粮仓，王朗让严白虎先追，自己领兵跟上。",
+        "追出二十多里，林中一声鼓响，火把齐亮。挡在前头的正是孙策！严白虎败逃，王朗也逃往海边。孙策回师取了会稽。没过多久，董袭带来了严白虎的死讯。"
+      ],
+      "words": [
+        {
+          "term": "钱粮",
+          "meaning": "钱财和粮食，是养兵打仗少不了的东西。"
+        },
+        {
+          "term": "熊熊",
+          "meaning": "形容火烧得旺。"
+        },
+        {
+          "term": "回师",
+          "meaning": "把出发作战的军队带回来。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-09.webp",
+        "alt": "儿童绘本插画，孙静在灯下指点地图，孙策听他讲计策。",
+        "caption": "第9幕 · 粮食藏在另一处 · 据小说创作",
+        "characters": [
+          "sun-ce",
+          "sun-jing"
+        ]
+      },
+      "question": "城下留着火光，林子里却要等鼓响才点亮火把。两处火光各有何用？",
+      "insight": "城外的火光和旗子让王朗以为大军可能还在。林中先藏着人，等追兵走近才举火。王朗看得见的地方没有主力，看不清的地方却有人在等。"
+    },
+    {
+      "section": 10,
+      "title": "周泰护住孙权",
+      "originalSections": [
+        6
+      ],
+      "characters": [
+        "sun-quan",
+        "zhou-tai",
+        "sun-ce",
+        "dong-xi",
+        "yu-fan",
+        "hua-tuo",
+        "yuan-shu",
+        "yang-da-jiang"
+      ],
+      "paragraphs": [
+        "孙策的弟弟孙权和周泰一起守宣城。深夜，山贼从四面攻来。周泰来不及穿上铠甲，先把孙权抱上马，自己在地上步行护着他。夺下一匹马后，周泰终于救出了孙权，自己却受了重伤。",
+        "董袭想起自己受伤时，虞翻曾帮他找来一位好医生。孙策忙派人去请虞翻。虞翻带来了华佗。经过一个月的医治，周泰好了。",
+        "孙策写信向袁术讨还玉玺。袁术一心想当皇帝，推托不还，还想去打孙策。长史杨大将却说：“有长江挡着，孙策又兵多粮足。何不先打刘备？”"
+      ],
+      "words": [
+        {
+          "term": "铠甲",
+          "meaning": "古代将士穿在身上保护自己的战衣。"
+        },
+        {
+          "term": "推托",
+          "meaning": "找个理由，不肯照办。"
+        },
+        {
+          "term": "长史",
+          "meaning": "古代官名，这里指帮袁术处理军政事务的官员。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/015/scene-10.webp",
+        "alt": "儿童绘本插画，夜色中，周泰在马旁护着坐在鞍上的少年孙权。",
+        "caption": "第10幕 · 周泰护住孙权 · 据小说创作",
+        "characters": [
+          "zhou-tai",
+          "sun-quan"
+        ]
+      },
+      "question": "谁搭起了从周泰到华佗的这条求医之路？",
+      "insight": "先是董袭记起自己得救的经历，接着孙策请来当年帮过董袭的虞翻，最后才由虞翻带来华佗。救人还要知道该向谁求助。"
+    }
+  ],
+  "pinyin": {
+    "太史慈酣斗小霸王 孙伯符大战严白虎": "tài shǐ cí hān dòu xiǎo bà wáng sūn bó fú dà zhàn yán bái hǔ",
+    "失信的约定": "shī xìn de yuē dìng",
+    "张飞丢了徐州，悔得拔出了剑。刘备一把抱住他，夺过剑扔到地上：“家眷还在城里，咱们能想办法救。要是少了你，咱们桃园结义的三兄弟怎么办？”说着哭了，关羽和张飞也跟着落泪。": "zhāng fēi diū le xú zhōu huǐ de bá chū le jiàn liú bèi yī bǎ bào zhù tā duó guò jiàn rēng dào dì shàng jiā juàn hái zài chéng lǐ zán men néng xiǎng bàn fǎ jiù yào shì shǎo le nǐ zán men táo yuán jié yì de sān xiōng dì zěn me bàn shuō zhe kū le guān yǔ hé zhāng fēi yě gēn zhe luò lèi",
+    "袁术答应送吕布五百匹马，还有粮食、金银，请他一起夹攻刘备。吕布派高顺去抄后路，刘备却趁着阴雨撤了兵。": "yuán shù dā ying sòng lǚ bù wǔ bǎi pǐ mǎ hái yǒu liáng shi jīn yín qǐng tā yī qǐ jiā gōng liú bèi lǚ bù pài gāo shùn qù chāo hòu lù liú bèi què chèn zhe yīn yǔ chè le bīng",
+    "高顺找袁术的大将纪灵要东西，空手而回。袁术又来信说，抓到刘备才肯给。吕布气得要去打他。陈宫劝道：“何不请刘备回来，帮咱们守小沛？”": "gāo shùn zhǎo yuán shù de dà jiàng jǐ líng yào dōng xi kōng shǒu ér huí yuán shù yòu lái xìn shuō zhuā dào liú bèi cái kěn gěi lǚ bù qì de yào qù dǎ tā chén gōng quàn dào hé bù qǐng liú bèi huí lái bāng zán men shǒu xiǎo pèi",
+    "家眷": "jiā juàn",
+    "家里的亲人，这里指跟着刘备生活的家人。": "jiā lǐ de qīn rén zhè lǐ zhǐ gēn zhe liú bèi shēng huó de jiā rén",
+    "夹攻": "jiā gōng",
+    "从两面同时进攻。": "cóng liǎng miàn tóng shí jìn gōng",
+    "抄后路": "chāo hòu lù",
+    "绕到对手背后，堵住退路。": "rào dào duì shǒu bèi hòu dǔ zhù tuì lù",
+    "袁术答应送东西的时候，提过要先抓到刘备吗？": "yuán shù dā ying sòng dōng xi de shí hou tí guò yào xiān zhuā dào liú bèi ma",
+    "起初说好的是一起出兵。等高顺带兵去了，袁术才加上抓人的条件。吕布气的正是他临时改口。": "qǐ chū shuō hǎo de shì yī qǐ chū bīng děng gāo shùn dài bīng qù le yuán shù cái jiā shàng zhuā rén de tiáo jiàn lǚ bù qì de zhèng shì tā lín shí gǎi kǒu",
+    "换了住处": "huàn le zhù chù",
+    "刘备带兵去广陵，袁术又派人偷袭营寨，刘备损失了大半人马。这时，吕布来信请他回去。关羽、张飞都信不过吕布，刘备却答应了。": "liú bèi dài bīng qù guǎng líng yuán shù yòu pài rén tōu xí yíng zhài liú bèi sǔn shī le dà bàn rén mǎ zhè shí lǚ bù lái xìn qǐng tā huí qù guān yǔ zhāng fēi dōu xìn bù guò lǚ bù liú bèi què dā ying le",
+    "刚到徐州，吕布就把他的家人送了回来。甘夫人和糜夫人说，吕布派兵守住家门，不许旁人进来，吃用的东西也没少送。张飞不愿见吕布，先护送两位嫂嫂去了小沛。": "gāng dào xú zhōu lǚ bù jiù bǎ tā de jiā rén sòng le huí lái gān fū rén hé mí fū ren shuō lǚ bù pài bīng shǒu zhù jiā mén bù xǔ páng rén jìn lái chī yòng de dōng xi yě méi shǎo sòng zhāng fēi bù yuàn jiàn lǚ bù xiān hù sòng liǎng wèi sǎo sao qù le xiǎo pèi",
+    "刘备进城道谢。吕布假意把徐州让还给他，刘备再三推辞，带兵驻扎在小沛。原先刘备守徐州、吕布住小沛，如今两人正好换了个位置。": "liú bèi jìn chéng dào xiè lǚ bù jiǎ yì bǎ xú zhōu ràng huán gěi tā liú bèi zài sān tuī cí dài bīng zhù zhā zài xiǎo pèi yuán xiān liú bèi shǒu xú zhōu lǚ bù zhù xiǎo pèi rú jīn liǎng rén zhèng hǎo huàn le gè wèi zhì",
+    "营寨": "yíng zhài",
+    "军队驻扎时搭起并设有防守的营地。": "jūn duì zhù zhā shí dā qǐ bìng shè yǒu fáng shǒu de yíng dì",
+    "推辞": "tuī cí",
+    "说自己不能接受对方的好意或安排。": "shuō zì jǐ bù néng jiē shòu duì fāng de hǎo yì huò ān pái",
+    "驻扎": "zhù zhā",
+    "军队在一处住下，准备守卫或作战。": "jūn duì zài yī chù zhù xià zhǔn bèi shǒu wèi huò zuò zhàn",
+    "守住徐州和保住手里的兵，刘备眼下更顾得上哪一件？": "shǒu zhù xú zhōu hé bǎo zhù shǒu lǐ de bīng liú bèi yǎn xià gèng gù de shàng nǎ yī jiàn",
+    "刘备刚损失了大半人马，家人也才脱险。小沛虽然小，却能让队伍安顿下来，等下一次机会。": "liú bèi gāng sǔn shī le dà bàn rén mǎ jiā rén yě cái tuō xiǎn xiǎo pèi suī rán xiǎo què néng ràng duì wu ān dùn xià lái děng xià yī cì jī huì",
+    "孙策拿什么借兵": "sūn cè ná shén me jiè bīng",
+    "寿春的酒席散了。孙坚的儿子孙策刚替袁术打了胜仗，回到营里，却在月光下哭了。他想接着做父亲没做完的事，如今连出兵都得听袁术的。": "shòu chūn de jiǔ xí sàn le sūn jiān de ér zi sūn cè gāng tì yuán shù dǎ le shèng zhàng huí dào yíng lǐ què zài yuè guāng xià kū le tā xiǎng jiē zhe zuò fù qin méi zuò wán de shì rú jīn lián chū bīng dōu děi tīng yuán shù de",
+    "父亲的老部下朱治说：“何不向袁术借兵，就说去救舅舅？过了江，你就能自己做一番事业了。”吕范愿带一百人帮忙，只怕袁术不肯借兵。": "fù qin de lǎo bù xià zhū zhì shuō hé bù xiàng yuán shù jiè bīng jiù shuō qù jiù jiù jiu guò le jiāng nǐ jiù néng zì jǐ zuò yī fān shì yè le lǚ fàn yuàn dài yī bǎi rén bāng máng zhǐ pà yuán shù bù kěn jiè bīng",
+    "“我有父亲留下的传国玉玺！”第二天，孙策果然捧出这方皇帝的大印，愿意留下作抵押。袁术早想得到它，一见大喜，借给孙策三千兵、五百匹马。": "wǒ yǒu fù qin liú xià de chuán guó yù xǐ dì èr tiān sūn cè guǒ rán pěng chū zhè fāng huáng dì de dà yìn yuàn yì liú xià zuò dǐ yā yuán shù zǎo xiǎng dé dào tā yī jiàn dà xǐ jiè gěi sūn cè sān qiān bīng wǔ bǎi pǐ mǎ",
+    "部下": "bù xià",
+    "听从某人指挥的人。": "tīng cóng mǒu rén zhǐ huī de rén",
+    "传国玉玺": "chuán guó yù xǐ",
+    "相传由历代皇帝传下来的玉印。": "xiāng chuán yóu lì dài huáng dì chuán xià lái de yù yìn",
+    "抵押": "dǐ yā",
+    "借东西时先把有价值的东西交给对方，作为归还的保证。": "jiè dōng xi shí xiān bǎ yǒu jià zhí de dōng xi jiāo gěi duì fāng zuò wéi guī huán de bǎo zhèng",
+    "同一方玉玺，孙策和袁术各想用它换来什么？": "tóng yī fāng yù xǐ sūn cè hé yuán shù gè xiǎng yòng tā huàn lái shén me",
+    "孙策愿意暂时交出玉玺，换来能带走的人马。袁术嘴上说只是暂存，听说有玉玺就立刻答应借兵，露出了他真正感兴趣的东西。": "sūn cè yuàn yì zàn shí jiāo chū yù xǐ huàn lái néng dài zǒu de rén mǎ yuán shù zuǐ shàng shuō zhǐ shì zàn cún tīng shuō yǒu yù xǐ jiù lì kè dā ying jiè bīng lù chū le tā zhēn zhèng gǎn xìng qù de dōng xi",
+    "老朋友带来新帮手": "lǎo péng you dài lái xīn bāng shǒu",
+    "走到历阳，迎面来了一队人马。领头的年轻人下马就拜。孙策一看，是周瑜！两人同年出生，早就结为兄弟。孙策只大两个月，周瑜也一直叫他哥哥。": "zǒu dào lì yáng yíng miàn lái le yī duì rén mǎ lǐng tóu de nián qīng rén xià mǎ jiù bài sūn cè yī kàn shì zhōu yú liǎng rén tóng nián chū shēng zǎo jiù jié wéi xiōng dì sūn cè zhǐ dà liǎng gè yuè zhōu yú yě yī zhí jiào tā gē ge",
+    "周瑜本是去探望叔父的。听了孙策的打算，他愿意留下来帮忙，又问：“哥哥听说过江东的二张吗？”": "zhōu yú běn shì qù tàn wàng shū fù de tīng le sūn cè de dǎ suan tā yuàn yì liú xià lái bāng máng yòu wèn gē ge tīng shuō guò jiāng dōng de èr zhāng ma",
+    "原来是张昭和张纮。他们为躲避战乱，隐居在这一带。孙策派人带着礼物去请，两人都不来。孙策索性亲自登门。几个人越谈越投机，二张这才答应出山，帮他商量怎样对付刘繇。": "yuán lái shì zhāng zhāo hé zhāng hóng tā men wèi duǒ bì zhàn luàn yǐn jū zài zhè yī dài sūn cè pài rén dài zhe lǐ wù qù qǐng liǎng rén dōu bù lái sūn cè suǒ xìng qīn zì dēng mén jǐ gè rén yuè tán yuè tóu jī èr zhāng zhè cái dā ying chū shān bāng tā shāng liang zěn yàng duì fù liú yáo",
+    "隐居": "yǐn jū",
+    "离开热闹的地方，过清静的日子。": "lí kāi rè nao de dì fāng guò qīng jìng de rì zi",
+    "投机": "tóu jī",
+    "这里指谈得来，彼此的想法很合拍。": "zhè lǐ zhǐ tán de lái bǐ cǐ de xiǎng fǎ hěn hé pāi",
+    "出山": "chū shān",
+    "本来过着隐居生活，后来答应出来做事。": "běn lái guò zhe yǐn jū shēng huó hòu lái dā ying chū lái zuò shì",
+    "孙策第二回去请二张，带去了头一回没有的什么？": "sūn cè dì èr huí qù qǐng èr zhāng dài qù le tóu yī huí méi yǒu de shén me",
+    "头一回是使者和礼物到了。第二回孙策亲自来了，双方能当面说出想法，也能听听对方有怎样的打算。": "tóu yī huí shì shǐ zhě hé lǐ wù dào le dì èr huí sūn cè qīn zì lái le shuāng fāng néng dāng miàn shuō chū xiǎng fǎ yě néng tīng tīng duì fāng yǒu zěn yàng de dǎ suan",
+    "太史慈追上山岭": "tài shǐ cí zhuī shàng shān lǐng",
+    "太史慈想当先锋，刘繇却嫌他年轻，派张英去守牛渚。张英正跟孙策手下的黄盖交手，营寨后头忽然起了火！原来蒋钦、周泰带人来投奔孙策，先帮他赶走了张英。": "tài shǐ cí xiǎng dāng xiān fēng liú yáo què xián tā nián qīng pài zhāng yīng qù shǒu niú zhǔ zhāng yīng zhèng gēn sūn cè shǒu xià de huáng gài jiāo shǒu yíng zhài hòu tou hū rán qǐ le huǒ yuán lái jiǎng qīn zhōu tài dài rén lái tóu bèn sūn cè xiān bāng tā gǎn zǒu le zhāng yīng",
+    "两军隔着神亭岭扎营。孙策想上山拜庙，张昭怕山里有伏兵，劝不住他。孙策连自己在内，只带了十三个人。拜完庙，他还要翻过山岭，看看刘繇的营寨。": "liǎng jūn gé zhe shén tíng lǐng zhā yíng sūn cè xiǎng shàng shān bài miào zhāng zhāo pà shān lǐ yǒu fú bīng quàn bù zhù tā sūn cè lián zì jǐ zài nèi zhǐ dài le shí sān gè rén bài wán miào tā hái yào fān guò shān lǐng kàn kàn liú yáo de yíng zhài",
+    "刘繇听说了，怕孙策故意引人上当，不许追。太史慈却喊：“现在不捉孙策，还等什么时候？”他催马就走，身后只跟来一名小将。": "liú yáo tīng shuō le pà sūn cè gù yì yǐn rén shàng dàng bù xǔ zhuī tài shǐ cí què hǎn xiàn zài bù zhuō sūn cè hái děng shén me shí hou tā cuī mǎ jiù zǒu shēn hòu zhǐ gēn lái yī míng xiǎo jiàng",
+    "先锋": "xiān fēng",
+    "走在大队人马前头，最先接近敌人的将士。": "zǒu zài dà duì rén mǎ qián tou zuì xiān jiē jìn dí rén de jiàng shì",
+    "投奔": "tóu bèn",
+    "前去依靠或跟随某人。": "qián qù yī kào huò gēn suí mǒu rén",
+    "伏兵": "fú bīng",
+    "藏起来等机会突然出击的兵。": "cáng qǐ lái děng jī huì tū rán chū jī de bīng",
+    "听说孙策只带了十几个人来，刘繇和太史慈怎么想得正相反？": "tīng shuō sūn cè zhǐ dài le shí jǐ gè rén lái liú yáo hé tài shǐ cí zěn me xiǎng de zhèng xiāng fǎn",
+    "人少，可能容易捉住，也可能是个圈套。太史慈看中了机会，刘繇先想到了危险。两人都还没看见岭背后的情形。": "rén shǎo kě néng róng yì zhuō zhù yě kě néng shì gè quān tào tài shǐ cí kàn zhòng le jī huì liú yáo xiān xiǎng dào le wēi xiǎn liǎng rén dōu hái méi kàn jiàn lǐng bèi hòu de qíng xíng",
+    "两人都说自己赢了": "liǎng rén dōu shuō zì jǐ yíng le",
+    "“哪个是孙策？”“我就是！”两人挺枪交手，打了五十个回合。太史慈见孙策身边帮手多，装作打不过，把他引到山背后。": "nǎ ge shì sūn cè wǒ jiù shì liǎng rén tǐng qiāng jiāo shǒu dǎ le wǔ shí gè huí hé tài shǐ cí jiàn sūn cè shēn biān bāng shǒu duō zhuāng zuò dǎ bù guò bǎ tā yǐn dào shān bèi hòu",
+    "又打了五十个回合。两人各自夹住对方的枪，用力一拉，一齐滚下马！孙策抢了太史慈背上的短戟，太史慈摘了孙策的头盔，拿来挡戟。两边援兵赶到，直到天降大雨才收兵。": "yòu dǎ le wǔ shí gè huí hé liǎng rén gè zì jiā zhù duì fāng de qiāng yòng lì yī lā yī qí gǔn xià mǎ sūn cè qiǎng le tài shǐ cí bèi shàng de duǎn jǐ tài shǐ cí zhāi le sūn cè de tóu kuī ná lái dǎng jǐ liǎng biān yuán bīng gǎn dào zhí dào tiān jiàng dà yǔ cái shōu bīng",
+    "第二天，两军阵前，一边挑起短戟，一边挑起头盔，都喊自己赢了。太史慈正和程普交手，刘繇忽然叫他退兵。原来陈武接应周瑜，已经拿下了曲阿！": "dì èr tiān liǎng jūn zhèn qián yī biān tiǎo qǐ duǎn jǐ yī biān tiǎo qǐ tóu kuī dōu hǎn zì jǐ yíng le tài shǐ cí zhèng hé chéng pǔ jiāo shǒu liú yáo hū rán jiào tā tuì bīng yuán lái chén wǔ jiē yìng zhōu yú yǐ jīng ná xià le qū ē",
+    "回合": "huí hé",
+    "这里指交战双方你来我往地交手一次。": "zhè lǐ zhǐ jiāo zhàn shuāng fāng nǐ lái wǒ wǎng de jiāo shǒu yī cì",
+    "短戟": "duǎn jǐ",
+    "有尖头和横刃、柄比较短的兵器。": "yǒu jiān tóu hé héng rèn bǐng bǐ jiào duǎn de bīng qì",
+    "接应": "jiē yìng",
+    "在约好的地方帮同伴一把。": "zài yuē hǎo de dì fāng bāng tóng bàn yī bǎ",
+    "把两边的证物都摆出来看，一顶头盔能证明孙策输了吗？": "bǎ liǎng biān de zhèng wù dōu bǎi chū lái kàn yī dǐng tóu kuī néng zhèng míng sūn cè shū le ma",
+    "头盔说明太史慈近得能伸手摘盔，短戟说明孙策也夺到了兵器。双方各拿出对自己有利的那一件，谁也没提自己丢了什么。": "tóu kuī shuō míng tài shǐ cí jìn de néng shēn shǒu zhāi kuī duǎn jǐ shuō míng sūn cè yě duó dào le bīng qì shuāng fāng gè ná chū duì zì jǐ yǒu lì de nà yī jiàn shéi yě méi tí zì jǐ diū le shén me",
+    "太阳上到正中": "tài yáng shàng dào zhèng zhōng",
+    "刘繇兵败，太史慈退到泾县。孙策在牛渚连胜两将，得了个外号叫“小霸王”。在秣陵，他中了冷箭，便假传死讯。守军出城追赶，他突然现身：“孙郎在此！”": "liú yáo bīng bài tài shǐ cí tuì dào jīng xiàn sūn cè zài niú zhǔ lián shèng liǎng jiàng dé le gè wài hào jiào xiǎo bà wáng zài mò líng tā zhòng le lěng jiàn biàn jiǎ chuán sǐ xùn shǒu jūn chū chéng zhuī gǎn tā tū rán xiàn shēn sūn láng zài cǐ",
+    "攻泾县时，周瑜让人只留东门。太史慈从东门逃出，跑到人困马乏，被伏兵捉住。孙策亲手给他松绑，把自己的锦袍披在他身上。": "gōng jīng xiàn shí zhōu yú ràng rén zhǐ liú dōng mén tài shǐ cí cóng dōng mén táo chū pǎo dào rén kùn mǎ fá bèi fú bīng zhuō zhù sūn cè qīn shǒu gěi tā sōng bǎng bǎ zì jǐ de jǐn páo pī zài tā shēn shàng",
+    "太史慈愿意归顺，又想去找失散的旧部。他答应第二天正午回来，众将都不信。第二天，大家在营门前立竿看日影。将近正午，太史慈带着一千多人回来了！": "tài shǐ cí yuàn yì guī shùn yòu xiǎng qù zhǎo shī sàn de jiù bù tā dā ying dì èr tiān zhèng wǔ huí lái zhòng jiàng dōu bù xìn dì èr tiān dà jiā zài yíng mén qián lì gān kàn rì yǐng jiāng jìn zhèng wǔ tài shǐ cí dài zhe yī qiān duō rén huí lái le",
+    "孙策严禁抢掠，愿回乡种田的旧兵还能领到赏钱。": "sūn cè yán jìn qiǎng lüè yuàn huí xiāng zhòng tián de jiù bīng hái néng lǐng dào shǎng qián",
+    "冷箭": "lěng jiàn",
+    "趁人没有防备时暗中射来的箭。": "chèn rén méi yǒu fáng bèi shí àn zhōng shè lái de jiàn",
+    "人困马乏": "rén kùn mǎ fá",
+    "人和马都累得没力气了。": "rén hé mǎ dōu lèi de méi lì qì le",
+    "锦袍": "jǐn páo",
+    "用织有花纹的丝绸做成的长衣。": "yòng zhī yǒu huā wén de sī chóu zuò chéng de cháng yī",
+    "旧部": "jiù bù",
+    "从前跟随自己的人。": "cóng qián gēn suí zì jǐ de rén",
+    "两次放太史慈出门，孙策的打算一样吗？": "liǎng cì fàng tài shǐ cí chū mén sūn cè de dǎ suan yī yàng ma",
+    "头一回留东门，路上早有伏兵，等着捉人。后来让他出营，双方只定了回来的时辰。前一次看的是计策，后一次靠的是信用。": "tóu yī huí liú dōng mén lù shàng zǎo yǒu fú bīng děng zhe zhuō rén hòu lái ràng tā chū yíng shuāng fāng zhǐ dìng le huí lái de shí chén qián yī cì kàn de shì jì cè hòu yī cì kào de shì xìn yòng",
+    "守吴郡的人退走了": "shǒu wú jùn de rén tuì zǒu le",
+    "孙策带兵南下。占着吴郡的严白虎自称东吴德王，派弟弟严舆守桥。孙策正要亲自上阵，张纮劝他别轻易冒险。孙策手下两人乘小船绕过了桥。严舆只好退进城里。": "sūn cè dài bīng nán xià zhàn zhe wú jùn de yán bái hǔ zì chēng dōng wú dé wáng pài dì di yán yú shǒu qiáo sūn cè zhèng yào qīn zì shàng zhèn zhāng hóng quàn tā bié qīng yì mào xiǎn sūn cè shǒu xià liǎng rén chéng xiǎo chuán rào guò le qiáo yán yú zhǐ hǎo tuì jìn chéng lǐ",
+    "孙策从水陆两面围城。太史慈一箭射中了城上一名将领的手。严白虎派弟弟出城求和。严舆开口就要平分江东。孙策大怒，杀了严舆。": "sūn cè cóng shuǐ lù liǎng miàn wéi chéng tài shǐ cí yī jiàn shè zhòng le chéng shàng yī míng jiàng lǐng de shǒu yán bái hǔ pài dì di chū chéng qiú hé yán yú kāi kǒu jiù yào píng fēn jiāng dōng sūn cè dà nù shā le yán yú",
+    "严白虎弃城逃跑，沿路抢东西，被凌操带着乡亲们赶走。会稽太守王朗不听虞翻劝告，出兵帮严白虎。两人战败退进城里，打算等孙策的军粮吃光。": "yán bái hǔ qì chéng táo pǎo yán lù qiǎng dōng xi bèi líng cāo dài zhe xiāng qīn men gǎn zǒu kuài jī tài shǒu wáng lǎng bù tīng yú fān quàn gào chū bīng bāng yán bái hǔ liǎng rén zhàn bài tuì jìn chéng lǐ dǎ suan děng sūn cè de jūn liáng chī guāng",
+    "上阵": "shàng zhèn",
+    "到两军交战的地方去作战。": "dào liǎng jūn jiāo zhàn de dì fāng qù zuò zhàn",
+    "求和": "qiú hé",
+    "请求对方停战，商量怎样和好。": "qǐng qiú duì fāng tíng zhàn shāng liang zěn yàng hé hǎo",
+    "太守": "tài shǒu",
+    "古代主管一个郡的长官。": "gǔ dài zhǔ guǎn yī gè jùn de zhǎng guān",
+    "严白虎想等孙策的军粮吃光，自己得先守住什么？": "yán bái hǔ xiǎng děng sūn cè de jūn liáng chī guāng zì jǐ děi xiān shǒu zhù shén me",
+    "守城的人也得吃饭。他们能等多久，要看粮食够不够，还要看运粮的路能不能一直走得通。": "shǒu chéng de rén yě děi chī fàn tā men néng děng duō jiǔ yào kàn liáng shi gòu bù gòu hái yào kàn yùn liáng de lù néng bù néng yī zhí zǒu de tōng",
+    "粮食藏在另一处": "liáng shi cáng zài lìng yī chù",
+    "一连几天，孙策都攻不下会稽。叔父孙静说：“会稽大半的钱粮，都存在几十里外的查渎。何不先去占住那里？”周瑜提醒孙策，王朗很可能出城来追。": "yī lián jǐ tiān sūn cè dōu gōng bù xià kuài jī shū fù sūn jìng shuō kuài jī dà bàn de qián liáng dōu cún zài jǐ shí lǐ wài de chá dú hé bù xiān qù zhàn zhù nà lǐ zhōu yú tí xǐng sūn cè wáng lǎng hěn kě néng chū chéng lái zhuī",
+    "夜里，四座城门外火光熊熊，旗子排得整整齐齐。王朗登楼一望，拿不准孙策走没走。严白虎却想到了查渎。怕丢了粮仓，王朗让严白虎先追，自己领兵跟上。": "yè lǐ sì zuò chéng mén wài huǒ guāng xióng xióng qí zi pái de zhěng zhěng qí qí wáng lǎng dēng lóu yī wàng ná bù zhǔn sūn cè zǒu méi zǒu yán bái hǔ què xiǎng dào le chá dú pà diū le liáng cāng wáng lǎng ràng yán bái hǔ xiān zhuī zì jǐ lǐng bīng gēn shàng",
+    "追出二十多里，林中一声鼓响，火把齐亮。挡在前头的正是孙策！严白虎败逃，王朗也逃往海边。孙策回师取了会稽。没过多久，董袭带来了严白虎的死讯。": "zhuī chū èr shí duō lǐ lín zhōng yī shēng gǔ xiǎng huǒ bǎ qí liàng dǎng zài qián tou de zhèng shì sūn cè yán bái hǔ bài táo wáng lǎng yě táo wǎng hǎi biān sūn cè huí shī qǔ le kuài jī méi guò duō jiǔ dǒng xí dài lái le yán bái hǔ de sǐ xùn",
+    "钱粮": "qián liáng",
+    "钱财和粮食，是养兵打仗少不了的东西。": "qián cái hé liáng shi shì yǎng bīng dǎ zhàng shǎo bù liǎo de dōng xi",
+    "熊熊": "xióng xióng",
+    "形容火烧得旺。": "xíng róng huǒ shāo de wàng",
+    "回师": "huí shī",
+    "把出发作战的军队带回来。": "bǎ chū fā zuò zhàn de jūn duì dài huí lái",
+    "城下留着火光，林子里却要等鼓响才点亮火把。两处火光各有何用？": "chéng xià liú zhe huǒ guāng lín zi lǐ què yào děng gǔ xiǎng cái diǎn liàng huǒ bǎ liǎng chù huǒ guāng gè yǒu hé yòng",
+    "城外的火光和旗子让王朗以为大军可能还在。林中先藏着人，等追兵走近才举火。王朗看得见的地方没有主力，看不清的地方却有人在等。": "chéng wài de huǒ guāng hé qí zi ràng wáng lǎng yǐ wéi dà jūn kě néng hái zài lín zhōng xiān cáng zhe rén děng zhuī bīng zǒu jìn cái jǔ huǒ wáng lǎng kàn de jiàn de dì fāng méi yǒu zhǔ lì kàn bù qīng de dì fāng què yǒu rén zài děng",
+    "周泰护住孙权": "zhōu tài hù zhù sūn quán",
+    "孙策的弟弟孙权和周泰一起守宣城。深夜，山贼从四面攻来。周泰来不及穿上铠甲，先把孙权抱上马，自己在地上步行护着他。夺下一匹马后，周泰终于救出了孙权，自己却受了重伤。": "sūn cè de dì di sūn quán hé zhōu tài yī qǐ shǒu xuān chéng shēn yè shān zéi cóng sì miàn gōng lái zhōu tài lái bu jí chuān shàng kǎi jiǎ xiān bǎ sūn quán bào shàng mǎ zì jǐ zài dì shàng bù xíng hù zhe tā duó xià yī pǐ mǎ hòu zhōu tài zhōng yú jiù chū le sūn quán zì jǐ què shòu le zhòng shāng",
+    "董袭想起自己受伤时，虞翻曾帮他找来一位好医生。孙策忙派人去请虞翻。虞翻带来了华佗。经过一个月的医治，周泰好了。": "dǒng xí xiǎng qǐ zì jǐ shòu shāng shí yú fān céng bāng tā zhǎo lái yī wèi hǎo yī shēng sūn cè máng pài rén qù qǐng yú fān yú fān dài lái le huà tuó jīng guò yī gè yuè de yī zhì zhōu tài hǎo le",
+    "孙策写信向袁术讨还玉玺。袁术一心想当皇帝，推托不还，还想去打孙策。长史杨大将却说：“有长江挡着，孙策又兵多粮足。何不先打刘备？”": "sūn cè xiě xìn xiàng yuán shù tǎo huán yù xǐ yuán shù yī xīn xiǎng dāng huáng dì tuī tuō bù huán hái xiǎng qù dǎ sūn cè zhǎng shǐ yáng dà jiàng què shuō yǒu cháng jiāng dǎng zhe sūn cè yòu bīng duō liáng zú hé bù xiān dǎ liú bèi",
+    "铠甲": "kǎi jiǎ",
+    "古代将士穿在身上保护自己的战衣。": "gǔ dài jiàng shì chuān zài shēn shàng bǎo hù zì jǐ de zhàn yī",
+    "推托": "tuī tuō",
+    "找个理由，不肯照办。": "zhǎo gè lǐ yóu bù kěn zhào bàn",
+    "长史": "zhǎng shǐ",
+    "古代官名，这里指帮袁术处理军政事务的官员。": "gǔ dài guān míng zhè lǐ zhǐ bāng yuán shù chǔ lǐ jūn zhèng shì wù de guān yuán",
+    "谁搭起了从周泰到华佗的这条求医之路？": "shéi dā qǐ le cóng zhōu tài dào huà tuó de zhè tiáo qiú yī zhī lù",
+    "先是董袭记起自己得救的经历，接着孙策请来当年帮过董袭的虞翻，最后才由虞翻带来华佗。救人还要知道该向谁求助。": "xiān shì dǒng xí jì qǐ zì jǐ dé jiù de jīng lì jiē zhe sūn cè qǐng lái dāng nián bāng guò dǒng xí de yú fān zuì hòu cái yóu yú fān dài lái huà tuó jiù rén hái yào zhī dào gāi xiàng shéi qiú zhù"
+  }
+}

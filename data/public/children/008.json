@@ -1,0 +1,347 @@
+{
+  "number": 8,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "这六幕故事根据《三国演义》第八回改写。重点讲王允和貂蝉怎样设下连环计，使董卓与吕布互相猜疑。貂蝉在小说中主动答应执行危险任务；儿童版不渲染容貌和亲密情节，只讲她的选择、勇气与处境。第六幕画出了赶来扶董卓的人，小说到下一回才点明他的名字。",
+  "characterNames": {
+    "sun-ce": "孙策",
+    "liu-biao": "刘表",
+    "dong-zhuo": "董卓",
+    "wang-yun": "王允",
+    "diao-chan": "貂蝉",
+    "lv-bu": "吕布",
+    "li-ru": "李儒"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "孙策接父亲回家",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "sun-ce",
+        "liu-biao"
+      ],
+      "paragraphs": [
+        "孙坚战死了。谋士蒯良劝刘表：“孙家的孩子还小，趁现在攻打江东吧！”刘表却说：“黄祖还被关在对方营里。他是我的知心朋友，我怎能丢下他？”",
+        "两军说定，刘表接回黄祖，孙策迎回父亲孙坚的灵柩。孙策退兵回江东，把父亲安葬在曲阿，又到江都招揽人才。见他待人谦和，四方豪杰渐渐来投。",
+        "长安的董卓听说少了一个强敌，忙问孙策多大了。一听才十七岁，他便没放在心上。"
+      ],
+      "words": [
+        {
+          "term": "谋士",
+          "meaning": "替人想办法、出主意的人。"
+        },
+        {
+          "term": "灵柩",
+          "meaning": "装着逝者遗体的棺木。"
+        },
+        {
+          "term": "招揽",
+          "meaning": "想办法请人来一起做事。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/008/scene-01.webp",
+        "alt": "儿童绘本插画：少年孙策在江边迎回父亲的灵柩，程普等人肃立，远处是撤下战旗的营地",
+        "caption": "第1幕 · 孙策接父亲回家 · 据小说创作",
+        "characters": [
+          "sun-ce"
+        ]
+      },
+      "question": "董卓一听孙策才十七岁就放了心。孙策做的哪几件事，值得董卓再想想？",
+      "insight": "孙策能领兵回乡、料理父亲的丧事，还肯放低身段请人帮忙。董卓只问了他的年纪，没问江东已经有多少人愿意跟随他。"
+    },
+    {
+      "section": 2,
+      "title": "月夜里的叹息",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "wang-yun",
+        "diao-chan"
+      ],
+      "paragraphs": [
+        "董卓竟在酒席上下令杀了大臣张温。司徒王允回到家，怎么也坐不安稳。月亮升得老高了，他拄着手杖走进后园，忽听牡丹亭边有人叹气。",
+        "原来是十六岁的貂蝉。王允待她像亲女儿。她说：“我见您天天发愁，又不敢问。要是有用得着我的地方，您只管说。”",
+        "王允想出一条连环计，先把貂蝉许给吕布，再送到董卓身边，挑动吕布去除掉义父董卓。计策一旦泄露，全家都有危险。貂蝉答应了。第二天，王允请人把几颗明珠嵌在一顶金冠上，悄悄送给吕布。"
+      ],
+      "words": [
+        {
+          "term": "司徒",
+          "meaning": "汉朝掌管教化等事务的大臣，王允当时担任这个官职。"
+        },
+        {
+          "term": "连环计",
+          "meaning": "几步计策像环扣在一起，前一步给后一步创造机会。"
+        },
+        {
+          "term": "义父",
+          "meaning": "认作父亲的人，和亲生父亲有区别。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/008/scene-02.webp",
+        "alt": "儿童绘本插画：月光下的后园里，王允认真说明计划，貂蝉神情坚定地听着",
+        "caption": "第2幕 · 貂蝉答应帮助王允 · 据小说创作"
+      },
+      "question": "在貂蝉开口以前，王允知道她为什么叹气吗？",
+      "insight": "他起初疑心貂蝉有自己的心事。等她说起王允天天发愁，连今晚坐不安稳都被她看见了，王允才明白，她是在担心自己。"
+    },
+    {
+      "section": 3,
+      "title": "第一个约定",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "wang-yun",
+        "diao-chan",
+        "lv-bu"
+      ],
+      "paragraphs": [
+        "吕布得了金冠，亲自登门道谢，王允竟请他坐上首。吕布奇怪了：“您是朝廷大臣，我只是相府里的一员将，怎么这样敬重我？”",
+        "王允说：“我敬的是将军的本领呀！”吕布听得哈哈大笑，开怀畅饮。",
+        "王允唤出貂蝉，称她是自己的女儿，问吕布可愿意结这门亲。吕布连忙起身拜谢。王允答应选个好日子，把貂蝉送到他府上。第一环扣上了。"
+      ],
+      "words": [
+        {
+          "term": "金冠",
+          "meaning": "用金子制成或装饰的帽子。"
+        },
+        {
+          "term": "上首",
+          "meaning": "宴席上留给尊贵客人的座位。"
+        },
+        {
+          "term": "相府",
+          "meaning": "丞相的府第，这里指董卓的住处。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/008/scene-03.webp",
+        "alt": "儿童绘本插画：王允在朴素宴席旁向吕布说明婚事，貂蝉端正站在一旁",
+        "caption": "第3幕 · 王允先向吕布许婚 · 据小说创作"
+      },
+      "question": "王允说敬的是吕布的本领，这句话正好回答了吕布的哪个疑问？",
+      "insight": "吕布拿官职比高低，觉得不该自己坐上首。王允换了个比法，夸他是天下最有本领的英雄，吕布自然爱听。"
+    },
+    {
+      "section": 4,
+      "title": "同一个人，两份说法",
+      "originalSections": [
+        2,
+        3
+      ],
+      "characters": [
+        "wang-yun",
+        "diao-chan",
+        "dong-zhuo",
+        "lv-bu"
+      ],
+      "paragraphs": [
+        "几天后，王允避开吕布，请董卓来赴宴。貂蝉隔着帘子跳完舞，又唱了一曲。董卓连声叫好。王允便提出把貂蝉送给他，当晚就让她坐毡车去了相府。",
+        "王允送完董卓，骑马往家走。红灯照亮了路，吕布迎面赶来，一把揪住他的衣襟：“说好把貂蝉许给我，怎么送到太师那里去了？”",
+        "王允把他请回家，编了一套说法：“太师说，要亲自替儿子接她过门。我哪敢拦？”吕布信了，还赔了礼。"
+      ],
+      "words": [
+        {
+          "term": "赴宴",
+          "meaning": "应邀去参加酒席。"
+        },
+        {
+          "term": "毡车",
+          "meaning": "用毛毡做帷幔遮挡风尘的车。"
+        },
+        {
+          "term": "太师",
+          "meaning": "朝廷里的高官称号，这里指董卓。"
+        },
+        {
+          "term": "衣襟",
+          "meaning": "衣服前面交叠的部分。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/008/scene-04.webp",
+        "alt": "儿童绘本插画：夜路上吕布拦住王允询问，远处马车驶向董卓府，貂蝉从帘后望出",
+        "caption": "第4幕 · 吕布发现事情不对 · 据小说创作",
+        "characters": [
+          "wang-yun",
+          "diao-chan",
+          "lv-bu"
+        ]
+      },
+      "question": "吕布听说的哪件事是真的？王允又悄悄换掉了哪一层意思？",
+      "insight": "貂蝉确实乘车进了相府。王允说董卓是替儿子来迎亲的，瞒下了董卓想把貂蝉留在身边的事。吕布这才以为婚约还算数。"
+    },
+    {
+      "section": 5,
+      "title": "猜疑越积越多",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "diao-chan",
+        "dong-zhuo",
+        "lv-bu",
+        "li-ru"
+      ],
+      "paragraphs": [
+        "第二天，吕布一打听，董卓竟把貂蝉留在了自己身边！他悄悄走到窗外。貂蝉从池水的倒影里认出吕布，故意皱起眉头，拿手帕拭泪。",
+        "后来董卓生病，吕布来问安。貂蝉站在床后，指指自己的心，又指指董卓，泪流不止。董卓睁开眼，见吕布直盯着床后，气得把他赶了出去。",
+        "谋士李儒赶紧去劝。第二天，董卓说自己病中讲了错话，送给吕布十斤金子、二十匹锦缎。吕布谢过他，心里还惦记着貂蝉。"
+      ],
+      "words": [
+        {
+          "term": "倒影",
+          "meaning": "水面等地方映出来的影像。"
+        },
+        {
+          "term": "问安",
+          "meaning": "向人问好，这里是探望生病的董卓。"
+        },
+        {
+          "term": "锦缎",
+          "meaning": "织有彩色花纹的丝绸，古人常用“匹”来计算布料。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/008/scene-05.webp",
+        "alt": "儿童绘本插画：董卓在厅内怒视吕布，貂蝉站在帘后，李儒从旁急忙劝说",
+        "caption": "第5幕 · 董卓和吕布互相怀疑 · 据小说创作"
+      },
+      "question": "两次见到吕布，貂蝉都没开口。她是怎么让吕布以为自己受了委屈的？",
+      "insight": "第一次她借水面看见了吕布，才皱眉拭泪。第二次她加上了手势。吕布看到了她想让他看见的情景，却不知道她和王允的约定。"
+    },
+    {
+      "section": 6,
+      "title": "凤仪亭里撞个正着",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "diao-chan",
+        "lv-bu",
+        "dong-zhuo",
+        "li-ru"
+      ],
+      "paragraphs": [
+        "董卓进宫议事，吕布偷偷赶回相府。貂蝉约他在后园的凤仪亭相见，请他设法救自己。",
+        "吕布怕董卓起疑，提起画戟就要走。貂蝉说：“我早听说将军是天下第一的英雄，怎么还得处处听人摆布？”吕布满脸羞惭，把画戟往旁边一靠，又转了回来。",
+        "一声怒喝，董卓到了！吕布转身就跑。董卓抢过画戟，追不上，便朝他掷去。吕布把戟打落在地。董卓拾起戟追出园门，迎面撞上一个人，扑通一声摔倒了。"
+      ],
+      "words": [
+        {
+          "term": "议事",
+          "meaning": "聚在一起商量要紧的事。"
+        },
+        {
+          "term": "画戟",
+          "meaning": "带有装饰的长兵器，前端有尖刃，旁边还有侧刃。"
+        },
+        {
+          "term": "羞惭",
+          "meaning": "觉得自己做得不好，脸上很难为情。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/008/scene-06.webp",
+        "alt": "儿童绘本插画：凤仪亭外吕布快步逃走，董卓举着方天画戟追来，李儒在园门口被撞得后退",
+        "caption": "第6幕 · 董卓追赶吕布 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "dong-zhuo",
+          "li-ru"
+        ]
+      },
+      "question": "吕布把画戟往旁边一靠，这个小动作怎么改变了后面的追赶？",
+      "insight": "听了貂蝉的话，吕布回身留下，画戟也离了手。董卓赶到时，恰好能一把抢过它。吕布自己的兵器，转眼就朝他飞来了。"
+    }
+  ],
+  "pinyin": {
+    "王司徒巧使连环计 董太师大闹凤仪亭": "wáng sī tú qiǎo shǐ lián huán jì dǒng tài shī dà nào fèng yí tíng",
+    "孙策接父亲回家": "sūn cè jiē fù qin huí jiā",
+    "孙坚战死了。谋士蒯良劝刘表：“孙家的孩子还小，趁现在攻打江东吧！”刘表却说：“黄祖还被关在对方营里。他是我的知心朋友，我怎能丢下他？”": "sūn jiān zhàn sǐ le móu shì kuǎi liáng quàn liú biǎo sūn jiā de hái zi hái xiǎo chèn xiàn zài gōng dǎ jiāng dōng ba liú biǎo què shuō huáng zǔ hái bèi guān zài duì fāng yíng lǐ tā shì wǒ de zhī xīn péng you wǒ zěn néng diū xià tā",
+    "两军说定，刘表接回黄祖，孙策迎回父亲孙坚的灵柩。孙策退兵回江东，把父亲安葬在曲阿，又到江都招揽人才。见他待人谦和，四方豪杰渐渐来投。": "liǎng jūn shuō dìng liú biǎo jiē huí huáng zǔ sūn cè yíng huí fù qin sūn jiān de líng jiù sūn cè tuì bīng huí jiāng dōng bǎ fù qin ān zàng zài qū ē yòu dào jiāng dū zhāo lǎn rén cái jiàn tā dài rén qiān hé sì fāng háo jié jiàn jiàn lái tóu",
+    "长安的董卓听说少了一个强敌，忙问孙策多大了。一听才十七岁，他便没放在心上。": "cháng ān de dǒng zhuó tīng shuō shǎo le yī gè qiáng dí máng wèn sūn cè duō dà le yī tīng cái shí qī suì tā biàn méi fàng zài xīn shàng",
+    "谋士": "móu shì",
+    "替人想办法、出主意的人。": "tì rén xiǎng bàn fǎ chū zhǔ yi de rén",
+    "灵柩": "líng jiù",
+    "装着逝者遗体的棺木。": "zhuāng zhe shì zhě yí tǐ de guān mù",
+    "招揽": "zhāo lǎn",
+    "想办法请人来一起做事。": "xiǎng bàn fǎ qǐng rén lái yī qǐ zuò shì",
+    "董卓一听孙策才十七岁就放了心。孙策做的哪几件事，值得董卓再想想？": "dǒng zhuó yī tīng sūn cè cái shí qī suì jiù fàng le xīn sūn cè zuò de nǎ jǐ jiàn shì zhí de dǒng zhuó zài xiǎng xiǎng",
+    "孙策能领兵回乡、料理父亲的丧事，还肯放低身段请人帮忙。董卓只问了他的年纪，没问江东已经有多少人愿意跟随他。": "sūn cè néng lǐng bīng huí xiāng liào lǐ fù qin de sāng shì hái kěn fàng dī shēn duàn qǐng rén bāng máng dǒng zhuó zhǐ wèn le tā de nián jì méi wèn jiāng dōng yǐ jīng yǒu duō shǎo rén yuàn yì gēn suí tā",
+    "月夜里的叹息": "yuè yè lǐ de tàn xī",
+    "貂蝉答应帮助王允": "diāo chán dā ying bāng zhù wáng yǔn",
+    "董卓竟在酒席上下令杀了大臣张温。司徒王允回到家，怎么也坐不安稳。月亮升得老高了，他拄着手杖走进后园，忽听牡丹亭边有人叹气。": "dǒng zhuó jìng zài jiǔ xí shàng xià lìng shā le dà chén zhāng wēn sī tú wáng yǔn huí dào jiā zěn me yě zuò bù ān wěn yuè liang shēng de lǎo gāo le tā zhǔ zhe shǒu zhàng zǒu jìn hòu yuán hū tīng mǔ dān tíng biān yǒu rén tàn qì",
+    "原来是十六岁的貂蝉。王允待她像亲女儿。她说：“我见您天天发愁，又不敢问。要是有用得着我的地方，您只管说。”": "yuán lái shì shí liù suì de diāo chán wáng yǔn dài tā xiàng qīn nǚ ér tā shuō wǒ jiàn nín tiān tiān fā chóu yòu bù gǎn wèn yào shì yǒu yòng de zháo wǒ de dì fāng nín zhǐ guǎn shuō",
+    "王允想出一条连环计，先把貂蝉许给吕布，再送到董卓身边，挑动吕布去除掉义父董卓。计策一旦泄露，全家都有危险。貂蝉答应了。第二天，王允请人把几颗明珠嵌在一顶金冠上，悄悄送给吕布。": "wáng yǔn xiǎng chū yī tiáo lián huán jì xiān bǎ diāo chán xǔ gěi lǚ bù zài sòng dào dǒng zhuó shēn biān tiǎo dòng lǚ bù qù chú diào yì fù dǒng zhuó jì cè yī dàn xiè lù quán jiā dōu yǒu wēi xiǎn diāo chán dā ying le dì èr tiān wáng yǔn qǐng rén bǎ jǐ kē míng zhū qiàn zài yī dǐng jīn guān shàng qiāo qiāo sòng gěi lǚ bù",
+    "司徒": "sī tú",
+    "汉朝掌管教化等事务的大臣，王允当时担任这个官职。": "hàn cháo zhǎng guǎn jiào huà děng shì wù de dà chén wáng yǔn dāng shí dān rèn zhè ge guān zhí",
+    "连环计": "lián huán jì",
+    "几步计策像环扣在一起，前一步给后一步创造机会。": "jǐ bù jì cè xiàng huán kòu zài yī qǐ qián yī bù gěi hòu yī bù chuàng zào jī huì",
+    "义父": "yì fù",
+    "认作父亲的人，和亲生父亲有区别。": "rèn zuò fù qin de rén hé qīn shēng fù qin yǒu qū bié",
+    "在貂蝉开口以前，王允知道她为什么叹气吗？": "zài diāo chán kāi kǒu yǐ qián wáng yǔn zhī dào tā wèi shén me tàn qì ma",
+    "他起初疑心貂蝉有自己的心事。等她说起王允天天发愁，连今晚坐不安稳都被她看见了，王允才明白，她是在担心自己。": "tā qǐ chū yí xīn diāo chán yǒu zì jǐ de xīn shì děng tā shuō qǐ wáng yǔn tiān tiān fā chóu lián jīn wǎn zuò bù ān wěn dōu bèi tā kàn jiàn le wáng yǔn cái míng bai tā shì zài dān xīn zì jǐ",
+    "第一个约定": "dì yī gè yuē dìng",
+    "王允先向吕布许婚": "wáng yǔn xiān xiàng lǚ bù xǔ hūn",
+    "吕布得了金冠，亲自登门道谢，王允竟请他坐上首。吕布奇怪了：“您是朝廷大臣，我只是相府里的一员将，怎么这样敬重我？”": "lǚ bù dé le jīn guān qīn zì dēng mén dào xiè wáng yǔn jìng qǐng tā zuò shàng shǒu lǚ bù qí guài le nín shì cháo tíng dà chén wǒ zhǐ shì xiàng fǔ lǐ de yī yuán jiàng zěn me zhè yàng jìng zhòng wǒ",
+    "王允说：“我敬的是将军的本领呀！”吕布听得哈哈大笑，开怀畅饮。": "wáng yǔn shuō wǒ jìng de shì jiāng jūn de běn lǐng ya lǚ bù tīng de hā hā dà xiào kāi huái chàng yǐn",
+    "王允唤出貂蝉，称她是自己的女儿，问吕布可愿意结这门亲。吕布连忙起身拜谢。王允答应选个好日子，把貂蝉送到他府上。第一环扣上了。": "wáng yǔn huàn chū diāo chán chēng tā shì zì jǐ de nǚ ér wèn lǚ bù kě yuàn yì jié zhè mén qīn lǚ bù lián máng qǐ shēn bài xiè wáng yǔn dā ying xuǎn gè hǎo rì zi bǎ diāo chán sòng dào tā fǔ shàng dì yī huán kòu shàng le",
+    "金冠": "jīn guān",
+    "用金子制成或装饰的帽子。": "yòng jīn zi zhì chéng huò zhuāng shì de mào zi",
+    "上首": "shàng shǒu",
+    "宴席上留给尊贵客人的座位。": "yàn xí shàng liú gěi zūn guì kè rén de zuò wèi",
+    "相府": "xiàng fǔ",
+    "丞相的府第，这里指董卓的住处。": "chéng xiàng de fǔ dì zhè lǐ zhǐ dǒng zhuó de zhù chù",
+    "王允说敬的是吕布的本领，这句话正好回答了吕布的哪个疑问？": "wáng yǔn shuō jìng de shì lǚ bù de běn lǐng zhè jù huà zhèng hǎo huí dá le lǚ bù de nǎ ge yí wèn",
+    "吕布拿官职比高低，觉得不该自己坐上首。王允换了个比法，夸他是天下最有本领的英雄，吕布自然爱听。": "lǚ bù ná guān zhí bǐ gāo dī jué de bù gāi zì jǐ zuò shàng shǒu wáng yǔn huàn le gè bǐ fǎ kuā tā shì tiān xià zuì yǒu běn lǐng de yīng xióng lǚ bù zì rán ài tīng",
+    "同一个人，两份说法": "tóng yī gè rén liǎng fèn shuō fǎ",
+    "吕布发现事情不对": "lǚ bù fā xiàn shì qing bù duì",
+    "几天后，王允避开吕布，请董卓来赴宴。貂蝉隔着帘子跳完舞，又唱了一曲。董卓连声叫好。王允便提出把貂蝉送给他，当晚就让她坐毡车去了相府。": "jǐ tiān hòu wáng yǔn bì kāi lǚ bù qǐng dǒng zhuó lái fù yàn diāo chán gé zhe lián zi tiào wán wǔ yòu chàng le yī qǔ dǒng zhuó lián shēng jiào hǎo wáng yǔn biàn tí chū bǎ diāo chán sòng gěi tā dàng wǎn jiù ràng tā zuò zhān chē qù le xiàng fǔ",
+    "王允送完董卓，骑马往家走。红灯照亮了路，吕布迎面赶来，一把揪住他的衣襟：“说好把貂蝉许给我，怎么送到太师那里去了？”": "wáng yǔn sòng wán dǒng zhuó qí mǎ wǎng jiā zǒu hóng dēng zhào liàng le lù lǚ bù yíng miàn gǎn lái yī bǎ jiū zhù tā de yī jīn shuō hǎo bǎ diāo chán xǔ gěi wǒ zěn me sòng dào tài shī nà lǐ qù le",
+    "王允把他请回家，编了一套说法：“太师说，要亲自替儿子接她过门。我哪敢拦？”吕布信了，还赔了礼。": "wáng yǔn bǎ tā qǐng huí jiā biān le yī tào shuō fǎ tài shī shuō yào qīn zì tì ér zi jiē tā guò mén wǒ nǎ gǎn lán lǚ bù xìn le hái péi le lǐ",
+    "赴宴": "fù yàn",
+    "应邀去参加酒席。": "yìng yāo qù cān jiā jiǔ xí",
+    "毡车": "zhān chē",
+    "用毛毡做帷幔遮挡风尘的车。": "yòng máo zhān zuò wéi màn zhē dǎng fēng chén de chē",
+    "太师": "tài shī",
+    "朝廷里的高官称号，这里指董卓。": "cháo tíng lǐ de gāo guān chēng hào zhè lǐ zhǐ dǒng zhuó",
+    "衣襟": "yī jīn",
+    "衣服前面交叠的部分。": "yī fu qián miàn jiāo dié de bù fèn",
+    "吕布听说的哪件事是真的？王允又悄悄换掉了哪一层意思？": "lǚ bù tīng shuō de nǎ jiàn shì shì zhēn de wáng yǔn yòu qiāo qiāo huàn diào le nǎ yī céng yì si",
+    "貂蝉确实乘车进了相府。王允说董卓是替儿子来迎亲的，瞒下了董卓想把貂蝉留在身边的事。吕布这才以为婚约还算数。": "diāo chán què shí chéng chē jìn le xiàng fǔ wáng yǔn shuō dǒng zhuó shì tì ér zi lái yíng qīn de mán xià le dǒng zhuó xiǎng bǎ diāo chán liú zài shēn biān de shì lǚ bù zhè cái yǐ wéi hūn yuē hái suàn shù",
+    "猜疑越积越多": "cāi yí yuè jī yuè duō",
+    "董卓和吕布互相怀疑": "dǒng zhuó hé lǚ bù hù xiāng huái yí",
+    "第二天，吕布一打听，董卓竟把貂蝉留在了自己身边！他悄悄走到窗外。貂蝉从池水的倒影里认出吕布，故意皱起眉头，拿手帕拭泪。": "dì èr tiān lǚ bù yī dǎ ting dǒng zhuó jìng bǎ diāo chán liú zài le zì jǐ shēn biān tā qiāo qiāo zǒu dào chuāng wài diāo chán cóng chí shuǐ de dào yǐng lǐ rèn chū lǚ bù gù yì zhòu qǐ méi tou ná shǒu pà shì lèi",
+    "后来董卓生病，吕布来问安。貂蝉站在床后，指指自己的心，又指指董卓，泪流不止。董卓睁开眼，见吕布直盯着床后，气得把他赶了出去。": "hòu lái dǒng zhuó shēng bìng lǚ bù lái wèn ān diāo chán zhàn zài chuáng hòu zhǐ zhǐ zì jǐ de xīn yòu zhǐ zhǐ dǒng zhuó lèi liú bù zhǐ dǒng zhuó zhēng kāi yǎn jiàn lǚ bù zhí dīng zhe chuáng hòu qì de bǎ tā gǎn le chū qù",
+    "谋士李儒赶紧去劝。第二天，董卓说自己病中讲了错话，送给吕布十斤金子、二十匹锦缎。吕布谢过他，心里还惦记着貂蝉。": "móu shì lǐ rú gǎn jǐn qù quàn dì èr tiān dǒng zhuó shuō zì jǐ bìng zhōng jiǎng le cuò huà sòng gěi lǚ bù shí jīn jīn zi èr shí pǐ jǐn duàn lǚ bù xiè guò tā xīn lǐ hái diàn jì zhe diāo chán",
+    "倒影": "dào yǐng",
+    "水面等地方映出来的影像。": "shuǐ miàn děng dì fāng yìng chū lái de yǐng xiàng",
+    "问安": "wèn ān",
+    "向人问好，这里是探望生病的董卓。": "xiàng rén wèn hǎo zhè lǐ shì tàn wàng shēng bìng de dǒng zhuó",
+    "锦缎": "jǐn duàn",
+    "织有彩色花纹的丝绸，古人常用“匹”来计算布料。": "zhī yǒu cǎi sè huā wén de sī chóu gǔ rén cháng yòng pǐ lái jì suàn bù liào",
+    "两次见到吕布，貂蝉都没开口。她是怎么让吕布以为自己受了委屈的？": "liǎng cì jiàn dào lǚ bù diāo chán dōu méi kāi kǒu tā shì zěn me ràng lǚ bù yǐ wéi zì jǐ shòu le wěi qu de",
+    "第一次她借水面看见了吕布，才皱眉拭泪。第二次她加上了手势。吕布看到了她想让他看见的情景，却不知道她和王允的约定。": "dì yī cì tā jiè shuǐ miàn kàn jiàn le lǚ bù cái zhòu méi shì lèi dì èr cì tā jiā shàng le shǒu shì lǚ bù kàn dào le tā xiǎng ràng tā kàn jiàn de qíng jǐng què bù zhī dào tā hé wáng yǔn de yuē dìng",
+    "凤仪亭里撞个正着": "fèng yí tíng lǐ zhuàng gè zhèng zháo",
+    "董卓追赶吕布": "dǒng zhuó zhuī gǎn lǚ bù",
+    "董卓进宫议事，吕布偷偷赶回相府。貂蝉约他在后园的凤仪亭相见，请他设法救自己。": "dǒng zhuó jìn gōng yì shì lǚ bù tōu tōu gǎn huí xiàng fǔ diāo chán yuē tā zài hòu yuán de fèng yí tíng xiāng jiàn qǐng tā shè fǎ jiù zì jǐ",
+    "吕布怕董卓起疑，提起画戟就要走。貂蝉说：“我早听说将军是天下第一的英雄，怎么还得处处听人摆布？”吕布满脸羞惭，把画戟往旁边一靠，又转了回来。": "lǚ bù pà dǒng zhuó qǐ yí tí qǐ huà jǐ jiù yào zǒu diāo chán shuō wǒ zǎo tīng shuō jiāng jūn shì tiān xià dì yī de yīng xióng zěn me hái děi chù chù tīng rén bǎi bù lǚ bù mǎn liǎn xiū cán bǎ huà jǐ wǎng páng biān yī kào yòu zhuǎn le huí lái",
+    "一声怒喝，董卓到了！吕布转身就跑。董卓抢过画戟，追不上，便朝他掷去。吕布把戟打落在地。董卓拾起戟追出园门，迎面撞上一个人，扑通一声摔倒了。": "yī shēng nù hè dǒng zhuó dào le lǚ bù zhuǎn shēn jiù pǎo dǒng zhuó qiǎng guò huà jǐ zhuī bù shàng biàn cháo tā zhì qù lǚ bù bǎ jǐ dǎ luò zài dì dǒng zhuó shí qǐ jǐ zhuī chū yuán mén yíng miàn zhuàng shàng yī gè rén pū tōng yī shēng shuāi dǎo le",
+    "议事": "yì shì",
+    "聚在一起商量要紧的事。": "jù zài yī qǐ shāng liang yào jǐn de shì",
+    "画戟": "huà jǐ",
+    "带有装饰的长兵器，前端有尖刃，旁边还有侧刃。": "dài yǒu zhuāng shì de cháng bīng qì qián duān yǒu jiān rèn páng biān hái yǒu cè rèn",
+    "羞惭": "xiū cán",
+    "觉得自己做得不好，脸上很难为情。": "jué de zì jǐ zuò de bù hǎo liǎn shàng hěn nán wéi qíng",
+    "吕布把画戟往旁边一靠，这个小动作怎么改变了后面的追赶？": "lǚ bù bǎ huà jǐ wǎng páng biān yī kào zhè ge xiǎo dòng zuò zěn me gǎi biàn le hòu miàn de zhuī gǎn",
+    "听了貂蝉的话，吕布回身留下，画戟也离了手。董卓赶到时，恰好能一把抢过它。吕布自己的兵器，转眼就朝他飞来了。": "tīng le diāo chán de huà lǚ bù huí shēn liú xià huà jǐ yě lí le shǒu dǒng zhuó gǎn dào shí qià hǎo néng yī bǎ qiǎng guò tā lǚ bù zì jǐ de bīng qì zhuǎn yǎn jiù cháo tā fēi lái le"
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "number": 9,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "这七幕故事根据《三国演义》第九回改写。保留吕布与王允合谋除掉董卓，以及李傕、郭汜反攻长安两条主线。死亡与城中灾难只交代结果，不描写血腥细节，也不把任何一方对家属和百姓的伤害写成正义。第六幕把帐中商议与随后发生的诱敌行动画在一起。",
+  "characterNames": {
+    "dong-zhuo": "董卓",
+    "diao-chan": "貂蝉",
+    "lv-bu": "吕布",
+    "wang-yun": "王允",
+    "li-ru": "李儒",
+    "li-su": "李肃",
+    "li-jue": "李傕",
+    "guo-si": "郭汜",
+    "jia-xu": "贾诩",
+    "emperor-xian": "汉献帝"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "董卓不肯放手",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "dong-zhuo",
+        "diao-chan",
+        "li-ru",
+        "lv-bu",
+        "wang-yun"
+      ],
+      "paragraphs": [
+        "撞倒董卓的正是李儒！他在园外听吕布喊“太师要杀我”，急着进来劝架，没想到两人撞了个满怀。",
+        "李儒扶起董卓，劝他让貂蝉跟吕布走，好留住这员心腹大将。董卓有些动心。貂蝉却哭着说，是吕布追她到了凤仪亭，自己哪敢再留在这里？",
+        "董卓改了主意，带着貂蝉去住城外的郿坞。车轮滚滚，貂蝉望见人群里的吕布，掩面作出痛哭的样子。吕布望着远去的车尘叹气。背后有人问：“将军怎么不跟去呢？”王允来了。"
+      ],
+      "words": [
+        {
+          "term": "心腹",
+          "meaning": "十分信任、常把要紧事交给他办的人。"
+        },
+        {
+          "term": "郿坞",
+          "meaning": "董卓在郿县修建的住处，四周有高墙守护。"
+        },
+        {
+          "term": "掩面",
+          "meaning": "用手或衣袖遮住脸。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/009/scene-01.webp",
+        "alt": "儿童绘本插画：董卓车队驶向郿坞，貂蝉坐在有帘马车中，吕布和王允站在远处交谈",
+        "caption": "第1幕 · 董卓带貂蝉去郿坞 · 据小说创作",
+        "characters": [
+          "dong-zhuo",
+          "diao-chan",
+          "lv-bu",
+          "wang-yun"
+        ]
+      },
+      "question": "貂蝉在董卓面前哭，又朝吕布掩面。她想让两个人各自相信什么？",
+      "insight": "她让董卓相信自己怕吕布，愿意跟他走。隔着车帘，吕布只见她在哭，很容易以为她舍不得离开自己。"
+    },
+    {
+      "section": 2,
+      "title": "吕布下定决心",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "wang-yun",
+        "lv-bu"
+      ],
+      "paragraphs": [
+        "王允请吕布进密室，听他讲完凤仪亭的事，叹道：“可惜你这样的英雄，也要受这种欺负！”",
+        "吕布一拍桌子，发誓要除掉董卓。可一想到两人有父子名分，他又怕别人说闲话。王允问：“董卓朝你扔画戟的时候，还记得父子情吗？”吕布再不迟疑，郑重立誓。",
+        "王允找来士孙瑞、黄琬商量。他们要在宫门里埋伏士兵，得先把董卓请回来。谁去呢？当年劝吕布投奔董卓的李肃，这回答应去骗董卓进京。"
+      ],
+      "words": [
+        {
+          "term": "密室",
+          "meaning": "能避开旁人、秘密谈话的房间。"
+        },
+        {
+          "term": "名分",
+          "meaning": "人与人之间公认的身份和关系。"
+        },
+        {
+          "term": "埋伏",
+          "meaning": "把人马藏在暗处，等对方靠近再行动。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/009/scene-02.webp",
+        "alt": "儿童绘本插画：密室灯下吕布向王允郑重发誓，桌上放着进入宫门的计划图",
+        "caption": "第2幕 · 吕布答应除掉董卓 · 据小说创作"
+      },
+      "question": "吕布已经拍了桌子，王允为什么还要提那支画戟？",
+      "insight": "吕布生气归生气，仍顾虑自己是董卓的义子。王允挑出董卓动手伤他的那一刻，让吕布觉得，先不顾父子之情的是董卓。"
+    },
+    {
+      "section": 3,
+      "title": "一封骗人的诏书",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "li-su",
+        "dong-zhuo",
+        "diao-chan"
+      ],
+      "paragraphs": [
+        "李肃到了郿坞，说带来了皇帝的诏书：“皇上病好了，要请大臣们商量，把皇位让给太师。”",
+        "董卓忙问王允怎么说。李肃答：“他连请您接下皇位的高台都叫人去搭了！”董卓大喜。貂蝉明白其中的秘密，也装作高兴的样子。",
+        "谁知上路不久，车轮坏了。他改骑马，马又挣断了缰绳。董卓问这是好兆头还是坏兆头。李肃说：“旧的该换啦，您就要坐皇帝的车，用金马鞍了！”董卓一路听着好话，进了长安。"
+      ],
+      "words": [
+        {
+          "term": "诏书",
+          "meaning": "皇帝发布命令用的文书。"
+        },
+        {
+          "term": "缰绳",
+          "meaning": "套在马头上，用来牵马或控制马匹方向的绳子。"
+        },
+        {
+          "term": "兆头",
+          "meaning": "人们觉得能预告以后会发生什么的迹象，不一定准。"
+        },
+        {
+          "term": "马鞍",
+          "meaning": "搭在马背上，方便人乘坐的用具。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/009/scene-03.webp",
+        "alt": "儿童绘本插画：李肃向满脸喜色的董卓展开假诏书，貂蝉在郿坞门前冷静注视",
+        "caption": "第3幕 · 李肃骗董卓回长安 · 据小说创作"
+      },
+      "question": "如果这回坏的是马鞍，李肃会怎么把它说成好消息？",
+      "insight": "照他的说法，旧马鞍坏了，正好换金鞍。留心听，李肃每次都顺着董卓想当皇帝的心愿说，从没拿出新证据。"
+    },
+    {
+      "section": 4,
+      "title": "宫门前的埋伏",
+      "originalSections": [
+        2,
+        3
+      ],
+      "characters": [
+        "dong-zhuo",
+        "wang-yun",
+        "lv-bu",
+        "li-su"
+      ],
+      "paragraphs": [
+        "次日清早，董卓坐车入宫。到了北掖门，跟随他的军队全被挡在门外。远远看见王允等人手里都拿着剑，董卓连忙问李肃：“拿剑干什么？”李肃不答，只管推车往里走。",
+        "王允一声令下，两旁冲出上百名武士。董卓摔下车，大喊：“我儿奉先在哪里？”奉先是吕布的字。",
+        "吕布从车后闪出，举戟杀了董卓，又取出诏书高声宣布：“奉命讨伐董卓，其余的人不追究！”宫门内外响起了欢呼声。"
+      ],
+      "words": [
+        {
+          "term": "北掖门",
+          "meaning": "皇宫北面的旁门。"
+        },
+        {
+          "term": "武士",
+          "meaning": "拿着兵器、负责护卫或作战的人。"
+        },
+        {
+          "term": "字",
+          "meaning": "古人除了本名，常另取一个名字，供别人称呼。"
+        },
+        {
+          "term": "讨伐",
+          "meaning": "出兵攻打被认定有罪的人。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/009/scene-04.webp",
+        "alt": "儿童绘本插画：宫门前董卓惊讶地回头，吕布持戟挡住去路，王允和士兵从两旁出现，无血腥画面",
+        "caption": "第4幕 · 董卓在宫门前落败 · 据小说创作",
+        "characters": [
+          "dong-zhuo",
+          "wang-yun",
+          "lv-bu"
+        ]
+      },
+      "question": "董卓看见许多把剑还想问个明白。李肃这一次的反应，和路上有什么不同？",
+      "insight": "车坏了，马挣断了缰绳，李肃都有好听的话等着他。到了宫门，李肃连话也不答了，因为董卓的兵已被拦在外面。"
+    },
+    {
+      "section": 5,
+      "title": "高兴背后的错误",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "wang-yun"
+      ],
+      "paragraphs": [
+        "吕布等人赶到郿坞，接走貂蝉。皇甫嵩下令放走被关在那里的人。可是，董卓的亲属，不分老幼，都遭了杀害。",
+        "庆功宴上，王允听说有人为董卓大哭，立刻派人去抓。带来一看，竟是学问很好的蔡邕！",
+        "蔡邕说：“我怎肯为董卓背叛朝廷？可他赏识过我，我一时想起来，忍不住就哭了。”他请求留下性命，好写完汉朝的历史。许多人替他求情，王允却怕他在史书里说自己的坏话，下令把他关进牢里处死了。"
+      ],
+      "words": [
+        {
+          "term": "亲属",
+          "meaning": "家里人和亲戚，比如父母、兄弟、侄儿。"
+        },
+        {
+          "term": "庆功宴",
+          "meaning": "为了庆祝事情办成、感谢有功的人而摆的酒席。"
+        },
+        {
+          "term": "赏识",
+          "meaning": "发现一个人有本领，愿意看重他。"
+        },
+        {
+          "term": "求情",
+          "meaning": "替人请求宽恕或减轻处罚。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/009/scene-05.webp",
+        "alt": "儿童绘本插画：庆功宴一角的王允神情严厉，几位官员在旁劝说，远处蔡邕被带离，无血腥画面",
+        "caption": "第5幕 · 王允听不进劝告 · 据小说创作"
+      },
+      "question": "只凭蔡邕哭了一场，能断定他赞成董卓做过的每件事吗？",
+      "insight": "蔡邕自己说，想起的是董卓赏识他的恩情。王允还担心将来史书会怎样写自己。这份担心，也影响了他对蔡邕的处置。"
+    },
+    {
+      "section": 6,
+      "title": "不肯赦免，反招大军",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "li-jue",
+        "guo-si",
+        "jia-xu",
+        "wang-yun",
+        "lv-bu"
+      ],
+      "paragraphs": [
+        "董卓的四个部下李傕、郭汜、张济、樊稠派人求朝廷赦免。王允说：“别人可以免罪，唯独这四个帮过董卓的人不行！”",
+        "四人正要分头逃命，谋士贾诩拦住他们：“丢下队伍，连个亭长也能捉住你们。不如聚齐人马，攻回长安。”",
+        "他们四处散布谣言，说王允要把凉州人一网打尽。许多人信以为真，跟着他们起兵。十多万人直奔长安。吕布却没把他们放在眼里，领着李肃出城迎战。"
+      ],
+      "words": [
+        {
+          "term": "赦免",
+          "meaning": "由朝廷下令，免去原本要受的处罚。"
+        },
+        {
+          "term": "亭长",
+          "meaning": "当时负责一小片地方治安的官吏。"
+        },
+        {
+          "term": "谣言",
+          "meaning": "没有事实根据，却在人群中传开的话。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/009/scene-06.webp",
+        "alt": "儿童绘本插画：贾诩在地图前向李傕和郭汜说明分兵计划，远处吕布被两路人马引开",
+        "caption": "第6幕 · 贾诩劝西凉军反攻 · 据小说创作",
+        "characters": [
+          "li-jue",
+          "guo-si",
+          "jia-xu",
+          "lv-bu"
+        ]
+      },
+      "question": "李傕他们把王允的话改了哪几个字，就让那么多人害怕起来？",
+      "insight": "王允说不肯赦免的是董卓的四个部下。他们把“四个人”偷换成“所有凉州人”，让大家以为只有跟着起兵才能活命。"
+    },
+    {
+      "section": 7,
+      "title": "长安又起大火",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "lv-bu",
+        "wang-yun",
+        "li-jue",
+        "guo-si",
+        "emperor-xian"
+      ],
+      "paragraphs": [
+        "吕布追李傕，郭汜就从背后袭来。吕布一回头，郭汜又收兵了。这样转了好几天，才知张济、樊稠已去攻打长安！",
+        "吕布赶回去，城里又有内应偷开城门。四路人马一齐涌入，火光冲天。吕布几次请王允上马同走。王允说：“到了危难的时候，我怎能只顾自己逃命？”吕布只好领着百余骑冲出城去。",
+        "汉献帝登上城楼。李傕、郭汜声称只要见到王允就退兵。王允挺身而出，却被他们杀害。两人还提着剑，朝皇宫里冲去！"
+      ],
+      "words": [
+        {
+          "term": "收兵",
+          "meaning": "让出战的队伍撤回来。"
+        },
+        {
+          "term": "内应",
+          "meaning": "藏在对方里面，暗中帮自己人做事的人。"
+        },
+        {
+          "term": "百余骑",
+          "meaning": "一百多个骑马的士兵。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/009/scene-07.webp",
+        "alt": "儿童绘本插画：长安城门火光映天，吕布骑马回头望向坚持留下的王允，远处汉献帝站在城楼上",
+        "caption": "第7幕 · 长安再次陷入混乱 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "wang-yun",
+          "emperor-xian"
+        ]
+      },
+      "question": "吕布力气大、跑得快，为什么还是赶不上救城？",
+      "insight": "李傕和郭汜轮番进退，把吕布留在山下。张济和樊稠却能一直往长安赶。两处同时出了事，吕布只能顾一头。"
+    }
+  ],
+  "pinyin": {
+    "除暴凶吕布助司徒 犯长安李傕听贾诩": "chú bào xiōng lǚ bù zhù sī tú fàn cháng ān lǐ jué tīng jiǎ xǔ",
+    "董卓不肯放手": "dǒng zhuó bù kěn fàng shǒu",
+    "董卓带貂蝉去郿坞": "dǒng zhuó dài diāo chán qù méi wù",
+    "撞倒董卓的正是李儒！他在园外听吕布喊“太师要杀我”，急着进来劝架，没想到两人撞了个满怀。": "zhuàng dǎo dǒng zhuó de zhèng shì lǐ rú tā zài yuán wài tīng lǚ bù hǎn tài shī yào shā wǒ jí zhe jìn lái quàn jià méi xiǎng dào liǎng rén zhuàng le gè mǎn huái",
+    "李儒扶起董卓，劝他让貂蝉跟吕布走，好留住这员心腹大将。董卓有些动心。貂蝉却哭着说，是吕布追她到了凤仪亭，自己哪敢再留在这里？": "lǐ rú fú qǐ dǒng zhuó quàn tā ràng diāo chán gēn lǚ bù zǒu hǎo liú zhù zhè yuán xīn fù dà jiàng dǒng zhuó yǒu xiē dòng xīn diāo chán què kū zhe shuō shì lǚ bù zhuī tā dào le fèng yí tíng zì jǐ nǎ gǎn zài liú zài zhè lǐ",
+    "董卓改了主意，带着貂蝉去住城外的郿坞。车轮滚滚，貂蝉望见人群里的吕布，掩面作出痛哭的样子。吕布望着远去的车尘叹气。背后有人问：“将军怎么不跟去呢？”王允来了。": "dǒng zhuó gǎi le zhǔ yi dài zhe diāo chán qù zhù chéng wài de méi wù chē lún gǔn gǔn diāo chán wàng jiàn rén qún lǐ de lǚ bù yǎn miàn zuò chū tòng kū de yàng zi lǚ bù wàng zhe yuǎn qù de chē chén tàn qì bèi hòu yǒu rén wèn jiāng jūn zěn me bù gēn qù ne wáng yǔn lái le",
+    "心腹": "xīn fù",
+    "十分信任、常把要紧事交给他办的人。": "shí fēn xìn rèn cháng bǎ yào jǐn shì jiāo gěi tā bàn de rén",
+    "郿坞": "méi wù",
+    "董卓在郿县修建的住处，四周有高墙守护。": "dǒng zhuó zài méi xiàn xiū jiàn de zhù chù sì zhōu yǒu gāo qiáng shǒu hù",
+    "掩面": "yǎn miàn",
+    "用手或衣袖遮住脸。": "yòng shǒu huò yī xiù zhē zhù liǎn",
+    "貂蝉在董卓面前哭，又朝吕布掩面。她想让两个人各自相信什么？": "diāo chán zài dǒng zhuó miàn qián kū yòu cháo lǚ bù yǎn miàn tā xiǎng ràng liǎng gè rén gè zì xiāng xìn shén me",
+    "她让董卓相信自己怕吕布，愿意跟他走。隔着车帘，吕布只见她在哭，很容易以为她舍不得离开自己。": "tā ràng dǒng zhuó xiāng xìn zì jǐ pà lǚ bù yuàn yì gēn tā zǒu gé zhe chē lián lǚ bù zhǐ jiàn tā zài kū hěn róng yì yǐ wéi tā shě bu de lí kāi zì jǐ",
+    "吕布下定决心": "lǚ bù xià dìng jué xīn",
+    "吕布答应除掉董卓": "lǚ bù dā ying chú diào dǒng zhuó",
+    "王允请吕布进密室，听他讲完凤仪亭的事，叹道：“可惜你这样的英雄，也要受这种欺负！”": "wáng yǔn qǐng lǚ bù jìn mì shì tīng tā jiǎng wán fèng yí tíng de shì tàn dào kě xī nǐ zhè yàng de yīng xióng yě yào shòu zhè zhǒng qī fù",
+    "吕布一拍桌子，发誓要除掉董卓。可一想到两人有父子名分，他又怕别人说闲话。王允问：“董卓朝你扔画戟的时候，还记得父子情吗？”吕布再不迟疑，郑重立誓。": "lǚ bù yī pāi zhuō zi fā shì yào chú diào dǒng zhuó kě yī xiǎng dào liǎng rén yǒu fù zǐ míng fèn tā yòu pà bié rén shuō xián huà wáng yǔn wèn dǒng zhuó cháo nǐ rēng huà jǐ de shí hou hái jì de fù zǐ qíng ma lǚ bù zài bù chí yí zhèng zhòng lì shì",
+    "王允找来士孙瑞、黄琬商量。他们要在宫门里埋伏士兵，得先把董卓请回来。谁去呢？当年劝吕布投奔董卓的李肃，这回答应去骗董卓进京。": "wáng yǔn zhǎo lái shì sūn ruì huáng wǎn shāng liang tā men yào zài gōng mén lǐ mái fú shì bīng děi xiān bǎ dǒng zhuó qǐng huí lái shéi qù ne dāng nián quàn lǚ bù tóu bèn dǒng zhuó de lǐ sù zhè huí dā ying qù piàn dǒng zhuó jìn jīng",
+    "密室": "mì shì",
+    "能避开旁人、秘密谈话的房间。": "néng bì kāi páng rén mì mì tán huà de fáng jiān",
+    "名分": "míng fèn",
+    "人与人之间公认的身份和关系。": "rén yǔ rén zhī jiān gōng rèn de shēn fèn hé guān xi",
+    "埋伏": "mái fú",
+    "把人马藏在暗处，等对方靠近再行动。": "bǎ rén mǎ cáng zài àn chù děng duì fāng kào jìn zài xíng dòng",
+    "吕布已经拍了桌子，王允为什么还要提那支画戟？": "lǚ bù yǐ jīng pāi le zhuō zi wáng yǔn wèi shén me hái yào tí nà zhī huà jǐ",
+    "吕布生气归生气，仍顾虑自己是董卓的义子。王允挑出董卓动手伤他的那一刻，让吕布觉得，先不顾父子之情的是董卓。": "lǚ bù shēng qì guī shēng qì réng gù lǜ zì jǐ shì dǒng zhuó de yì zǐ wáng yǔn tiāo chū dǒng zhuó dòng shǒu shāng tā de nà yī kè ràng lǚ bù jué de xiān bù gù fù zǐ zhī qíng de shì dǒng zhuó",
+    "一封骗人的诏书": "yī fēng piàn rén de zhào shū",
+    "李肃骗董卓回长安": "lǐ sù piàn dǒng zhuó huí cháng ān",
+    "李肃到了郿坞，说带来了皇帝的诏书：“皇上病好了，要请大臣们商量，把皇位让给太师。”": "lǐ sù dào le méi wù shuō dài lái le huáng dì de zhào shū huáng shàng bìng hǎo le yào qǐng dà chén men shāng liang bǎ huáng wèi ràng gěi tài shī",
+    "董卓忙问王允怎么说。李肃答：“他连请您接下皇位的高台都叫人去搭了！”董卓大喜。貂蝉明白其中的秘密，也装作高兴的样子。": "dǒng zhuó máng wèn wáng yǔn zěn me shuō lǐ sù dá tā lián qǐng nín jiē xià huáng wèi de gāo tái dōu jiào rén qù dā le dǒng zhuó dà xǐ diāo chán míng bai qí zhōng de mì mì yě zhuāng zuò gāo xìng de yàng zi",
+    "谁知上路不久，车轮坏了。他改骑马，马又挣断了缰绳。董卓问这是好兆头还是坏兆头。李肃说：“旧的该换啦，您就要坐皇帝的车，用金马鞍了！”董卓一路听着好话，进了长安。": "shéi zhī shàng lù bù jiǔ chē lún huài le tā gǎi qí mǎ mǎ yòu zhēng duàn le jiāng shéng dǒng zhuó wèn zhè shì hǎo zhào tou hái shì huài zhào tou lǐ sù shuō jiù de gāi huàn la nín jiù yào zuò huáng dì de chē yòng jīn mǎ ān le dǒng zhuó yī lù tīng zhe hǎo huà jìn le cháng ān",
+    "诏书": "zhào shū",
+    "皇帝发布命令用的文书。": "huáng dì fā bù mìng lìng yòng de wén shū",
+    "缰绳": "jiāng shéng",
+    "套在马头上，用来牵马或控制马匹方向的绳子。": "tào zài mǎ tóu shàng yòng lái qiān mǎ huò kòng zhì mǎ pǐ fāng xiàng de shéng zi",
+    "兆头": "zhào tou",
+    "人们觉得能预告以后会发生什么的迹象，不一定准。": "rén men jué de néng yù gào yǐ hòu huì fā shēng shén me de jì xiàng bù yī dìng zhǔn",
+    "马鞍": "mǎ ān",
+    "搭在马背上，方便人乘坐的用具。": "dā zài mǎ bèi shàng fāng biàn rén chéng zuò de yòng jù",
+    "如果这回坏的是马鞍，李肃会怎么把它说成好消息？": "rú guǒ zhè huí huài de shì mǎ ān lǐ sù huì zěn me bǎ tā shuō chéng hǎo xiāo xi",
+    "照他的说法，旧马鞍坏了，正好换金鞍。留心听，李肃每次都顺着董卓想当皇帝的心愿说，从没拿出新证据。": "zhào tā de shuō fǎ jiù mǎ ān huài le zhèng hǎo huàn jīn ān liú xīn tīng lǐ sù měi cì dōu shùn zhe dǒng zhuó xiǎng dāng huáng dì de xīn yuàn shuō cóng méi ná chū xīn zhèng jù",
+    "宫门前的埋伏": "gōng mén qián de mái fú",
+    "董卓在宫门前落败": "dǒng zhuó zài gōng mén qián luò bài",
+    "次日清早，董卓坐车入宫。到了北掖门，跟随他的军队全被挡在门外。远远看见王允等人手里都拿着剑，董卓连忙问李肃：“拿剑干什么？”李肃不答，只管推车往里走。": "cì rì qīng zǎo dǒng zhuó zuò chē rù gōng dào le běi yè mén gēn suí tā de jūn duì quán bèi dǎng zài mén wài yuǎn yuǎn kàn jiàn wáng yǔn děng rén shǒu lǐ dōu ná zhe jiàn dǒng zhuó lián máng wèn lǐ sù ná jiàn gàn shén me lǐ sù bù dá zhǐ guǎn tuī chē wǎng lǐ zǒu",
+    "王允一声令下，两旁冲出上百名武士。董卓摔下车，大喊：“我儿奉先在哪里？”奉先是吕布的字。": "wáng yǔn yī shēng lìng xià liǎng páng chōng chū shàng bǎi míng wǔ shì dǒng zhuó shuāi xià chē dà hǎn wǒ ér fèng xiān zài nǎ lǐ fèng xiān shì lǚ bù de zì",
+    "吕布从车后闪出，举戟杀了董卓，又取出诏书高声宣布：“奉命讨伐董卓，其余的人不追究！”宫门内外响起了欢呼声。": "lǚ bù cóng chē hòu shǎn chū jǔ jǐ shā le dǒng zhuó yòu qǔ chū zhào shū gāo shēng xuān bù fèng mìng tǎo fá dǒng zhuó qí yú de rén bù zhuī jiū gōng mén nèi wài xiǎng qǐ le huān hū shēng",
+    "北掖门": "běi yè mén",
+    "皇宫北面的旁门。": "huáng gōng běi miàn de páng mén",
+    "武士": "wǔ shì",
+    "拿着兵器、负责护卫或作战的人。": "ná zhe bīng qì fù zé hù wèi huò zuò zhàn de rén",
+    "字": "zì",
+    "古人除了本名，常另取一个名字，供别人称呼。": "gǔ rén chú le běn míng cháng lìng qǔ yī gè míng zi gōng bié rén chēng hu",
+    "讨伐": "tǎo fá",
+    "出兵攻打被认定有罪的人。": "chū bīng gōng dǎ bèi rèn dìng yǒu zuì de rén",
+    "董卓看见许多把剑还想问个明白。李肃这一次的反应，和路上有什么不同？": "dǒng zhuó kàn jiàn xǔ duō bǎ jiàn hái xiǎng wèn gè míng bai lǐ sù zhè yī cì de fǎn yìng hé lù shàng yǒu shén me bù tóng",
+    "车坏了，马挣断了缰绳，李肃都有好听的话等着他。到了宫门，李肃连话也不答了，因为董卓的兵已被拦在外面。": "chē huài le mǎ zhēng duàn le jiāng shéng lǐ sù dōu yǒu hǎo tīng de huà děng zhe tā dào le gōng mén lǐ sù lián huà yě bù dá le yīn wèi dǒng zhuó de bīng yǐ bèi lán zài wài miàn",
+    "高兴背后的错误": "gāo xìng bèi hòu de cuò wù",
+    "王允听不进劝告": "wáng yǔn tīng bù jìn quàn gào",
+    "吕布等人赶到郿坞，接走貂蝉。皇甫嵩下令放走被关在那里的人。可是，董卓的亲属，不分老幼，都遭了杀害。": "lǚ bù děng rén gǎn dào méi wù jiē zǒu diāo chán huáng fǔ sōng xià lìng fàng zǒu bèi guān zài nà lǐ de rén kě shì dǒng zhuó de qīn shǔ bù fēn lǎo yòu dōu zāo le shā hài",
+    "庆功宴上，王允听说有人为董卓大哭，立刻派人去抓。带来一看，竟是学问很好的蔡邕！": "qìng gōng yàn shàng wáng yǔn tīng shuō yǒu rén wèi dǒng zhuó dà kū lì kè pài rén qù zhuā dài lái yī kàn jìng shì xué wèn hěn hǎo de cài yōng",
+    "蔡邕说：“我怎肯为董卓背叛朝廷？可他赏识过我，我一时想起来，忍不住就哭了。”他请求留下性命，好写完汉朝的历史。许多人替他求情，王允却怕他在史书里说自己的坏话，下令把他关进牢里处死了。": "cài yōng shuō wǒ zěn kěn wèi dǒng zhuó bèi pàn cháo tíng kě tā shǎng shí guò wǒ wǒ yī shí xiǎng qǐ lái rěn bù zhù jiù kū le tā qǐng qiú liú xià xìng mìng hǎo xiě wán hàn cháo de lì shǐ xǔ duō rén tì tā qiú qíng wáng yǔn què pà tā zài shǐ shū lǐ shuō zì jǐ de huài huà xià lìng bǎ tā guān jìn láo lǐ chǔ sǐ le",
+    "亲属": "qīn shǔ",
+    "家里人和亲戚，比如父母、兄弟、侄儿。": "jiā lǐ rén hé qīn qi bǐ rú fù mǔ xiōng dì zhí ér",
+    "庆功宴": "qìng gōng yàn",
+    "为了庆祝事情办成、感谢有功的人而摆的酒席。": "wèi le qìng zhù shì qing bàn chéng gǎn xiè yǒu gōng de rén ér bǎi de jiǔ xí",
+    "赏识": "shǎng shí",
+    "发现一个人有本领，愿意看重他。": "fā xiàn yī gè rén yǒu běn lǐng yuàn yì kàn zhòng tā",
+    "求情": "qiú qíng",
+    "替人请求宽恕或减轻处罚。": "tì rén qǐng qiú kuān shù huò jiǎn qīng chǔ fá",
+    "只凭蔡邕哭了一场，能断定他赞成董卓做过的每件事吗？": "zhǐ píng cài yōng kū le yī cháng néng duàn dìng tā zàn chéng dǒng zhuó zuò guò de měi jiàn shì ma",
+    "蔡邕自己说，想起的是董卓赏识他的恩情。王允还担心将来史书会怎样写自己。这份担心，也影响了他对蔡邕的处置。": "cài yōng zì jǐ shuō xiǎng qǐ de shì dǒng zhuó shǎng shí tā de ēn qíng wáng yǔn hái dān xīn jiāng lái shǐ shū huì zěn yàng xiě zì jǐ zhè fèn dān xīn yě yǐng xiǎng le tā duì cài yōng de chǔ zhì",
+    "不肯赦免，反招大军": "bù kěn shè miǎn fǎn zhāo dà jūn",
+    "贾诩劝西凉军反攻": "jiǎ xǔ quàn xī liáng jūn fǎn gōng",
+    "董卓的四个部下李傕、郭汜、张济、樊稠派人求朝廷赦免。王允说：“别人可以免罪，唯独这四个帮过董卓的人不行！”": "dǒng zhuó de sì gè bù xià lǐ jué guō sì zhāng jì fán chóu pài rén qiú cháo tíng shè miǎn wáng yǔn shuō bié rén kě yǐ miǎn zuì wéi dú zhè sì gè bāng guò dǒng zhuó de rén bù xíng",
+    "四人正要分头逃命，谋士贾诩拦住他们：“丢下队伍，连个亭长也能捉住你们。不如聚齐人马，攻回长安。”": "sì rén zhèng yào fēn tóu táo mìng móu shì jiǎ xǔ lán zhù tā men diū xià duì wu lián gè tíng zhǎng yě néng zhuō zhù nǐ men bù rú jù qí rén mǎ gōng huí cháng ān",
+    "他们四处散布谣言，说王允要把凉州人一网打尽。许多人信以为真，跟着他们起兵。十多万人直奔长安。吕布却没把他们放在眼里，领着李肃出城迎战。": "tā men sì chù sàn bù yáo yán shuō wáng yǔn yào bǎ liáng zhōu rén yī wǎng dǎ jìn xǔ duō rén xìn yǐ wéi zhēn gēn zhe tā men qǐ bīng shí duō wàn rén zhí bèn cháng ān lǚ bù què méi bǎ tā men fàng zài yǎn lǐ lǐng zhe lǐ sù chū chéng yíng zhàn",
+    "赦免": "shè miǎn",
+    "由朝廷下令，免去原本要受的处罚。": "yóu cháo tíng xià lìng miǎn qù yuán běn yào shòu de chǔ fá",
+    "亭长": "tíng zhǎng",
+    "当时负责一小片地方治安的官吏。": "dāng shí fù zé yī xiǎo piàn dì fāng zhì ān de guān lì",
+    "谣言": "yáo yán",
+    "没有事实根据，却在人群中传开的话。": "méi yǒu shì shí gēn jù què zài rén qún zhōng chuán kāi de huà",
+    "李傕他们把王允的话改了哪几个字，就让那么多人害怕起来？": "lǐ jué tā men bǎ wáng yǔn de huà gǎi le nǎ jǐ gè zì jiù ràng nà me duō rén hài pà qǐ lái",
+    "王允说不肯赦免的是董卓的四个部下。他们把“四个人”偷换成“所有凉州人”，让大家以为只有跟着起兵才能活命。": "wáng yǔn shuō bù kěn shè miǎn de shì dǒng zhuó de sì gè bù xià tā men bǎ sì gè rén tōu huàn chéng suǒ yǒu liáng zhōu rén ràng dà jiā yǐ wéi zhǐ yǒu gēn zhe qǐ bīng cái néng huó mìng",
+    "长安又起大火": "cháng ān yòu qǐ dà huǒ",
+    "长安再次陷入混乱": "cháng ān zài cì xiàn rù hùn luàn",
+    "吕布追李傕，郭汜就从背后袭来。吕布一回头，郭汜又收兵了。这样转了好几天，才知张济、樊稠已去攻打长安！": "lǚ bù zhuī lǐ jué guō sì jiù cóng bèi hòu xí lái lǚ bù yī huí tóu guō sì yòu shōu bīng le zhè yàng zhuàn le hǎo jǐ tiān cái zhī zhāng jì fán chóu yǐ qù gōng dǎ cháng ān",
+    "吕布赶回去，城里又有内应偷开城门。四路人马一齐涌入，火光冲天。吕布几次请王允上马同走。王允说：“到了危难的时候，我怎能只顾自己逃命？”吕布只好领着百余骑冲出城去。": "lǚ bù gǎn huí qù chéng lǐ yòu yǒu nèi yìng tōu kāi chéng mén sì lù rén mǎ yī qí yǒng rù huǒ guāng chōng tiān lǚ bù jǐ cì qǐng wáng yǔn shàng mǎ tóng zǒu wáng yǔn shuō dào le wēi nàn de shí hou wǒ zěn néng zhǐ gù zì jǐ táo mìng lǚ bù zhǐ hǎo lǐng zhe bǎi yú qí chōng chū chéng qù",
+    "汉献帝登上城楼。李傕、郭汜声称只要见到王允就退兵。王允挺身而出，却被他们杀害。两人还提着剑，朝皇宫里冲去！": "hàn xiàn dì dēng shàng chéng lóu lǐ jué guō sì shēng chēng zhǐ yào jiàn dào wáng yǔn jiù tuì bīng wáng yǔn tǐng shēn ér chū què bèi tā men shā hài liǎng rén hái tí zhe jiàn cháo huáng gōng lǐ chōng qù",
+    "收兵": "shōu bīng",
+    "让出战的队伍撤回来。": "ràng chū zhàn de duì wu chè huí lái",
+    "内应": "nèi yìng",
+    "藏在对方里面，暗中帮自己人做事的人。": "cáng zài duì fāng lǐ miàn àn zhōng bāng zì jǐ rén zuò shì de rén",
+    "百余骑": "bǎi yú qí",
+    "一百多个骑马的士兵。": "yī bǎi duō gè qí mǎ de shì bīng",
+    "吕布力气大、跑得快，为什么还是赶不上救城？": "lǚ bù lì qì dà pǎo de kuài wèi shén me hái shì gǎn bù shàng jiù chéng",
+    "李傕和郭汜轮番进退，把吕布留在山下。张济和樊稠却能一直往长安赶。两处同时出了事，吕布只能顾一头。": "lǐ jué hé guō sì lún fān jìn tuì bǎ lǚ bù liú zài shān xià zhāng jì hé fán chóu què néng yī zhí wǎng cháng ān gǎn liǎng chù tóng shí chū le shì lǚ bù zhǐ néng gù yī tóu"
+  }
+}

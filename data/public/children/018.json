@@ -1,0 +1,447 @@
+{
+  "number": 18,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第18回改写。用两次追击串起贾诩的判断，再转入徐州与小沛的危机。夏侯惇受伤只交代结果。",
+  "characterNames": {
+    "jia-xu": "贾诩",
+    "zhang-xiu": "张绣",
+    "cao-cao": "曹操",
+    "dian-wei": "典韦",
+    "liu-biao": "刘表",
+    "xun-yu": "荀彧",
+    "yuan-shao": "袁绍",
+    "li-tong": "李通",
+    "guo-jia": "郭嘉",
+    "gong-sun-zan": "公孙瓒",
+    "lv-bu": "吕布",
+    "liu-bei": "刘备",
+    "chen-gong": "陈宫",
+    "chen-gui": "陈珪",
+    "chen-deng": "陈登",
+    "sun-qian": "孙乾",
+    "jian-yong": "简雍",
+    "guan-yu": "关羽",
+    "zhang-fei": "张飞",
+    "gao-shun": "高顺",
+    "zhang-liao": "张辽",
+    "xiahou-dun": "夏侯惇",
+    "cao-xing": "曹性",
+    "xiahou-yuan": "夏侯渊"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "贾诩盯着砖墙看",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "jia-xu",
+        "zhang-xiu",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "“你看东南角！”贾诩指给张绣看，“那里的砖土有新有旧，挡路的木架也坏了大半。曹操绕城看了三天，准看中了这个缺口。他在西北角堆柴，是想把咱们的兵引过去。”",
+        "张绣听了贾诩的计策，让百姓扮成士兵，在西北角高声呐喊。真正的守军吃饱了饭，轻装躲进东南角的屋子。",
+        "探子回报，东南角果然空了。曹操大喜：“中计了！”白天，他照旧打西北角。夜里，精兵悄悄爬进东南角，城里一点动静也没有。等大家一拥而入，一声炮响，伏兵四起！曹军败退了几十里。"
+      ],
+      "words": [
+        {
+          "term": "轻装",
+          "meaning": "只带轻便、必需的装备。"
+        },
+        {
+          "term": "探子",
+          "meaning": "受命到对方附近打探消息的人。"
+        },
+        {
+          "term": "一拥而入",
+          "meaning": "许多人一起涌进去。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/018/scene-01.webp",
+        "alt": "儿童绘本插画，贾诩和张绣登上南阳城头，查看城墙和曹军的营帐。",
+        "caption": "第1幕 · 贾诩盯着砖墙看 · 据小说创作",
+        "characters": [
+          "jia-xu",
+          "zhang-xiu"
+        ]
+      },
+      "question": "曹操喊“中计了”的时候，究竟是谁中了谁的计？",
+      "insight": "探子看到西北角挤满了人，东南角空荡荡的。曹操想让张绣看到的假动作，贾诩已经猜中。曹操自己看到的，恰恰又是贾诩安排的假象。"
+    },
+    {
+      "section": 2,
+      "title": "曹操在淯水边停下",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "cao-cao",
+        "dian-wei",
+        "zhang-xiu",
+        "liu-biao",
+        "xun-yu"
+      ],
+      "paragraphs": [
+        "曹操骑马走到淯水边，忽然放声大哭。大家吃了一惊。他说：“去年在这里，我失去了大将典韦！”",
+        "他叫队伍停下来，亲手拈香祭奠典韦，又祭奠侄儿曹安民、长子曹昂和阵亡的将士。连那匹驮他渡过淯水、倒在对岸的马，他也没忘。",
+        "第二天，荀彧派人送来急报。刘表守住了安众的险道，张绣又从后面赶来。曹操却早有准备。他叫士兵趁夜开路，暗中埋伏人马。",
+        "天刚亮，两路追兵只看见几个曹兵，以为大队早跑了，一起追进险道。伏兵突然冲出，曹军打退两路人马，闯过了安众。"
+      ],
+      "words": [
+        {
+          "term": "淯水",
+          "meaning": "河名，第十六回曹操从宛城逃出后渡过的河。"
+        },
+        {
+          "term": "拈香",
+          "meaning": "用手指拿起香，表示敬意或悼念。"
+        },
+        {
+          "term": "阵亡",
+          "meaning": "在战斗中牺牲。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/018/scene-02.webp",
+        "alt": "儿童绘本插画，淯水河边，曹操在祭案前低头行礼。",
+        "caption": "第2幕 · 曹操在淯水边停下 · 据小说创作",
+        "characters": [
+          "cao-cao"
+        ]
+      },
+      "question": "祭奠时，为什么连一匹马也被郑重地提到了？",
+      "insight": "第十六回里，马中了箭，还是驮着曹操渡过淯水，刚到对岸才倒下。今天看见同一条河，读者也能跟着曹操想起当时的情形。"
+    },
+    {
+      "section": 3,
+      "title": "第一回别追，第二回可以",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "xun-yu",
+        "yuan-shao",
+        "zhang-xiu",
+        "liu-biao",
+        "jia-xu",
+        "li-tong"
+      ],
+      "paragraphs": [
+        "荀彧连夜来信，说袁绍要打许都。曹操当天就动身回去。张绣要追，贾诩说：“追了准败！”刘表却怕错过机会，和张绣带了一万多人追上去，果然被曹军后队打了回来。",
+        "“现在可以再追了！”贾诩说。两人都愣了。刘表不肯去，张绣独自领兵再追。这回曹军扔下辎重，四散奔逃。幸亏李通从山后赶来接应，张绣才收兵。",
+        "贾诩这才解释：“头一回，曹操知道有人会追，必定留下强将断后。好不容易打退了咱们，他急着赶回许都，哪还料到咱们会再追一次？”"
+      ],
+      "words": [
+        {
+          "term": "后队",
+          "meaning": "行军时走在队伍最后的部分。"
+        },
+        {
+          "term": "辎重",
+          "meaning": "随军运送的粮食、器械等物资。"
+        },
+        {
+          "term": "断后",
+          "meaning": "留在队尾，掩护大队人马撤走。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/018/scene-03.webp",
+        "alt": "儿童绘本插画，张绣追兵失利，回营问贾诩，刘表也在旁听。",
+        "caption": "第3幕 · 第一回别追，第二回可以 · 据小说创作",
+        "characters": [
+          "zhang-xiu",
+          "jia-xu",
+          "liu-biao"
+        ]
+      },
+      "question": "第二回追击时，张绣的人马更少了，为什么反而占了上风？",
+      "insight": "少了刘表的兵，换来的却是一个对手没防备的时刻。贾诩连曹操急着回许都的心情也算进去了。"
+    },
+    {
+      "section": 4,
+      "title": "先办眼前的难事",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "guo-jia",
+        "xun-yu",
+        "yuan-shao",
+        "gong-sun-zan",
+        "lv-bu",
+        "liu-bei"
+      ],
+      "paragraphs": [
+        "曹操刚回许都，郭嘉就从袖子里掏出一封信。竟是袁绍写来的！刚听说袁绍要打许都，怎么一转眼，他又来借兵借粮，要去打公孙瓒了？",
+        "袁绍信里的口气很傲慢。曹操想跟他较量，又怕力量不够。郭嘉一口气数出十条理由，说曹操能赢。比如，袁绍爱用亲戚，曹操看谁有才干就用谁。袁绍主意多，却迟迟拿不定，曹操有了好主意就肯动手。",
+        "那就先打袁绍？郭嘉却说，得趁袁绍北上，先除掉可能偷袭许都的吕布。曹操听从荀彧的建议，写信联络刘备，又回信答应帮助袁绍。"
+      ],
+      "words": [
+        {
+          "term": "傲慢",
+          "meaning": "自以为了不起，看不起别人。"
+        },
+        {
+          "term": "较量",
+          "meaning": "比一比，看谁的本领大。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/018/scene-04.webp",
+        "alt": "儿童绘本插画，郭嘉在地图前分析局势，曹操和荀彧听着。",
+        "caption": "第4幕 · 先办眼前的难事 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "guo-jia",
+          "xun-yu"
+        ]
+      },
+      "question": "郭嘉刚说曹操能胜袁绍，怎么接着就劝他去打吕布？",
+      "insight": "郭嘉比较的是两个人的长处和短处，还得考虑打仗的先后。先跟袁绍交手，吕布就有机会来打许都。趁袁绍往北走，曹操才腾得出手来。"
+    },
+    {
+      "section": 5,
+      "title": "陈宫截住一封信",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "lv-bu",
+        "chen-gong",
+        "chen-gui",
+        "chen-deng",
+        "liu-bei",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "每逢宴会，陈珪、陈登父子总把吕布夸上天。陈宫悄悄提醒吕布：“他们当面说得好听，心里怎么想，可得留神。”吕布却怪陈宫说人坏话。",
+        "陈宫闷闷不乐，带了几个人到小沛附近打猎。忽见官道上一匹驿马飞奔而过，他抄小路追了上去。骑马的使者见是吕布的人，慌得答不上话。陈宫一搜，搜出一封密信。",
+        "吕布拆开一看，是刘备给曹操的回信！刘备说自己兵少，不敢轻动，只要曹操发兵来打吕布，他愿意打头阵。吕布哪肯等曹操来，立刻派高顺、张辽去攻小沛。"
+      ],
+      "words": [
+        {
+          "term": "闷闷不乐",
+          "meaning": "心里有烦恼，高兴不起来。"
+        },
+        {
+          "term": "官道",
+          "meaning": "古代由官府修建、管理的大路。"
+        },
+        {
+          "term": "驿马",
+          "meaning": "古代专门用来传送公文、消息等的马。"
+        },
+        {
+          "term": "密信",
+          "meaning": "只想让指定的人看见的信。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/018/scene-05.webp",
+        "alt": "儿童绘本插画，陈宫把截获的回信交给吕布。",
+        "caption": "第5幕 · 陈宫截住一封信 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "chen-gong"
+        ]
+      },
+      "question": "吕布看完这封信，能断定刘备要对付他。能不能也断定陈家父子在骗他？",
+      "insight": "信里写的是刘备愿意替曹操打头阵，没提陈家父子。读者知道陈登曾私下答应曹操做内应，吕布手里这封信却证明不了这一点。"
+    },
+    {
+      "section": 6,
+      "title": "关羽在城上喊住张飞",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "liu-bei",
+        "sun-qian",
+        "jian-yong",
+        "guan-yu",
+        "zhang-fei",
+        "gao-shun",
+        "zhang-liao",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "刘备听从孙乾的建议，派简雍连夜去许都求援。高顺来攻城，刘备紧闭城门。第二天，张辽领兵来到西门，守在城上的关羽问：“你这样的人，为什么要跟着吕布呢？”",
+        "张辽低下头，一声不吭。关羽见他这样，就不再说重话。张辽把兵带到东门。张飞刚出城，张辽又退了。关羽赶到东门，忙喊张飞回来。",
+        "“他怕了，为什么不追？”张飞问。关羽说：“他的武艺不在你我之下。我看他把我的话听进去了，才不肯跟咱们打。”",
+        "简雍这时已赶到许都。曹操派夏侯惇带五万人先走，自己领大军随后赶来。"
+      ],
+      "words": [
+        {
+          "term": "求援",
+          "meaning": "请求别人派人来帮助自己。"
+        },
+        {
+          "term": "重话",
+          "meaning": "听起来很严厉、可能让人难受的话。"
+        },
+        {
+          "term": "武艺",
+          "meaning": "骑马、射箭、使用兵器等本领。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/018/scene-06.webp",
+        "alt": "儿童绘本插画，关羽在城头向骑马赶来的张辽喊话。",
+        "caption": "第6幕 · 关羽在城上喊住张飞 · 据小说创作",
+        "characters": [
+          "guan-yu",
+          "zhang-liao"
+        ]
+      },
+      "question": "关羽和张飞都看见张辽退兵了，关羽还多看见了什么？",
+      "insight": "张飞只看见东门前的退兵。关羽还记得在西门说过的话，见过张辽低头沉默的样子。他猜张辽有所犹豫，所以不把退兵当作害怕的证据。"
+    },
+    {
+      "section": 7,
+      "title": "援兵也被打退了",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "xiahou-dun",
+        "gao-shun",
+        "cao-xing",
+        "xiahou-yuan",
+        "lv-bu",
+        "zhang-liao",
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "小沛城外，高顺突然带兵退走了。刘备知道曹操的援兵到了，便和关羽、张飞一起出城，分头扎下三座营寨，准备接应。",
+        "高顺带兵离开小沛，正是要去迎战夏侯惇。两人交手四五十个回合，高顺抵挡不住，绕着军阵跑。夏侯惇紧追不舍。阵里的曹性悄悄搭箭，一箭射伤了夏侯惇的左眼。",
+        "夏侯惇忍痛还击，杀了曹性。等他掉转马头，高顺已经从背后追来。曹军大败，夏侯渊急忙护着哥哥退走。",
+        "高顺赶回小沛，正遇上吕布的大军。吕布、张辽、高顺兵分三路，直扑刘备兄弟的三座营寨！"
+      ],
+      "words": [
+        {
+          "term": "援兵",
+          "meaning": "来帮忙作战的军队。"
+        },
+        {
+          "term": "军阵",
+          "meaning": "军队为了作战而排成的队形。"
+        },
+        {
+          "term": "紧追不舍",
+          "meaning": "一直追着不肯放过。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/018/scene-07.webp",
+        "alt": "儿童绘本插画，夏侯惇用布遮住受伤的眼睛，夏侯渊赶来接应。",
+        "caption": "第7幕 · 援兵也被打退了 · 据小说创作",
+        "characters": [
+          "xiahou-dun",
+          "xiahou-yuan"
+        ]
+      },
+      "question": "这一幕开头和结尾，哪一边的人在等帮手，哪一边等到了？",
+      "insight": "刘备出城时，等的是曹操的援兵。夏侯惇受伤退走，倒是先前离开的高顺赶回来，和吕布的大军会合了。"
+    }
+  ],
+  "pinyin": {
+    "贾文和料敌决胜 夏侯惇拔矢啖睛": "jiǎ wén hé liào dí jué shèng xià hóu dūn bá shǐ dàn jīng",
+    "贾诩盯着砖墙看": "jiǎ xǔ dīng zhe zhuān qiáng kàn",
+    "“你看东南角！”贾诩指给张绣看，“那里的砖土有新有旧，挡路的木架也坏了大半。曹操绕城看了三天，准看中了这个缺口。他在西北角堆柴，是想把咱们的兵引过去。”": "nǐ kàn dōng nán jiǎo jiǎ xǔ zhǐ gěi zhāng xiù kàn nà lǐ de zhuān tǔ yǒu xīn yǒu jiù dǎng lù de mù jià yě huài le dà bàn cáo cāo rào chéng kàn le sān tiān zhǔn kàn zhòng le zhè ge quē kǒu tā zài xī běi jiǎo duī chái shì xiǎng bǎ zán men de bīng yǐn guò qù",
+    "张绣听了贾诩的计策，让百姓扮成士兵，在西北角高声呐喊。真正的守军吃饱了饭，轻装躲进东南角的屋子。": "zhāng xiù tīng le jiǎ xǔ de jì cè ràng bǎi xìng bàn chéng shì bīng zài xī běi jiǎo gāo shēng nà hǎn zhēn zhèng de shǒu jūn chī bǎo le fàn qīng zhuāng duǒ jìn dōng nán jiǎo de wū zi",
+    "探子回报，东南角果然空了。曹操大喜：“中计了！”白天，他照旧打西北角。夜里，精兵悄悄爬进东南角，城里一点动静也没有。等大家一拥而入，一声炮响，伏兵四起！曹军败退了几十里。": "tàn zi huí bào dōng nán jiǎo guǒ rán kōng le cáo cāo dà xǐ zhòng jì le bái tiān tā zhào jiù dǎ xī běi jiǎo yè lǐ jīng bīng qiāo qiāo pá jìn dōng nán jiǎo chéng lǐ yī diǎn dòng jing yě méi yǒu děng dà jiā yī yōng ér rù yī shēng pào xiǎng fú bīng sì qǐ cáo jūn bài tuì le jǐ shí lǐ",
+    "轻装": "qīng zhuāng",
+    "只带轻便、必需的装备。": "zhǐ dài qīng biàn bì xū de zhuāng bèi",
+    "探子": "tàn zi",
+    "受命到对方附近打探消息的人。": "shòu mìng dào duì fāng fù jìn dǎ tàn xiāo xi de rén",
+    "一拥而入": "yī yōng ér rù",
+    "许多人一起涌进去。": "xǔ duō rén yī qǐ yǒng jìn qù",
+    "曹操喊“中计了”的时候，究竟是谁中了谁的计？": "cáo cāo hǎn zhòng jì le de shí hou jiū jìng shì shéi zhòng le shéi de jì",
+    "探子看到西北角挤满了人，东南角空荡荡的。曹操想让张绣看到的假动作，贾诩已经猜中。曹操自己看到的，恰恰又是贾诩安排的假象。": "tàn zi kàn dào xī běi jiǎo jǐ mǎn le rén dōng nán jiǎo kōng dàng dàng de cáo cāo xiǎng ràng zhāng xiù kàn dào de jiǎ dòng zuò jiǎ xǔ yǐ jīng cāi zhòng cáo cāo zì jǐ kàn dào de qià qià yòu shì jiǎ xǔ ān pái de jiǎ xiàng",
+    "曹操在淯水边停下": "cáo cāo zài yù shuǐ biān tíng xià",
+    "曹操骑马走到淯水边，忽然放声大哭。大家吃了一惊。他说：“去年在这里，我失去了大将典韦！”": "cáo cāo qí mǎ zǒu dào yù shuǐ biān hū rán fàng shēng dà kū dà jiā chī le yī jīng tā shuō qù nián zài zhè lǐ wǒ shī qù le dà jiàng diǎn wéi",
+    "他叫队伍停下来，亲手拈香祭奠典韦，又祭奠侄儿曹安民、长子曹昂和阵亡的将士。连那匹驮他渡过淯水、倒在对岸的马，他也没忘。": "tā jiào duì wu tíng xià lái qīn shǒu niān xiāng jì diàn diǎn wéi yòu jì diàn zhí ér cáo ān mín zhǎng zǐ cáo áng hé zhèn wáng de jiàng shì lián nà pǐ tuó tā dù guò yù shuǐ dǎo zài duì àn de mǎ tā yě méi wàng",
+    "第二天，荀彧派人送来急报。刘表守住了安众的险道，张绣又从后面赶来。曹操却早有准备。他叫士兵趁夜开路，暗中埋伏人马。": "dì èr tiān xún yù pài rén sòng lái jí bào liú biǎo shǒu zhù le ān zhòng de xiǎn dào zhāng xiù yòu cóng hòu miàn gǎn lái cáo cāo què zǎo yǒu zhǔn bèi tā jiào shì bīng chèn yè kāi lù àn zhōng mái fú rén mǎ",
+    "天刚亮，两路追兵只看见几个曹兵，以为大队早跑了，一起追进险道。伏兵突然冲出，曹军打退两路人马，闯过了安众。": "tiān gāng liàng liǎng lù zhuī bīng zhǐ kàn jiàn jǐ gè cáo bīng yǐ wéi dà duì zǎo pǎo le yī qǐ zhuī jìn xiǎn dào fú bīng tū rán chōng chū cáo jūn dǎ tuì liǎng lù rén mǎ chuǎng guò le ān zhòng",
+    "淯水": "yù shuǐ",
+    "河名，第十六回曹操从宛城逃出后渡过的河。": "hé míng dì shí liù huí cáo cāo cóng wǎn chéng táo chū hòu dù guò de hé",
+    "拈香": "niān xiāng",
+    "用手指拿起香，表示敬意或悼念。": "yòng shǒu zhǐ ná qǐ xiāng biǎo shì jìng yì huò dào niàn",
+    "阵亡": "zhèn wáng",
+    "在战斗中牺牲。": "zài zhàn dòu zhōng xī shēng",
+    "祭奠时，为什么连一匹马也被郑重地提到了？": "jì diàn shí wèi shén me lián yī pǐ mǎ yě bèi zhèng zhòng de tí dào le",
+    "第十六回里，马中了箭，还是驮着曹操渡过淯水，刚到对岸才倒下。今天看见同一条河，读者也能跟着曹操想起当时的情形。": "dì shí liù huí lǐ mǎ zhòng le jiàn hái shì tuó zhe cáo cāo dù guò yù shuǐ gāng dào duì àn cái dǎo xià jīn tiān kàn jiàn tóng yī tiáo hé dú zhě yě néng gēn zhe cáo cāo xiǎng qǐ dāng shí de qíng xíng",
+    "第一回别追，第二回可以": "dì yī huí bié zhuī dì èr huí kě yǐ",
+    "荀彧连夜来信，说袁绍要打许都。曹操当天就动身回去。张绣要追，贾诩说：“追了准败！”刘表却怕错过机会，和张绣带了一万多人追上去，果然被曹军后队打了回来。": "xún yù lián yè lái xìn shuō yuán shào yào dǎ xǔ dū cáo cāo dàng tiān jiù dòng shēn huí qù zhāng xiù yào zhuī jiǎ xǔ shuō zhuī le zhǔn bài liú biǎo què pà cuò guò jī huì hé zhāng xiù dài le yī wàn duō rén zhuī shàng qù guǒ rán bèi cáo jūn hòu duì dǎ le huí lái",
+    "“现在可以再追了！”贾诩说。两人都愣了。刘表不肯去，张绣独自领兵再追。这回曹军扔下辎重，四散奔逃。幸亏李通从山后赶来接应，张绣才收兵。": "xiàn zài kě yǐ zài zhuī le jiǎ xǔ shuō liǎng rén dōu lèng le liú biǎo bù kěn qù zhāng xiù dú zì lǐng bīng zài zhuī zhè huí cáo jūn rēng xià zī zhòng sì sàn bēn táo xìng kuī lǐ tōng cóng shān hòu gǎn lái jiē yìng zhāng xiù cái shōu bīng",
+    "贾诩这才解释：“头一回，曹操知道有人会追，必定留下强将断后。好不容易打退了咱们，他急着赶回许都，哪还料到咱们会再追一次？”": "jiǎ xǔ zhè cái jiě shì tóu yī huí cáo cāo zhī dào yǒu rén huì zhuī bì dìng liú xià qiáng jiàng duàn hòu hǎo bù róng yì dǎ tuì le zán men tā jí zhe gǎn huí xǔ dū nǎ hái liào dào zán men huì zài zhuī yī cì",
+    "后队": "hòu duì",
+    "行军时走在队伍最后的部分。": "xíng jūn shí zǒu zài duì wu zuì hòu de bù fèn",
+    "辎重": "zī zhòng",
+    "随军运送的粮食、器械等物资。": "suí jūn yùn sòng de liáng shi qì xiè děng wù zī",
+    "断后": "duàn hòu",
+    "留在队尾，掩护大队人马撤走。": "liú zài duì wěi yǎn hù dà duì rén mǎ chè zǒu",
+    "第二回追击时，张绣的人马更少了，为什么反而占了上风？": "dì èr huí zhuī jī shí zhāng xiù de rén mǎ gèng shǎo le wèi shén me fǎn ér zhàn le shàng fēng",
+    "少了刘表的兵，换来的却是一个对手没防备的时刻。贾诩连曹操急着回许都的心情也算进去了。": "shǎo le liú biǎo de bīng huàn lái de què shì yī gè duì shǒu méi fáng bèi de shí kè jiǎ xǔ lián cáo cāo jí zhe huí xǔ dū de xīn qíng yě suàn jìn qù le",
+    "先办眼前的难事": "xiān bàn yǎn qián de nán shì",
+    "曹操刚回许都，郭嘉就从袖子里掏出一封信。竟是袁绍写来的！刚听说袁绍要打许都，怎么一转眼，他又来借兵借粮，要去打公孙瓒了？": "cáo cāo gāng huí xǔ dū guō jiā jiù cóng xiù zi lǐ tāo chū yī fēng xìn jìng shì yuán shào xiě lái de gāng tīng shuō yuán shào yào dǎ xǔ dū zěn me yī zhuǎn yǎn tā yòu lái jiè bīng jiè liáng yào qù dǎ gōng sūn zàn le",
+    "袁绍信里的口气很傲慢。曹操想跟他较量，又怕力量不够。郭嘉一口气数出十条理由，说曹操能赢。比如，袁绍爱用亲戚，曹操看谁有才干就用谁。袁绍主意多，却迟迟拿不定，曹操有了好主意就肯动手。": "yuán shào xìn lǐ de kǒu qì hěn ào màn cáo cāo xiǎng gēn tā jiào liàng yòu pà lì liàng bù gòu guō jiā yī kǒu qì shǔ chū shí tiáo lǐ yóu shuō cáo cāo néng yíng bǐ rú yuán shào ài yòng qīn qi cáo cāo kàn shéi yǒu cái gàn jiù yòng shéi yuán shào zhǔ yi duō què chí chí ná bù dìng cáo cāo yǒu le hǎo zhǔ yi jiù kěn dòng shǒu",
+    "那就先打袁绍？郭嘉却说，得趁袁绍北上，先除掉可能偷袭许都的吕布。曹操听从荀彧的建议，写信联络刘备，又回信答应帮助袁绍。": "nà jiù xiān dǎ yuán shào guō jiā què shuō děi chèn yuán shào běi shàng xiān chú diào kě néng tōu xí xǔ dū de lǚ bù cáo cāo tīng cóng xún yù de jiàn yì xiě xìn lián luò liú bèi yòu huí xìn dā ying bāng zhù yuán shào",
+    "傲慢": "ào màn",
+    "自以为了不起，看不起别人。": "zì yǐ wéi liǎo bu qǐ kàn bù qǐ bié rén",
+    "较量": "jiào liàng",
+    "比一比，看谁的本领大。": "bǐ yī bǐ kàn shéi de běn lǐng dà",
+    "郭嘉刚说曹操能胜袁绍，怎么接着就劝他去打吕布？": "guō jiā gāng shuō cáo cāo néng shèng yuán shào zěn me jiē zhe jiù quàn tā qù dǎ lǚ bù",
+    "郭嘉比较的是两个人的长处和短处，还得考虑打仗的先后。先跟袁绍交手，吕布就有机会来打许都。趁袁绍往北走，曹操才腾得出手来。": "guō jiā bǐ jiào de shì liǎng gè rén de cháng chù hé duǎn chù hái děi kǎo lǜ dǎ zhàng de xiān hòu xiān gēn yuán shào jiāo shǒu lǚ bù jiù yǒu jī huì lái dǎ xǔ dū chèn yuán shào wǎng běi zǒu cáo cāo cái téng de chū shǒu lái",
+    "陈宫截住一封信": "chén gōng jié zhù yī fēng xìn",
+    "每逢宴会，陈珪、陈登父子总把吕布夸上天。陈宫悄悄提醒吕布：“他们当面说得好听，心里怎么想，可得留神。”吕布却怪陈宫说人坏话。": "měi féng yàn huì chén guī chén dēng fù zǐ zǒng bǎ lǚ bù kuā shàng tiān chén gōng qiāo qiāo tí xǐng lǚ bù tā men dāng miàn shuō de hǎo tīng xīn lǐ zěn me xiǎng kě děi liú shén lǚ bù què guài chén gōng shuō rén huài huà",
+    "陈宫闷闷不乐，带了几个人到小沛附近打猎。忽见官道上一匹驿马飞奔而过，他抄小路追了上去。骑马的使者见是吕布的人，慌得答不上话。陈宫一搜，搜出一封密信。": "chén gōng mèn mèn bù lè dài le jǐ gè rén dào xiǎo pèi fù jìn dǎ liè hū jiàn guān dào shàng yī pǐ yì mǎ fēi bēn ér guò tā chāo xiǎo lù zhuī le shàng qù qí mǎ de shǐ zhě jiàn shì lǚ bù de rén huāng de dá bù shàng huà chén gōng yī sōu sōu chū yī fēng mì xìn",
+    "吕布拆开一看，是刘备给曹操的回信！刘备说自己兵少，不敢轻动，只要曹操发兵来打吕布，他愿意打头阵。吕布哪肯等曹操来，立刻派高顺、张辽去攻小沛。": "lǚ bù chāi kāi yī kàn shì liú bèi gěi cáo cāo de huí xìn liú bèi shuō zì jǐ bīng shǎo bù gǎn qīng dòng zhǐ yào cáo cāo fā bīng lái dǎ lǚ bù tā yuàn yì dǎ tóu zhèn lǚ bù nǎ kěn děng cáo cāo lái lì kè pài gāo shùn zhāng liáo qù gōng xiǎo pèi",
+    "闷闷不乐": "mèn mèn bù lè",
+    "心里有烦恼，高兴不起来。": "xīn lǐ yǒu fán nǎo gāo xìng bù qǐ lái",
+    "官道": "guān dào",
+    "古代由官府修建、管理的大路。": "gǔ dài yóu guān fǔ xiū jiàn guǎn lǐ de dà lù",
+    "驿马": "yì mǎ",
+    "古代专门用来传送公文、消息等的马。": "gǔ dài zhuān mén yòng lái chuán sòng gōng wén xiāo xi děng de mǎ",
+    "密信": "mì xìn",
+    "只想让指定的人看见的信。": "zhǐ xiǎng ràng zhǐ dìng de rén kàn jiàn de xìn",
+    "吕布看完这封信，能断定刘备要对付他。能不能也断定陈家父子在骗他？": "lǚ bù kàn wán zhè fēng xìn néng duàn dìng liú bèi yào duì fù tā néng bù néng yě duàn dìng chén jiā fù zǐ zài piàn tā",
+    "信里写的是刘备愿意替曹操打头阵，没提陈家父子。读者知道陈登曾私下答应曹操做内应，吕布手里这封信却证明不了这一点。": "xìn lǐ xiě de shì liú bèi yuàn yì tì cáo cāo dǎ tóu zhèn méi tí chén jiā fù zǐ dú zhě zhī dào chén dēng céng sī xià dā ying cáo cāo zuò nèi yìng lǚ bù shǒu lǐ zhè fēng xìn què zhèng míng bù liǎo zhè yī diǎn",
+    "关羽在城上喊住张飞": "guān yǔ zài chéng shàng hǎn zhù zhāng fēi",
+    "刘备听从孙乾的建议，派简雍连夜去许都求援。高顺来攻城，刘备紧闭城门。第二天，张辽领兵来到西门，守在城上的关羽问：“你这样的人，为什么要跟着吕布呢？”": "liú bèi tīng cóng sūn qián de jiàn yì pài jiǎn yōng lián yè qù xǔ dū qiú yuán gāo shùn lái gōng chéng liú bèi jǐn bì chéng mén dì èr tiān zhāng liáo lǐng bīng lái dào xī mén shǒu zài chéng shàng de guān yǔ wèn nǐ zhè yàng de rén wèi shén me yào gēn zhe lǚ bù ne",
+    "张辽低下头，一声不吭。关羽见他这样，就不再说重话。张辽把兵带到东门。张飞刚出城，张辽又退了。关羽赶到东门，忙喊张飞回来。": "zhāng liáo dī xià tóu yī shēng bù kēng guān yǔ jiàn tā zhè yàng jiù bù zài shuō zhòng huà zhāng liáo bǎ bīng dài dào dōng mén zhāng fēi gāng chū chéng zhāng liáo yòu tuì le guān yǔ gǎn dào dōng mén máng hǎn zhāng fēi huí lái",
+    "“他怕了，为什么不追？”张飞问。关羽说：“他的武艺不在你我之下。我看他把我的话听进去了，才不肯跟咱们打。”": "tā pà le wèi shén me bù zhuī zhāng fēi wèn guān yǔ shuō tā de wǔ yì bù zài nǐ wǒ zhī xià wǒ kàn tā bǎ wǒ de huà tīng jìn qù le cái bù kěn gēn zán men dǎ",
+    "简雍这时已赶到许都。曹操派夏侯惇带五万人先走，自己领大军随后赶来。": "jiǎn yōng zhè shí yǐ gǎn dào xǔ dū cáo cāo pài xià hóu dūn dài wǔ wàn rén xiān zǒu zì jǐ lǐng dà jūn suí hòu gǎn lái",
+    "求援": "qiú yuán",
+    "请求别人派人来帮助自己。": "qǐng qiú bié rén pài rén lái bāng zhù zì jǐ",
+    "重话": "zhòng huà",
+    "听起来很严厉、可能让人难受的话。": "tīng qǐ lái hěn yán lì kě néng ràng rén nán shòu de huà",
+    "武艺": "wǔ yì",
+    "骑马、射箭、使用兵器等本领。": "qí mǎ shè jiàn shǐ yòng bīng qì děng běn lǐng",
+    "关羽和张飞都看见张辽退兵了，关羽还多看见了什么？": "guān yǔ hé zhāng fēi dōu kàn jiàn zhāng liáo tuì bīng le guān yǔ hái duō kàn jiàn le shén me",
+    "张飞只看见东门前的退兵。关羽还记得在西门说过的话，见过张辽低头沉默的样子。他猜张辽有所犹豫，所以不把退兵当作害怕的证据。": "zhāng fēi zhǐ kàn jiàn dōng mén qián de tuì bīng guān yǔ hái jì de zài xī mén shuō guò de huà jiàn guò zhāng liáo dī tóu chén mò de yàng zi tā cāi zhāng liáo yǒu suǒ yóu yù suǒ yǐ bù bǎ tuì bīng dàng zuò hài pà de zhèng jù",
+    "援兵也被打退了": "yuán bīng yě bèi dǎ tuì le",
+    "小沛城外，高顺突然带兵退走了。刘备知道曹操的援兵到了，便和关羽、张飞一起出城，分头扎下三座营寨，准备接应。": "xiǎo pèi chéng wài gāo shùn tū rán dài bīng tuì zǒu le liú bèi zhī dào cáo cāo de yuán bīng dào le biàn hé guān yǔ zhāng fēi yī qǐ chū chéng fēn tóu zhā xià sān zuò yíng zhài zhǔn bèi jiē yìng",
+    "高顺带兵离开小沛，正是要去迎战夏侯惇。两人交手四五十个回合，高顺抵挡不住，绕着军阵跑。夏侯惇紧追不舍。阵里的曹性悄悄搭箭，一箭射伤了夏侯惇的左眼。": "gāo shùn dài bīng lí kāi xiǎo pèi zhèng shì yào qù yíng zhàn xià hóu dūn liǎng rén jiāo shǒu sì wǔ shí gè huí hé gāo shùn dǐ dǎng bù zhù rào zhe jūn zhèn pǎo xià hóu dūn jǐn zhuī bù shě zhèn lǐ de cáo xìng qiāo qiāo dā jiàn yī jiàn shè shāng le xià hóu dūn de zuǒ yǎn",
+    "夏侯惇忍痛还击，杀了曹性。等他掉转马头，高顺已经从背后追来。曹军大败，夏侯渊急忙护着哥哥退走。": "xià hóu dūn rěn tòng huán jī shā le cáo xìng děng tā diào zhuǎn mǎ tóu gāo shùn yǐ jīng cóng bèi hòu zhuī lái cáo jūn dà bài xià hóu yuān jí máng hù zhe gē ge tuì zǒu",
+    "高顺赶回小沛，正遇上吕布的大军。吕布、张辽、高顺兵分三路，直扑刘备兄弟的三座营寨！": "gāo shùn gǎn huí xiǎo pèi zhèng yù shàng lǚ bù de dà jūn lǚ bù zhāng liáo gāo shùn bīng fēn sān lù zhí pū liú bèi xiōng dì de sān zuò yíng zhài",
+    "援兵": "yuán bīng",
+    "来帮忙作战的军队。": "lái bāng máng zuò zhàn de jūn duì",
+    "军阵": "jūn zhèn",
+    "军队为了作战而排成的队形。": "jūn duì wèi le zuò zhàn ér pái chéng de duì xíng",
+    "紧追不舍": "jǐn zhuī bù shě",
+    "一直追着不肯放过。": "yī zhí zhuī zhe bù kěn fàng guò",
+    "这一幕开头和结尾，哪一边的人在等帮手，哪一边等到了？": "zhè yī mù kāi tóu hé jié wěi nǎ yī biān de rén zài děng bāng shǒu nǎ yī biān děng dào le",
+    "刘备出城时，等的是曹操的援兵。夏侯惇受伤退走，倒是先前离开的高顺赶回来，和吕布的大军会合了。": "liú bèi chū chéng shí děng de shì cáo cāo de yuán bīng xià hóu dūn shòu shāng tuì zǒu dào shì xiān qián lí kāi de gāo shùn gǎn huí lái hé lǚ bù de dà jūn huì hé le"
+  }
+}

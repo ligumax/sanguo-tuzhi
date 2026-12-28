@@ -1,0 +1,351 @@
+{
+  "number": 10,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "这六幕故事根据《三国演义》第十回改写。保留马腾、韩遂讨伐李傕和郭汜，以及曹操因父亲遇害攻打徐州两条主线。儿童版明确区分张闿的罪行与陶谦、徐州百姓，不为曹操迁怒无辜者辩护。战争与死亡只讲必要结果。",
+  "characterNames": {
+    "emperor-xian": "汉献帝",
+    "li-jue": "李傕",
+    "guo-si": "郭汜",
+    "jia-xu": "贾诩",
+    "ma-teng": "马腾",
+    "han-sui": "韩遂",
+    "ma-chao": "马超",
+    "cao-cao": "曹操",
+    "chen-gong": "陈宫",
+    "tao-qian": "陶谦"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "把皇帝握在手里",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "emperor-xian",
+        "li-jue",
+        "guo-si"
+      ],
+      "paragraphs": [
+        "张济、樊稠急忙拦住李傕和郭汜：“杀了皇帝，谁肯听咱们的？留下他，还可以借他的名义把各路诸侯骗进关来。”",
+        "献帝在城楼上问：“王允已经死了，怎么还不退兵？”四个人各自写下想要的官职，送到皇帝面前。献帝只得一一答应，军队这才出了城。",
+        "李傕和郭汜捏住了朝廷大权，还派人盯着献帝。长安城里，马宇等三位大臣悄悄奏明皇帝。城外的马腾、韩遂接到密诏，领兵赶来相助。"
+      ],
+      "words": [
+        {
+          "term": "诸侯",
+          "meaning": "这里指各地手里有军队、管着一方土地的首领。"
+        },
+        {
+          "term": "官职",
+          "meaning": "在朝廷或地方担任的职务。"
+        },
+        {
+          "term": "密诏",
+          "meaning": "皇帝秘密下达的命令。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/010/scene-01.webp",
+        "alt": "儿童绘本插画：汉献帝坐在殿中神情不安，李傕和郭汜在阶下索要官职，远处马腾军旗向长安而来",
+        "caption": "第1幕 · 李傕郭汜控制朝廷 · 据小说创作"
+      },
+      "question": "给四人封官，调马腾、韩遂来救援，哪件事得悄悄地办？",
+      "insight": "四个人拿着兵器要官，献帝只能照办。调马腾、韩遂来对付他们，得先避开守在献帝身边的耳目。"
+    },
+    {
+      "section": 2,
+      "title": "十七岁的马超",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "jia-xu",
+        "ma-teng",
+        "han-sui",
+        "ma-chao"
+      ],
+      "paragraphs": [
+        "贾诩出了个主意：“马腾、韩遂从远处来，粮食总有吃完的时候。咱们只管守住关口。”李蒙、王方偏要领兵去打。",
+        "马腾的儿子马超，年仅十七岁，提枪冲出阵来。王方瞧他年纪小，上前迎战，没几个回合就被刺下马。李蒙从背后追来，马超却慢了下来。",
+        "“背后有人！”马腾话音未落，马超已把李蒙生擒了。原来他早知有人追，故意等李蒙赶上来。长枪刺来，他侧身一闪，两匹马刚好并排，他一伸手就抓住了李蒙。"
+      ],
+      "words": [
+        {
+          "term": "关口",
+          "meaning": "山路等要道上设有关卡、可以拦住来人的地方。"
+        },
+        {
+          "term": "回合",
+          "meaning": "这里指两人交手时一来一往的较量。"
+        },
+        {
+          "term": "生擒",
+          "meaning": "交手时活捉对方。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/010/scene-02.webp",
+        "alt": "儿童绘本插画：十七岁的马超骑马回身抓住追来的李蒙，马腾和韩遂在阵前观战，无血腥画面",
+        "caption": "第2幕 · 少年马超初次出战 · 据小说创作",
+        "characters": [
+          "ma-teng",
+          "han-sui",
+          "ma-chao"
+        ]
+      },
+      "question": "马超要是只管加快马速，伸手还能抓住李蒙吗？",
+      "insight": "两匹马要跑到并排的位置，马超才够得着李蒙。书里先让我们听见父亲的喊声，看见结果，再回头揭开他放慢速度的用意。"
+    },
+    {
+      "section": 3,
+      "title": "粮草用完，只好退兵",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "ma-teng",
+        "han-sui",
+        "ma-chao",
+        "li-jue",
+        "jia-xu"
+      ],
+      "paragraphs": [
+        "这回李傕、郭汜信了贾诩的话。任凭西凉军怎样叫阵，关口的大门就是不开。不到两个月，马腾和韩遂的粮草便快用光了。城里的内应又被人告发，两人只好退兵。",
+        "马超守在队尾，打退了张济。另一边，樊稠快追上韩遂了。韩遂勒住马说：“咱们是同乡，我这趟也是为了国家。何苦这样逼我呢？”樊稠听了，掉转马头，放他走了。",
+        "李傕的侄子看见这一幕，回去一说，李傕竟设下庆功宴，借口樊稠要造反，把他杀了。"
+      ],
+      "words": [
+        {
+          "term": "叫阵",
+          "meaning": "在对方阵前喊话，激对方出来交战。"
+        },
+        {
+          "term": "粮草",
+          "meaning": "军队吃的粮食和喂马用的草料。"
+        },
+        {
+          "term": "内应",
+          "meaning": "藏在对方里面，暗中接应自己人。"
+        },
+        {
+          "term": "同乡",
+          "meaning": "来自同一个地方的人。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/010/scene-03.webp",
+        "alt": "儿童绘本插画：粮车见底，马腾和韩遂率队撤离，少年马超在山口回身守护队伍",
+        "caption": "第3幕 · 西凉军粮尽撤退 · 据小说创作",
+        "characters": [
+          "ma-teng",
+          "han-sui",
+          "ma-chao"
+        ]
+      },
+      "question": "马超在阵前赢得那么漂亮，为什么父亲的军队最后还是撤了？",
+      "insight": "要取长安，军队得吃得饱，还要有人从城里接应。李傕照贾诩的主意守住关口，西凉军的粮草一天比一天少，城里的秘密也泄露了。"
+    },
+    {
+      "section": 4,
+      "title": "曹操身边人才渐多",
+      "originalSections": [
+        2,
+        3
+      ],
+      "characters": [
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "青州黄巾军又起兵了。曹操奉命出战，把愿意投降的人编进队伍，挑出精锐，组成青州兵，其余的人回去种田。",
+        "曹操在兖州广求人才。荀彧和侄儿荀攸来了。荀彧举荐程昱，程昱又问：“怎么不请郭嘉来呢？”郭嘉来了，又举荐刘晔。一个接一个，曹操身边多了许多出主意的人。",
+        "夏侯惇也领来一位大汉，名叫典韦。正赶上大风吹得军旗直晃，好几个人都扶不稳。典韦跳下马，叫大家让开，单手握住旗杆，立在风里，纹丝不动。"
+      ],
+      "words": [
+        {
+          "term": "精锐",
+          "meaning": "军中本领好、战斗力强的人。"
+        },
+        {
+          "term": "举荐",
+          "meaning": "向别人介绍有本事的人，请对方任用他。"
+        },
+        {
+          "term": "纹丝不动",
+          "meaning": "连一点儿也不动，形容站得很稳。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/010/scene-04.webp",
+        "alt": "儿童绘本插画：曹操在营中迎接谋士和将领，典韦单手扶住被大风吹斜的军旗",
+        "caption": "第4幕 · 人才来到曹操身边 · 据小说创作"
+      },
+      "question": "曹操怎么知道一个人的本领？看看程昱和典韦各是怎样来的。",
+      "insight": "荀彧报出了程昱的名字，曹操还派人到山里去请他。典韦也有人举荐，赶上一阵大风，曹操又亲眼看到了他的力气。"
+    },
+    {
+      "section": 5,
+      "title": "一场雨夜里的坏事",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "tao-qian"
+      ],
+      "paragraphs": [
+        "曹操派人去接父亲曹嵩。曹家老小坐着长长的车队往兖州去，途中经过徐州。陶谦一心想和曹操交好，款待了曹嵩两天，临走又派都尉张闿带五百人护送。",
+        "夏末秋初，一场大雨把车队困在古寺里。士兵们淋得浑身湿透，在两边的走廊下直发牢骚。张闿却看中了满车的财物，悄悄叫来几个头目商量。",
+        "半夜风雨还没停，护送的人竟动起手来。曹嵩一家遇害，张闿抢走财物，逃往淮南。消息传到曹操那里，他哭倒在地。"
+      ],
+      "words": [
+        {
+          "term": "款待",
+          "meaning": "热情周到地招待客人。"
+        },
+        {
+          "term": "都尉",
+          "meaning": "古代的一种武官，这里是张闿的官职。"
+        },
+        {
+          "term": "护送",
+          "meaning": "陪人走一段路，在路上保护他。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/010/scene-05.webp",
+        "alt": "儿童绘本插画：大雨中的古寺外散落着行李，张闿带人抢走车上的财物，远处曹操听到消息后悲痛落泪，无血腥画面",
+        "caption": "第5幕 · 曹操的父亲途中遇害 · 据小说创作",
+        "characters": [
+          "cao-cao"
+        ]
+      },
+      "question": "这趟路上，陶谦特意多做了哪件事，结果反倒让曹家遇到了危险？",
+      "insight": "他安排了五百人护送。这样一来，张闿既能看清车上有多少财物，又能带人住进同一座寺院。陶谦没料到他会起贪心。"
+    },
+    {
+      "section": 6,
+      "title": "报仇不能伤害无辜",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "chen-gong",
+        "tao-qian"
+      ],
+      "paragraphs": [
+        "曹操认定陶谦纵容手下行凶，命令军队每攻下一座城，就杀掉城里的百姓，为父亲报仇。",
+        "陈宫连夜赶来劝阻：“害您父亲的是张闿。徐州的百姓又跟您有什么仇呢？”曹操不听。陈宫叹了一口气，骑马去投奔张邈。曹军一路上杀害了许多无辜的人。",
+        "两军阵前，陶谦还想解释，曹操却下令捉他。忽然狂风卷起沙石，两边都收了兵。陶谦回城，打算把自己绑起来送到曹营，换百姓平安。话没说完，有人上前说：“我有个办法！”"
+      ],
+      "words": [
+        {
+          "term": "纵容",
+          "meaning": "明知别人做错事，却由着他去做。"
+        },
+        {
+          "term": "劝阻",
+          "meaning": "用话劝人停下来，别去做某件事。"
+        },
+        {
+          "term": "无辜",
+          "meaning": "没有做那件错事，本不该受罚。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/010/scene-06.webp",
+        "alt": "儿童绘本插画：陈宫在军帐前伸手劝阻盛怒的曹操，远处徐州城门紧闭，陶谦在城楼上担忧百姓",
+        "caption": "第6幕 · 陈宫劝曹操不要迁怒百姓 · 据小说创作"
+      },
+      "question": "就算曹操不相信陶谦的解释，陈宫的哪一个问题仍然值得他回答？",
+      "insight": "“徐州的百姓又跟您有什么仇呢？”那一夜谁下令抢财物，谁带人动了手，书里都写得清楚。城里的百姓没有参与。"
+    }
+  ],
+  "pinyin": {
+    "勤王室马腾举义 报父仇曹操兴师": "qín wáng shì mǎ téng jǔ yì bào fù chóu cáo cāo xīng shī",
+    "把皇帝握在手里": "bǎ huáng dì wò zài shǒu lǐ",
+    "李傕郭汜控制朝廷": "lǐ jué guō sì kòng zhì cháo tíng",
+    "张济、樊稠急忙拦住李傕和郭汜：“杀了皇帝，谁肯听咱们的？留下他，还可以借他的名义把各路诸侯骗进关来。”": "zhāng jì fán chóu jí máng lán zhù lǐ jué hé guō sì shā le huáng dì shéi kěn tīng zán men de liú xià tā hái kě yǐ jiè tā de míng yì bǎ gè lù zhū hóu piàn jìn guān lái",
+    "献帝在城楼上问：“王允已经死了，怎么还不退兵？”四个人各自写下想要的官职，送到皇帝面前。献帝只得一一答应，军队这才出了城。": "xiàn dì zài chéng lóu shàng wèn wáng yǔn yǐ jīng sǐ le zěn me hái bù tuì bīng sì gè rén gè zì xiě xià xiǎng yào de guān zhí sòng dào huáng dì miàn qián xiàn dì zhǐ dé yī yī dā ying jūn duì zhè cái chū le chéng",
+    "李傕和郭汜捏住了朝廷大权，还派人盯着献帝。长安城里，马宇等三位大臣悄悄奏明皇帝。城外的马腾、韩遂接到密诏，领兵赶来相助。": "lǐ jué hé guō sì niē zhù le cháo tíng dà quán hái pài rén dīng zhe xiàn dì cháng ān chéng lǐ mǎ yǔ děng sān wèi dà chén qiāo qiāo zòu míng huáng dì chéng wài de mǎ téng hán suì jiē dào mì zhào lǐng bīng gǎn lái xiāng zhù",
+    "诸侯": "zhū hóu",
+    "这里指各地手里有军队、管着一方土地的首领。": "zhè lǐ zhǐ gè dì shǒu lǐ yǒu jūn duì guǎn zhe yī fāng tǔ dì de shǒu lǐng",
+    "官职": "guān zhí",
+    "在朝廷或地方担任的职务。": "zài cháo tíng huò dì fāng dān rèn de zhí wù",
+    "密诏": "mì zhào",
+    "皇帝秘密下达的命令。": "huáng dì mì mì xià dá de mìng lìng",
+    "给四人封官，调马腾、韩遂来救援，哪件事得悄悄地办？": "gěi sì rén fēng guān diào mǎ téng hán suì lái jiù yuán nǎ jiàn shì děi qiāo qiāo de bàn",
+    "四个人拿着兵器要官，献帝只能照办。调马腾、韩遂来对付他们，得先避开守在献帝身边的耳目。": "sì gè rén ná zhe bīng qì yào guān xiàn dì zhǐ néng zhào bàn diào mǎ téng hán suì lái duì fù tā men děi xiān bì kāi shǒu zài xiàn dì shēn biān de ěr mù",
+    "十七岁的马超": "shí qī suì de mǎ chāo",
+    "少年马超初次出战": "shào nián mǎ chāo chū cì chū zhàn",
+    "贾诩出了个主意：“马腾、韩遂从远处来，粮食总有吃完的时候。咱们只管守住关口。”李蒙、王方偏要领兵去打。": "jiǎ xǔ chū le gè zhǔ yi mǎ téng hán suì cóng yuǎn chù lái liáng shi zǒng yǒu chī wán de shí hou zán men zhǐ guǎn shǒu zhù guān kǒu lǐ méng wáng fāng piān yào lǐng bīng qù dǎ",
+    "马腾的儿子马超，年仅十七岁，提枪冲出阵来。王方瞧他年纪小，上前迎战，没几个回合就被刺下马。李蒙从背后追来，马超却慢了下来。": "mǎ téng de ér zi mǎ chāo nián jǐn shí qī suì tí qiāng chōng chū zhèn lái wáng fāng qiáo tā nián jì xiǎo shàng qián yíng zhàn méi jǐ gè huí hé jiù bèi cì xià mǎ lǐ méng cóng bèi hòu zhuī lái mǎ chāo què màn le xià lái",
+    "“背后有人！”马腾话音未落，马超已把李蒙生擒了。原来他早知有人追，故意等李蒙赶上来。长枪刺来，他侧身一闪，两匹马刚好并排，他一伸手就抓住了李蒙。": "bèi hòu yǒu rén mǎ téng huà yīn wèi luò mǎ chāo yǐ bǎ lǐ méng shēng qín le yuán lái tā zǎo zhī yǒu rén zhuī gù yì děng lǐ méng gǎn shàng lái cháng qiāng cì lái tā cè shēn yī shǎn liǎng pǐ mǎ gāng hǎo bìng pái tā yī shēn shǒu jiù zhuā zhù le lǐ méng",
+    "关口": "guān kǒu",
+    "山路等要道上设有关卡、可以拦住来人的地方。": "shān lù děng yào dào shàng shè yǒu guān qiǎ kě yǐ lán zhù lái rén de dì fāng",
+    "回合": "huí hé",
+    "这里指两人交手时一来一往的较量。": "zhè lǐ zhǐ liǎng rén jiāo shǒu shí yī lái yī wǎng de jiào liàng",
+    "生擒": "shēng qín",
+    "交手时活捉对方。": "jiāo shǒu shí huó zhuō duì fāng",
+    "马超要是只管加快马速，伸手还能抓住李蒙吗？": "mǎ chāo yào shì zhǐ guǎn jiā kuài mǎ sù shēn shǒu hái néng zhuā zhù lǐ méng ma",
+    "两匹马要跑到并排的位置，马超才够得着李蒙。书里先让我们听见父亲的喊声，看见结果，再回头揭开他放慢速度的用意。": "liǎng pǐ mǎ yào pǎo dào bìng pái de wèi zhì mǎ chāo cái gòu de zháo lǐ méng shū lǐ xiān ràng wǒ men tīng jiàn fù qin de hǎn shēng kàn jiàn jié guǒ zài huí tóu jiē kāi tā fàng màn sù dù de yòng yì",
+    "粮草用完，只好退兵": "liáng cǎo yòng wán zhǐ hǎo tuì bīng",
+    "西凉军粮尽撤退": "xī liáng jūn liáng jìn chè tuì",
+    "这回李傕、郭汜信了贾诩的话。任凭西凉军怎样叫阵，关口的大门就是不开。不到两个月，马腾和韩遂的粮草便快用光了。城里的内应又被人告发，两人只好退兵。": "zhè huí lǐ jué guō sì xìn le jiǎ xǔ de huà rèn píng xī liáng jūn zěn yàng jiào zhèn guān kǒu de dà mén jiù shì bù kāi bù dào liǎng gè yuè mǎ téng hé hán suì de liáng cǎo biàn kuài yòng guāng le chéng lǐ de nèi yìng yòu bèi rén gào fā liǎng rén zhǐ hǎo tuì bīng",
+    "马超守在队尾，打退了张济。另一边，樊稠快追上韩遂了。韩遂勒住马说：“咱们是同乡，我这趟也是为了国家。何苦这样逼我呢？”樊稠听了，掉转马头，放他走了。": "mǎ chāo shǒu zài duì wěi dǎ tuì le zhāng jì lìng yī biān fán chóu kuài zhuī shàng hán suì le hán suì lēi zhù mǎ shuō zán men shì tóng xiāng wǒ zhè tàng yě shì wèi le guó jiā hé kǔ zhè yàng bī wǒ ne fán chóu tīng le diào zhuǎn mǎ tóu fàng tā zǒu le",
+    "李傕的侄子看见这一幕，回去一说，李傕竟设下庆功宴，借口樊稠要造反，把他杀了。": "lǐ jué de zhí zi kàn jiàn zhè yī mù huí qù yī shuō lǐ jué jìng shè xià qìng gōng yàn jiè kǒu fán chóu yào zào fǎn bǎ tā shā le",
+    "叫阵": "jiào zhèn",
+    "在对方阵前喊话，激对方出来交战。": "zài duì fāng zhèn qián hǎn huà jī duì fāng chū lái jiāo zhàn",
+    "粮草": "liáng cǎo",
+    "军队吃的粮食和喂马用的草料。": "jūn duì chī de liáng shi hé wèi mǎ yòng de cǎo liào",
+    "内应": "nèi yìng",
+    "藏在对方里面，暗中接应自己人。": "cáng zài duì fāng lǐ miàn àn zhōng jiē yìng zì jǐ rén",
+    "同乡": "tóng xiāng",
+    "来自同一个地方的人。": "lái zì tóng yī gè dì fāng de rén",
+    "马超在阵前赢得那么漂亮，为什么父亲的军队最后还是撤了？": "mǎ chāo zài zhèn qián yíng de nà me piào liàng wèi shén me fù qin de jūn duì zuì hòu hái shì chè le",
+    "要取长安，军队得吃得饱，还要有人从城里接应。李傕照贾诩的主意守住关口，西凉军的粮草一天比一天少，城里的秘密也泄露了。": "yào qǔ cháng ān jūn duì děi chī de bǎo hái yào yǒu rén cóng chéng lǐ jiē yìng lǐ jué zhào jiǎ xǔ de zhǔ yi shǒu zhù guān kǒu xī liáng jūn de liáng cǎo yī tiān bǐ yī tiān shǎo chéng lǐ de mì mì yě xiè lù le",
+    "曹操身边人才渐多": "cáo cāo shēn biān rén cái jiàn duō",
+    "人才来到曹操身边": "rén cái lái dào cáo cāo shēn biān",
+    "青州黄巾军又起兵了。曹操奉命出战，把愿意投降的人编进队伍，挑出精锐，组成青州兵，其余的人回去种田。": "qīng zhōu huáng jīn jūn yòu qǐ bīng le cáo cāo fèng mìng chū zhàn bǎ yuàn yì tóu xiáng de rén biān jìn duì wu tiāo chū jīng ruì zǔ chéng qīng zhōu bīng qí yú de rén huí qù zhòng tián",
+    "曹操在兖州广求人才。荀彧和侄儿荀攸来了。荀彧举荐程昱，程昱又问：“怎么不请郭嘉来呢？”郭嘉来了，又举荐刘晔。一个接一个，曹操身边多了许多出主意的人。": "cáo cāo zài yǎn zhōu guǎng qiú rén cái xún yù hé zhí ér xún yōu lái le xún yù jǔ jiàn chéng yù chéng yù yòu wèn zěn me bù qǐng guō jiā lái ne guō jiā lái le yòu jǔ jiàn liú yè yī gè jiē yī gè cáo cāo shēn biān duō le xǔ duō chū zhǔ yi de rén",
+    "夏侯惇也领来一位大汉，名叫典韦。正赶上大风吹得军旗直晃，好几个人都扶不稳。典韦跳下马，叫大家让开，单手握住旗杆，立在风里，纹丝不动。": "xià hóu dūn yě lǐng lái yī wèi dà hàn míng jiào diǎn wéi zhèng gǎn shàng dà fēng chuī de jūn qí zhí huǎng hǎo jǐ gè rén dōu fú bù wěn diǎn wéi tiào xià mǎ jiào dà jiā ràng kāi dān shǒu wò zhù qí gān lì zài fēng lǐ wén sī bù dòng",
+    "精锐": "jīng ruì",
+    "军中本领好、战斗力强的人。": "jūn zhōng běn lǐng hǎo zhàn dòu lì qiáng de rén",
+    "举荐": "jǔ jiàn",
+    "向别人介绍有本事的人，请对方任用他。": "xiàng bié rén jiè shào yǒu běn shi de rén qǐng duì fāng rèn yòng tā",
+    "纹丝不动": "wén sī bù dòng",
+    "连一点儿也不动，形容站得很稳。": "lián yī diǎn ér yě bù dòng xíng róng zhàn de hěn wěn",
+    "曹操怎么知道一个人的本领？看看程昱和典韦各是怎样来的。": "cáo cāo zěn me zhī dào yī gè rén de běn lǐng kàn kàn chéng yù hé diǎn wéi gè shì zěn yàng lái de",
+    "荀彧报出了程昱的名字，曹操还派人到山里去请他。典韦也有人举荐，赶上一阵大风，曹操又亲眼看到了他的力气。": "xún yù bào chū le chéng yù de míng zi cáo cāo hái pài rén dào shān lǐ qù qǐng tā diǎn wéi yě yǒu rén jǔ jiàn gǎn shàng yī zhèn dà fēng cáo cāo yòu qīn yǎn kàn dào le tā de lì qì",
+    "一场雨夜里的坏事": "yī cháng yǔ yè lǐ de huài shì",
+    "曹操的父亲途中遇害": "cáo cāo de fù qin tú zhōng yù hài",
+    "曹操派人去接父亲曹嵩。曹家老小坐着长长的车队往兖州去，途中经过徐州。陶谦一心想和曹操交好，款待了曹嵩两天，临走又派都尉张闿带五百人护送。": "cáo cāo pài rén qù jiē fù qin cáo sōng cáo jiā lǎo xiǎo zuò zhe cháng cháng de chē duì wǎng yǎn zhōu qù tú zhōng jīng guò xú zhōu táo qiān yī xīn xiǎng hé cáo cāo jiāo hǎo kuǎn dài le cáo sōng liǎng tiān lín zǒu yòu pài dū wèi zhāng kǎi dài wǔ bǎi rén hù sòng",
+    "夏末秋初，一场大雨把车队困在古寺里。士兵们淋得浑身湿透，在两边的走廊下直发牢骚。张闿却看中了满车的财物，悄悄叫来几个头目商量。": "xià mò qiū chū yī cháng dà yǔ bǎ chē duì kùn zài gǔ sì lǐ shì bīng men lín de hún shēn shī tòu zài liǎng biān de zǒu láng xià zhí fā láo sāo zhāng kǎi què kàn zhòng le mǎn chē de cái wù qiāo qiāo jiào lái jǐ gè tóu mù shāng liang",
+    "半夜风雨还没停，护送的人竟动起手来。曹嵩一家遇害，张闿抢走财物，逃往淮南。消息传到曹操那里，他哭倒在地。": "bàn yè fēng yǔ hái méi tíng hù sòng de rén jìng dòng qǐ shǒu lái cáo sōng yī jiā yù hài zhāng kǎi qiǎng zǒu cái wù táo wǎng huái nán xiāo xi chuán dào cáo cāo nà lǐ tā kū dǎo zài dì",
+    "款待": "kuǎn dài",
+    "热情周到地招待客人。": "rè qíng zhōu dào de zhāo dài kè rén",
+    "都尉": "dū wèi",
+    "古代的一种武官，这里是张闿的官职。": "gǔ dài de yī zhǒng wǔ guān zhè lǐ shì zhāng kǎi de guān zhí",
+    "护送": "hù sòng",
+    "陪人走一段路，在路上保护他。": "péi rén zǒu yī duàn lù zài lù shàng bǎo hù tā",
+    "这趟路上，陶谦特意多做了哪件事，结果反倒让曹家遇到了危险？": "zhè tàng lù shàng táo qiān tè yì duō zuò le nǎ jiàn shì jié guǒ fǎn dào ràng cáo jiā yù dào le wēi xiǎn",
+    "他安排了五百人护送。这样一来，张闿既能看清车上有多少财物，又能带人住进同一座寺院。陶谦没料到他会起贪心。": "tā ān pái le wǔ bǎi rén hù sòng zhè yàng yī lái zhāng kǎi jì néng kàn qīng chē shàng yǒu duō shǎo cái wù yòu néng dài rén zhù jìn tóng yī zuò sì yuàn táo qiān méi liào dào tā huì qǐ tān xīn",
+    "报仇不能伤害无辜": "bào chóu bù néng shāng hài wú gū",
+    "陈宫劝曹操不要迁怒百姓": "chén gōng quàn cáo cāo bù yào qiān nù bǎi xìng",
+    "曹操认定陶谦纵容手下行凶，命令军队每攻下一座城，就杀掉城里的百姓，为父亲报仇。": "cáo cāo rèn dìng táo qiān zòng róng shǒu xià xíng xiōng mìng lìng jūn duì měi gōng xià yī zuò chéng jiù shā diào chéng lǐ de bǎi xìng wèi fù qin bào chóu",
+    "陈宫连夜赶来劝阻：“害您父亲的是张闿。徐州的百姓又跟您有什么仇呢？”曹操不听。陈宫叹了一口气，骑马去投奔张邈。曹军一路上杀害了许多无辜的人。": "chén gōng lián yè gǎn lái quàn zǔ hài nín fù qin de shì zhāng kǎi xú zhōu de bǎi xìng yòu gēn nín yǒu shén me chóu ne cáo cāo bù tīng chén gōng tàn le yī kǒu qì qí mǎ qù tóu bèn zhāng miǎo cáo jūn yī lù shàng shā hài le xǔ duō wú gū de rén",
+    "两军阵前，陶谦还想解释，曹操却下令捉他。忽然狂风卷起沙石，两边都收了兵。陶谦回城，打算把自己绑起来送到曹营，换百姓平安。话没说完，有人上前说：“我有个办法！”": "liǎng jūn zhèn qián táo qiān hái xiǎng jiě shì cáo cāo què xià lìng zhuō tā hū rán kuáng fēng juǎn qǐ shā shí liǎng biān dōu shōu le bīng táo qiān huí chéng dǎ suan bǎ zì jǐ bǎng qǐ lái sòng dào cáo yíng huàn bǎi xìng píng ān huà méi shuō wán yǒu rén shàng qián shuō wǒ yǒu gè bàn fǎ",
+    "纵容": "zòng róng",
+    "明知别人做错事，却由着他去做。": "míng zhī bié rén zuò cuò shì què yóu zhe tā qù zuò",
+    "劝阻": "quàn zǔ",
+    "用话劝人停下来，别去做某件事。": "yòng huà quàn rén tíng xià lái bié qù zuò mǒu jiàn shì",
+    "无辜": "wú gū",
+    "没有做那件错事，本不该受罚。": "méi yǒu zuò nà jiàn cuò shì běn bù gāi shòu fá",
+    "就算曹操不相信陶谦的解释，陈宫的哪一个问题仍然值得他回答？": "jiù suàn cáo cāo bù xiāng xìn táo qiān de jiě shì chén gōng de nǎ yī gè wèn tí réng rán zhí de tā huí dá",
+    "“徐州的百姓又跟您有什么仇呢？”那一夜谁下令抢财物，谁带人动了手，书里都写得清楚。城里的百姓没有参与。": "xú zhōu de bǎi xìng yòu gēn nín yǒu shén me chóu ne nà yī yè shéi xià lìng qiǎng cái wù shéi dài rén dòng le shǒu shū lǐ dōu xiě de qīng chu chéng lǐ de bǎi xìng méi yǒu cān yù"
+  }
+}

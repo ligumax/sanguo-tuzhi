@@ -1,0 +1,360 @@
+{
+  "number": 2,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "儿童绘本",
+  "adaptationNote": "这六幕故事根据《三国演义》第二回改写。保留张飞怒鞭督邮以及何进准备除掉宦官两条主线。插画按小说情节创作。宛城两幕把先后到来的队伍、分头攻城的场面画在了一起。",
+  "characterNames": {
+    "liu-bei": "刘备",
+    "guan-yu": "关羽",
+    "zhang-fei": "张飞",
+    "sun-jian": "孙坚",
+    "cao-cao": "曹操",
+    "he-jin": "何进",
+    "yuan-shao": "袁绍"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "这口气，忍不了",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "刘备、关羽一把拦住张飞：“董卓是朝廷派来的官，哪能说杀就杀？”张飞嚷道：“还得听他指挥？你们留下，我走！”刘备说：“咱们结拜时怎么说的？要走一起走！”",
+        "三兄弟连夜带兵去投奔朱儁。朱儁派刘备做先锋，迎战张宝。张飞几下就打倒了对方的副将。谁知张宝披头散发，举剑施法，黑气中仿佛有无数人马扑来，刘备只好退兵。",
+        "第二天，刘备照朱儁的计策，把张宝引到山下。号炮一响，关羽、张飞的伏兵把污物往下一泼。风停了，空中落下的全是纸人草马！张宝逃进了阳城。"
+      ],
+      "words": [
+        {
+          "term": "结拜",
+          "meaning": "约定像亲兄弟、亲姐妹一样相待。"
+        },
+        {
+          "term": "先锋",
+          "meaning": "行军打仗时走在大队前面、先与对手交战的人马。"
+        },
+        {
+          "term": "号炮",
+          "meaning": "这里指用响声给同伴传递信号的炮。"
+        },
+        {
+          "term": "伏兵",
+          "meaning": "事先藏起来、等候命令再出击的士兵。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/002/scene-01.webp",
+        "alt": "儿童绘本插画：刘备伸手拦住生气的张飞，关羽上前相劝，大队人马正往远处走",
+        "caption": "第1幕 · 三兄弟离开董卓 · 据小说创作"
+      },
+      "question": "张飞说“我走”，刘备加了哪两个字就让他消了些气？",
+      "insight": "刘备说的是“一起”走。张飞既不必留下来听董卓的命令，也不必离开两个哥哥。桃园里的约定，这一夜就用上了。"
+    },
+    {
+      "section": 2,
+      "title": "旧战刚停，新战又来",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "sun-jian"
+      ],
+      "paragraphs": [
+        "探子带来消息，张角已经去世，张梁战死，皇甫嵩还替卢植说清了冤情，老师官复原职了！不久，张宝也被部下杀死。",
+        "赵弘、韩忠、孙仲却又带人占了宛城。朱儁四面围城。城里断了粮，韩忠请求投降。朱儁担心这些人得手就抢，打输了又来投降，不肯答应。",
+        "刘备说：“四面都堵死，他们只好拼命。不如撤去东边、南边的兵，专攻西北。”韩忠果然弃城而逃，在追击中丧命。谁知赵弘、孙仲领兵赶来，又夺回了宛城。正在这时，东边来了援军，领头的叫孙坚。"
+      ],
+      "words": [
+        {
+          "term": "探子",
+          "meaning": "专门出去打听消息、再回来报告的人。"
+        },
+        {
+          "term": "官复原职",
+          "meaning": "被免去官职后，又回到原来的职位。"
+        },
+        {
+          "term": "弃城",
+          "meaning": "放弃守城，带人离开。"
+        },
+        {
+          "term": "援军",
+          "meaning": "赶来帮忙作战的队伍。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/002/scene-02.webp",
+        "alt": "儿童绘本插画：刘备在地图上指给关羽和张飞看，右边是带兵来援的孙坚",
+        "caption": "第2幕 · 宛城外的新办法 · 据小说创作"
+      },
+      "question": "围城的兵撤走了一部分，为什么反倒把韩忠引出了城？",
+      "insight": "四面都有人守，韩忠求降又被拒绝，只有留在城里死守。东、南两面一空，他便看见了活路。刘备料到，想逃出去的人很难再齐心守城。"
+    },
+    {
+      "section": 3,
+      "title": "孙坚先登上城墙",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "sun-jian"
+      ],
+      "paragraphs": [
+        "孙坚带来一千五百多人。朱儁让他攻南门，刘备攻北门，自己攻西门。这一次，他们特意空出了东门。",
+        "孙坚第一个登上城墙。赵弘骑马挺着长矛赶来，孙坚飞身夺过长矛，打下赵弘，竟又骑上赵弘的马，来回冲杀。孙仲只顾逃命，偏从北门冲了出去，正撞上刘备，被他一箭射下马来。宛城夺回来了。",
+        "朱儁班师回京，把孙坚、刘备的战功一起报给朝廷。孙坚有人帮忙，很快便去上任。刘备呢？三兄弟留在京城，等了又等，始终没等来任命。"
+      ],
+      "words": [
+        {
+          "term": "战功",
+          "meaning": "在战斗中立下的功劳。"
+        },
+        {
+          "term": "班师",
+          "meaning": "把出征的军队调回来。"
+        },
+        {
+          "term": "上任",
+          "meaning": "去新的职位开始做事。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/002/scene-03.webp",
+        "alt": "儿童绘本插画：孙坚沿木梯攀上宛城城墙，画面另一侧是向前冲的刘备、关羽和张飞",
+        "caption": "第3幕 · 孙坚先登城 · 据小说创作"
+      },
+      "question": "明明空着一扇东门，孙仲为什么还是遇上了刘备？",
+      "insight": "留出东门，是朱儁安排自己人的办法，城里的人未必知道。小说写孙仲一心要逃，偏从刘备把守的北门冲出。把四座门画出来，就能看清他们是怎样碰上的。"
+    },
+    {
+      "section": 4,
+      "title": "刘县尉认真上任",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "有一天，刘备在街上碰到官员张钧，便把自己的经历告诉了他。张钧进宫揭发十常侍收钱卖官，请求重赏有功的人，反被皇帝赶了出去。十常侍怕怨言越积越多，才让人给刘备安排了一个小官。",
+        "刘备当上安喜县尉，负责当地治安。他让大伙儿回乡，只带二十多个随从和关羽、张飞去上任。他从不拿百姓一针一线，很快就赢得了大家的信任。",
+        "还不到四个月，朝廷要裁减靠军功当上官的人。负责巡视各县的督邮来了。刘备出城行礼，督邮坐在马上，只拿鞭子轻轻一指。"
+      ],
+      "words": [
+        {
+          "term": "十常侍",
+          "meaning": "小说里以张让、赵忠等人为首、深受皇帝信任的十个宦官。"
+        },
+        {
+          "term": "县尉",
+          "meaning": "古代协助县令维护地方治安的官员。"
+        },
+        {
+          "term": "裁减",
+          "meaning": "减少原有的人数或职位。"
+        },
+        {
+          "term": "督邮",
+          "meaning": "郡里派去巡视各县、检查官员办事情况的官员。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/002/scene-04.webp",
+        "alt": "儿童绘本插画：刘备俯身听老人说话，关羽和张飞站在一旁，督邮骑马从城门进来",
+        "caption": "第4幕 · 刘备到安喜县上任 · 据小说创作"
+      },
+      "question": "刘备出城行礼，督邮怎么回礼？如果两个人都不说话，你会怎样演这一幕？",
+      "insight": "一个人特意走出城来迎接，一个人连马也不下，只把鞭子微微一指。作者还没写督邮开口，两个动作已经让人看出他对刘备的态度。"
+    },
+    {
+      "section": 5,
+      "title": "柳条打在督邮腿上",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "督邮喝道：“你冒充皇亲，虚报战功！”县吏猜想：“怕是想要您送钱。”刘备说：“我没拿过百姓的东西，哪来的钱送他？”",
+        "第二天，五六十位老人哭在馆驿门口。张飞一问才知道，督邮逼县吏诬告刘备欺压百姓。老人们来求情，反被赶打。张飞闯进去一看，县吏正被捆在地上！",
+        "张飞把督邮拉出来，绑在马桩上，折下柳条抽他的腿。刘备闻声赶来。督邮连声求救，刘备喝住张飞，听了关羽弃官的建议，取下自己的印绶，往督邮脖子上一挂，饶了他的性命。"
+      ],
+      "words": [
+        {
+          "term": "县吏",
+          "meaning": "在县里替官府办事的人。"
+        },
+        {
+          "term": "馆驿",
+          "meaning": "古时供来往官员等人住宿、歇脚的地方。"
+        },
+        {
+          "term": "诬告",
+          "meaning": "编造别人没做过的坏事，向官府告发他。"
+        },
+        {
+          "term": "印绶",
+          "meaning": "官印和系在官印上的丝带，是官职的凭证。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/002/scene-05.webp",
+        "alt": "儿童绘本插画：张飞手里握着柳条，刘备张开双臂挡在他和督邮中间，关羽和老人们在一旁",
+        "caption": "第5幕 · 张飞怒打督邮 · 据小说创作"
+      },
+      "question": "刘备把印绶挂在督邮脖子上，督邮就成了县尉吗？",
+      "insight": "印绶代表刘备手里的职权。刘备把它交回去，表明自己决定辞官。谁来接任县尉，还得由上面任命。再看这动作，督邮来查刘备配不配当官，刘备干脆自己交出了官印。"
+    },
+    {
+      "section": 6,
+      "title": "宫门里，危险越来越近",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "cao-cao",
+        "he-jin",
+        "yuan-shao"
+      ],
+      "paragraphs": [
+        "刘备跟随刘虞平乱，得到赦免，后来当了平原县令。京城里，汉灵帝病重，想让皇子刘协继位。宦官蹇硕献计，先除掉另一位皇子刘辩的舅舅、大将军何进。幸有人报信，何进脱险。",
+        "灵帝去世，何进和袁绍拥立刘辩，何进成了国舅。蹇硕逃进花园，被宦官郭胜杀死。袁绍劝何进除掉所有宦官，何进的妹妹何太后却要保住他们。",
+        "袁绍又说：“请各地将领带兵来京，太后就得答应了！”何进立刻下令。陈琳急劝：“他们各有打算，会出乱子的！”旁边一人拍手大笑：“这事容易得很！”原来是曹操。"
+      ],
+      "words": [
+        {
+          "term": "赦免",
+          "meaning": "免去原本要受的处罚。"
+        },
+        {
+          "term": "继位",
+          "meaning": "接替上一位君主，成为新的君主。"
+        },
+        {
+          "term": "拥立",
+          "meaning": "支持某个人登上君主的位置。"
+        },
+        {
+          "term": "国舅",
+          "meaning": "这里指皇帝的舅舅。刘辩的母亲何太后是何进的妹妹。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/002/scene-06.webp",
+        "alt": "儿童绘本插画：何进与袁绍在宫门前商议，曹操从一旁探身开口",
+        "caption": "第6幕 · 何进准备除掉宦官 · 据小说创作"
+      },
+      "question": "袁绍盼着各地将领进京，陈琳却害怕他们进京。两人各自盯着谁？",
+      "insight": "袁绍盯着何太后，觉得大军一到，她就不得不答应。陈琳盯着带兵的将领，担心他们进京后各行其是。何进能叫他们来，将来却未必能叫他们走。"
+    }
+  ],
+  "pinyin": {
+    "张翼德怒鞭督邮 何国舅谋诛宦竖": "zhāng yì dé nù biān dū yóu hé guó jiù móu zhū huàn shù",
+    "这口气，忍不了": "zhè kǒu qì rěn bù liǎo",
+    "三兄弟离开董卓": "sān xiōng dì lí kāi dǒng zhuó",
+    "刘备、关羽一把拦住张飞：“董卓是朝廷派来的官，哪能说杀就杀？”张飞嚷道：“还得听他指挥？你们留下，我走！”刘备说：“咱们结拜时怎么说的？要走一起走！”": "liú bèi guān yǔ yī bǎ lán zhù zhāng fēi dǒng zhuó shì cháo tíng pài lái de guān nǎ néng shuō shā jiù shā zhāng fēi rǎng dào hái děi tīng tā zhǐ huī nǐ men liú xià wǒ zǒu liú bèi shuō zán men jié bài shí zěn me shuō de yào zǒu yī qǐ zǒu",
+    "三兄弟连夜带兵去投奔朱儁。朱儁派刘备做先锋，迎战张宝。张飞几下就打倒了对方的副将。谁知张宝披头散发，举剑施法，黑气中仿佛有无数人马扑来，刘备只好退兵。": "sān xiōng dì lián yè dài bīng qù tóu bèn zhū jùn zhū jùn pài liú bèi zuò xiān fēng yíng zhàn zhāng bǎo zhāng fēi jǐ xià jiù dǎ dǎo le duì fāng de fù jiàng shéi zhī zhāng bǎo pī tóu sàn fà jǔ jiàn shī fǎ hēi qì zhōng fǎng fú yǒu wú shù rén mǎ pū lái liú bèi zhǐ hǎo tuì bīng",
+    "第二天，刘备照朱儁的计策，把张宝引到山下。号炮一响，关羽、张飞的伏兵把污物往下一泼。风停了，空中落下的全是纸人草马！张宝逃进了阳城。": "dì èr tiān liú bèi zhào zhū jùn de jì cè bǎ zhāng bǎo yǐn dào shān xià hào pào yī xiǎng guān yǔ zhāng fēi de fú bīng bǎ wū wù wǎng xià yī pō fēng tíng le kōng zhōng luò xià de quán shì zhǐ rén cǎo mǎ zhāng bǎo táo jìn le yáng chéng",
+    "结拜": "jié bài",
+    "约定像亲兄弟、亲姐妹一样相待。": "yuē dìng xiàng qīn xiōng dì qīn jiě mèi yī yàng xiāng dài",
+    "先锋": "xiān fēng",
+    "行军打仗时走在大队前面、先与对手交战的人马。": "xíng jūn dǎ zhàng shí zǒu zài dà duì qián miàn xiān yǔ duì shǒu jiāo zhàn de rén mǎ",
+    "号炮": "hào pào",
+    "这里指用响声给同伴传递信号的炮。": "zhè lǐ zhǐ yòng xiǎng shēng gěi tóng bàn chuán dì xìn hào de pào",
+    "伏兵": "fú bīng",
+    "事先藏起来、等候命令再出击的士兵。": "shì xiān cáng qǐ lái děng hòu mìng lìng zài chū jī de shì bīng",
+    "张飞说“我走”，刘备加了哪两个字就让他消了些气？": "zhāng fēi shuō wǒ zǒu liú bèi jiā le nǎ liǎng gè zì jiù ràng tā xiāo le xiē qì",
+    "刘备说的是“一起”走。张飞既不必留下来听董卓的命令，也不必离开两个哥哥。桃园里的约定，这一夜就用上了。": "liú bèi shuō de shì yī qǐ zǒu zhāng fēi jì bù bì liú xià lái tīng dǒng zhuó de mìng lìng yě bù bì lí kāi liǎng gè gē ge táo yuán lǐ de yuē dìng zhè yī yè jiù yòng shàng le",
+    "旧战刚停，新战又来": "jiù zhàn gāng tíng xīn zhàn yòu lái",
+    "宛城外的新办法": "wǎn chéng wài de xīn bàn fǎ",
+    "探子带来消息，张角已经去世，张梁战死，皇甫嵩还替卢植说清了冤情，老师官复原职了！不久，张宝也被部下杀死。": "tàn zi dài lái xiāo xi zhāng jué yǐ jīng qù shì zhāng liáng zhàn sǐ huáng fǔ sōng hái tì lú zhí shuō qīng le yuān qíng lǎo shī guān fù yuán zhí le bù jiǔ zhāng bǎo yě bèi bù xià shā sǐ",
+    "赵弘、韩忠、孙仲却又带人占了宛城。朱儁四面围城。城里断了粮，韩忠请求投降。朱儁担心这些人得手就抢，打输了又来投降，不肯答应。": "zhào hóng hán zhōng sūn zhòng què yòu dài rén zhàn le wǎn chéng zhū jùn sì miàn wéi chéng chéng lǐ duàn le liáng hán zhōng qǐng qiú tóu xiáng zhū jùn dān xīn zhè xiē rén dé shǒu jiù qiǎng dǎ shū le yòu lái tóu xiáng bù kěn dā ying",
+    "刘备说：“四面都堵死，他们只好拼命。不如撤去东边、南边的兵，专攻西北。”韩忠果然弃城而逃，在追击中丧命。谁知赵弘、孙仲领兵赶来，又夺回了宛城。正在这时，东边来了援军，领头的叫孙坚。": "liú bèi shuō sì miàn dōu dǔ sǐ tā men zhǐ hǎo pīn mìng bù rú chè qù dōng biān nán biān de bīng zhuān gōng xī běi hán zhōng guǒ rán qì chéng ér táo zài zhuī jī zhōng sàng mìng shéi zhī zhào hóng sūn zhòng lǐng bīng gǎn lái yòu duó huí le wǎn chéng zhèng zài zhè shí dōng biān lái le yuán jūn lǐng tóu de jiào sūn jiān",
+    "探子": "tàn zi",
+    "专门出去打听消息、再回来报告的人。": "zhuān mén chū qù dǎ ting xiāo xi zài huí lái bào gào de rén",
+    "官复原职": "guān fù yuán zhí",
+    "被免去官职后，又回到原来的职位。": "bèi miǎn qù guān zhí hòu yòu huí dào yuán lái de zhí wèi",
+    "弃城": "qì chéng",
+    "放弃守城，带人离开。": "fàng qì shǒu chéng dài rén lí kāi",
+    "援军": "yuán jūn",
+    "赶来帮忙作战的队伍。": "gǎn lái bāng máng zuò zhàn de duì wu",
+    "围城的兵撤走了一部分，为什么反倒把韩忠引出了城？": "wéi chéng de bīng chè zǒu le yī bù fèn wèi shén me fǎn dào bǎ hán zhōng yǐn chū le chéng",
+    "四面都有人守，韩忠求降又被拒绝，只有留在城里死守。东、南两面一空，他便看见了活路。刘备料到，想逃出去的人很难再齐心守城。": "sì miàn dōu yǒu rén shǒu hán zhōng qiú xiáng yòu bèi jù jué zhǐ yǒu liú zài chéng lǐ sǐ shǒu dōng nán liǎng miàn yī kōng tā biàn kàn jiàn le huó lù liú bèi liào dào xiǎng táo chū qù de rén hěn nán zài qí xīn shǒu chéng",
+    "孙坚先登上城墙": "sūn jiān xiān dēng shàng chéng qiáng",
+    "孙坚先登城": "sūn jiān xiān dēng chéng",
+    "孙坚带来一千五百多人。朱儁让他攻南门，刘备攻北门，自己攻西门。这一次，他们特意空出了东门。": "sūn jiān dài lái yī qiān wǔ bǎi duō rén zhū jùn ràng tā gōng nán mén liú bèi gōng běi mén zì jǐ gōng xī mén zhè yī cì tā men tè yì kòng chū le dōng mén",
+    "孙坚第一个登上城墙。赵弘骑马挺着长矛赶来，孙坚飞身夺过长矛，打下赵弘，竟又骑上赵弘的马，来回冲杀。孙仲只顾逃命，偏从北门冲了出去，正撞上刘备，被他一箭射下马来。宛城夺回来了。": "sūn jiān dì yī gè dēng shàng chéng qiáng zhào hóng qí mǎ tǐng zhe cháng máo gǎn lái sūn jiān fēi shēn duó guò cháng máo dǎ xià zhào hóng jìng yòu qí shàng zhào hóng de mǎ lái huí chōng shā sūn zhòng zhǐ gù táo mìng piān cóng běi mén chōng le chū qù zhèng zhuàng shàng liú bèi bèi tā yī jiàn shè xià mǎ lái wǎn chéng duó huí lái le",
+    "朱儁班师回京，把孙坚、刘备的战功一起报给朝廷。孙坚有人帮忙，很快便去上任。刘备呢？三兄弟留在京城，等了又等，始终没等来任命。": "zhū jùn bān shī huí jīng bǎ sūn jiān liú bèi de zhàn gōng yī qǐ bào gěi cháo tíng sūn jiān yǒu rén bāng máng hěn kuài biàn qù shàng rèn liú bèi ne sān xiōng dì liú zài jīng chéng děng le yòu děng shǐ zhōng méi děng lái rèn mìng",
+    "战功": "zhàn gōng",
+    "在战斗中立下的功劳。": "zài zhàn dòu zhōng lì xià de gōng láo",
+    "班师": "bān shī",
+    "把出征的军队调回来。": "bǎ chū zhēng de jūn duì diào huí lái",
+    "上任": "shàng rèn",
+    "去新的职位开始做事。": "qù xīn de zhí wèi kāi shǐ zuò shì",
+    "明明空着一扇东门，孙仲为什么还是遇上了刘备？": "míng míng kòng zhe yī shàn dōng mén sūn zhòng wèi shén me hái shì yù shàng le liú bèi",
+    "留出东门，是朱儁安排自己人的办法，城里的人未必知道。小说写孙仲一心要逃，偏从刘备把守的北门冲出。把四座门画出来，就能看清他们是怎样碰上的。": "liú chū dōng mén shì zhū jùn ān pái zì jǐ rén de bàn fǎ chéng lǐ de rén wèi bì zhī dào xiǎo shuō xiě sūn zhòng yī xīn yào táo piān cóng liú bèi bǎ shǒu de běi mén chōng chū bǎ sì zuò mén huà chū lái jiù néng kàn qīng tā men shì zěn yàng pèng shàng de",
+    "刘县尉认真上任": "liú xiàn wèi rèn zhēn shàng rèn",
+    "刘备到安喜县上任": "liú bèi dào ān xǐ xiàn shàng rèn",
+    "有一天，刘备在街上碰到官员张钧，便把自己的经历告诉了他。张钧进宫揭发十常侍收钱卖官，请求重赏有功的人，反被皇帝赶了出去。十常侍怕怨言越积越多，才让人给刘备安排了一个小官。": "yǒu yī tiān liú bèi zài jiē shàng pèng dào guān yuán zhāng jūn biàn bǎ zì jǐ de jīng lì gào su le tā zhāng jūn jìn gōng jiē fā shí cháng shì shōu qián mài guān qǐng qiú zhòng shǎng yǒu gōng de rén fǎn bèi huáng dì gǎn le chū qù shí cháng shì pà yuàn yán yuè jī yuè duō cái ràng rén gěi liú bèi ān pái le yī gè xiǎo guān",
+    "刘备当上安喜县尉，负责当地治安。他让大伙儿回乡，只带二十多个随从和关羽、张飞去上任。他从不拿百姓一针一线，很快就赢得了大家的信任。": "liú bèi dāng shàng ān xǐ xiàn wèi fù zé dāng dì zhì ān tā ràng dà huǒ ér huí xiāng zhǐ dài èr shí duō gè suí cóng hé guān yǔ zhāng fēi qù shàng rèn tā cóng bù ná bǎi xìng yī zhēn yī xiàn hěn kuài jiù yíng dé le dà jiā de xìn rèn",
+    "还不到四个月，朝廷要裁减靠军功当上官的人。负责巡视各县的督邮来了。刘备出城行礼，督邮坐在马上，只拿鞭子轻轻一指。": "hái bù dào sì gè yuè cháo tíng yào cái jiǎn kào jūn gōng dāng shàng guān de rén fù zé xún shì gè xiàn de dū yóu lái le liú bèi chū chéng xíng lǐ dū yóu zuò zài mǎ shàng zhǐ ná biān zi qīng qīng yī zhǐ",
+    "十常侍": "shí cháng shì",
+    "小说里以张让、赵忠等人为首、深受皇帝信任的十个宦官。": "xiǎo shuō lǐ yǐ zhāng ràng zhào zhōng děng rén wéi shǒu shēn shòu huáng dì xìn rèn de shí gè huàn guān",
+    "县尉": "xiàn wèi",
+    "古代协助县令维护地方治安的官员。": "gǔ dài xié zhù xiàn lìng wéi hù dì fāng zhì ān de guān yuán",
+    "裁减": "cái jiǎn",
+    "减少原有的人数或职位。": "jiǎn shǎo yuán yǒu de rén shù huò zhí wèi",
+    "督邮": "dū yóu",
+    "郡里派去巡视各县、检查官员办事情况的官员。": "jùn lǐ pài qù xún shì gè xiàn jiǎn chá guān yuán bàn shì qíng kuàng de guān yuán",
+    "刘备出城行礼，督邮怎么回礼？如果两个人都不说话，你会怎样演这一幕？": "liú bèi chū chéng xíng lǐ dū yóu zěn me huí lǐ rú guǒ liǎng gè rén dōu bù shuō huà nǐ huì zěn yàng yǎn zhè yī mù",
+    "一个人特意走出城来迎接，一个人连马也不下，只把鞭子微微一指。作者还没写督邮开口，两个动作已经让人看出他对刘备的态度。": "yī gè rén tè yì zǒu chū chéng lái yíng jiē yī gè rén lián mǎ yě bù xià zhǐ bǎ biān zi wēi wēi yī zhǐ zuò zhě hái méi xiě dū yóu kāi kǒu liǎng gè dòng zuò yǐ jīng ràng rén kàn chū tā duì liú bèi de tài dù",
+    "柳条打在督邮腿上": "liǔ tiáo dǎ zài dū yóu tuǐ shàng",
+    "张飞怒打督邮": "zhāng fēi nù dǎ dū yóu",
+    "督邮喝道：“你冒充皇亲，虚报战功！”县吏猜想：“怕是想要您送钱。”刘备说：“我没拿过百姓的东西，哪来的钱送他？”": "dū yóu hè dào nǐ mào chōng huáng qīn xū bào zhàn gōng xiàn lì cāi xiǎng pà shì xiǎng yào nín sòng qián liú bèi shuō wǒ méi ná guò bǎi xìng de dōng xi nǎ lái de qián sòng tā",
+    "第二天，五六十位老人哭在馆驿门口。张飞一问才知道，督邮逼县吏诬告刘备欺压百姓。老人们来求情，反被赶打。张飞闯进去一看，县吏正被捆在地上！": "dì èr tiān wǔ liù shí wèi lǎo rén kū zài guǎn yì mén kǒu zhāng fēi yī wèn cái zhī dào dū yóu bī xiàn lì wū gào liú bèi qī yā bǎi xìng lǎo rén men lái qiú qíng fǎn bèi gǎn dǎ zhāng fēi chuǎng jìn qù yī kàn xiàn lì zhèng bèi kǔn zài dì shàng",
+    "张飞把督邮拉出来，绑在马桩上，折下柳条抽他的腿。刘备闻声赶来。督邮连声求救，刘备喝住张飞，听了关羽弃官的建议，取下自己的印绶，往督邮脖子上一挂，饶了他的性命。": "zhāng fēi bǎ dū yóu lā chū lái bǎng zài mǎ zhuāng shàng zhé xià liǔ tiáo chōu tā de tuǐ liú bèi wén shēng gǎn lái dū yóu lián shēng qiú jiù liú bèi hè zhù zhāng fēi tīng le guān yǔ qì guān de jiàn yì qǔ xià zì jǐ de yìn shòu wǎng dū yóu bó zi shàng yī guà ráo le tā de xìng mìng",
+    "县吏": "xiàn lì",
+    "在县里替官府办事的人。": "zài xiàn lǐ tì guān fǔ bàn shì de rén",
+    "馆驿": "guǎn yì",
+    "古时供来往官员等人住宿、歇脚的地方。": "gǔ shí gōng lái wǎng guān yuán děng rén zhù sù xiē jiǎo de dì fāng",
+    "诬告": "wū gào",
+    "编造别人没做过的坏事，向官府告发他。": "biān zào bié rén méi zuò guò de huài shì xiàng guān fǔ gào fā tā",
+    "印绶": "yìn shòu",
+    "官印和系在官印上的丝带，是官职的凭证。": "guān yìn hé jì zài guān yìn shàng de sī dài shì guān zhí de píng zhèng",
+    "刘备把印绶挂在督邮脖子上，督邮就成了县尉吗？": "liú bèi bǎ yìn shòu guà zài dū yóu bó zi shàng dū yóu jiù chéng le xiàn wèi ma",
+    "印绶代表刘备手里的职权。刘备把它交回去，表明自己决定辞官。谁来接任县尉，还得由上面任命。再看这动作，督邮来查刘备配不配当官，刘备干脆自己交出了官印。": "yìn shòu dài biǎo liú bèi shǒu lǐ de zhí quán liú bèi bǎ tā jiāo huí qù biǎo míng zì jǐ jué dìng cí guān shéi lái jiē rèn xiàn wèi hái děi yóu shàng miàn rèn mìng zài kàn zhè dòng zuò dū yóu lái chá liú bèi pèi bù pèi dāng guān liú bèi gān cuì zì jǐ jiāo chū le guān yìn",
+    "宫门里，危险越来越近": "gōng mén lǐ wēi xiǎn yuè lái yuè jìn",
+    "何进准备除掉宦官": "hé jìn zhǔn bèi chú diào huàn guān",
+    "刘备跟随刘虞平乱，得到赦免，后来当了平原县令。京城里，汉灵帝病重，想让皇子刘协继位。宦官蹇硕献计，先除掉另一位皇子刘辩的舅舅、大将军何进。幸有人报信，何进脱险。": "liú bèi gēn suí liú yú píng luàn dé dào shè miǎn hòu lái dāng le píng yuán xiàn lìng jīng chéng lǐ hàn líng dì bìng zhòng xiǎng ràng huáng zǐ liú xié jì wèi huàn guān jiǎn shuò xiàn jì xiān chú diào lìng yī wèi huáng zǐ liú biàn de jiù jiu dà jiāng jūn hé jìn xìng yǒu rén bào xìn hé jìn tuō xiǎn",
+    "灵帝去世，何进和袁绍拥立刘辩，何进成了国舅。蹇硕逃进花园，被宦官郭胜杀死。袁绍劝何进除掉所有宦官，何进的妹妹何太后却要保住他们。": "líng dì qù shì hé jìn hé yuán shào yōng lì liú biàn hé jìn chéng le guó jiù jiǎn shuò táo jìn huā yuán bèi huàn guān guō shèng shā sǐ yuán shào quàn hé jìn chú diào suǒ yǒu huàn guān hé jìn de mèi mei hé tài hòu què yào bǎo zhù tā men",
+    "袁绍又说：“请各地将领带兵来京，太后就得答应了！”何进立刻下令。陈琳急劝：“他们各有打算，会出乱子的！”旁边一人拍手大笑：“这事容易得很！”原来是曹操。": "yuán shào yòu shuō qǐng gè dì jiàng lǐng dài bīng lái jīng tài hòu jiù děi dā ying le hé jìn lì kè xià lìng chén lín jí quàn tā men gè yǒu dǎ suan huì chū luàn zi de páng biān yī rén pāi shǒu dà xiào zhè shì róng yì de hěn yuán lái shì cáo cāo",
+    "赦免": "shè miǎn",
+    "免去原本要受的处罚。": "miǎn qù yuán běn yào shòu de chǔ fá",
+    "继位": "jì wèi",
+    "接替上一位君主，成为新的君主。": "jiē tì shàng yī wèi jūn zhǔ chéng wéi xīn de jūn zhǔ",
+    "拥立": "yōng lì",
+    "支持某个人登上君主的位置。": "zhī chí mǒu gè rén dēng shàng jūn zhǔ de wèi zhì",
+    "国舅": "guó jiù",
+    "这里指皇帝的舅舅。刘辩的母亲何太后是何进的妹妹。": "zhè lǐ zhǐ huáng dì de jiù jiu liú biàn de mǔ qin hé tài hòu shì hé jìn de mèi mei",
+    "袁绍盼着各地将领进京，陈琳却害怕他们进京。两人各自盯着谁？": "yuán shào pàn zhe gè dì jiàng lǐng jìn jīng chén lín què hài pà tā men jìn jīng liǎng rén gè zì dīng zhe shéi",
+    "袁绍盯着何太后，觉得大军一到，她就不得不答应。陈琳盯着带兵的将领，担心他们进京后各行其是。何进能叫他们来，将来却未必能叫他们走。": "yuán shào dīng zhe hé tài hòu jué de dà jūn yī dào tā jiù bù dé bù dā ying chén lín dīng zhe dài bīng de jiàng lǐng dān xīn tā men jìn jīng hòu gè xíng qí shì hé jìn néng jiào tā men lái jiāng lái què wèi bì néng jiào tā men zǒu"
+  }
+}

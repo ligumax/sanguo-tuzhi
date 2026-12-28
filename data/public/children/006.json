@@ -1,0 +1,347 @@
+{
+  "number": 6,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "这六幕故事根据《三国演义》第六回改写。保留董卓强迫迁都、曹操追击、孙坚发现传国玉玺以及联军分裂等主要情节。第三幕把曹洪扶曹操过河和夏侯兄弟后来赶到接应的场面画在一起。",
+  "characterNames": {
+    "zhang-fei": "张飞",
+    "sun-jian": "孙坚",
+    "yuan-shu": "袁术",
+    "dong-zhuo": "董卓",
+    "cao-cao": "曹操",
+    "cao-hong": "曹洪",
+    "yuan-shao": "袁绍",
+    "liu-biao": "刘表"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "张飞冲不上虎牢关",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "zhang-fei",
+        "sun-jian",
+        "yuan-shu"
+      ],
+      "paragraphs": [
+        "张飞冲到虎牢关下，箭和石块雨点般落下来，根本近不了关门。他只好退回。八路诸侯来给三兄弟庆功，袁绍传令孙坚进兵。",
+        "孙坚先带着程普、黄盖去找袁术。他拿手杖在地上画着，质问道：“我跟董卓又没私仇。我在前面冒着箭雨拼命，你却听信谗言，扣着军粮，害我吃了败仗。你怎么过意得去？”袁术无言以对，处死了当初劝他扣粮的人，向孙坚赔罪。",
+        "孙坚刚回到营里，董卓派来的李傕就来提亲，想让董卓的女儿嫁给孙坚的儿子。孙坚大怒：“他害得朝廷大乱，我怎能跟他结亲！”"
+      ],
+      "words": [
+        {
+          "term": "庆功",
+          "meaning": "一起庆祝打了胜仗、立了功。"
+        },
+        {
+          "term": "谗言",
+          "meaning": "为了害人，故意在别人面前说的坏话。"
+        },
+        {
+          "term": "提亲",
+          "meaning": "替一方到另一方家里说亲，商量结婚的事。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/006/scene-01.webp",
+        "alt": "儿童绘本插画：孙坚在营帐中质问袁术，手杖指向地上的军粮图，袁术神情尴尬",
+        "caption": "第1幕 · 孙坚质问袁术 · 据小说创作",
+        "characters": [
+          "sun-jian",
+          "yuan-shu"
+        ]
+      },
+      "question": "孙坚刚受了盟友的委屈，董卓这时候来提亲，为什么还是碰了钉子？",
+      "insight": "孙坚讲了两次自己为什么打这场仗。他对袁术说，自己跟董卓没有私仇。他对李傕说，董卓搅乱了朝廷。盟友亏待他，让他生气，却没让他改变出兵的理由。"
+    },
+    {
+      "section": 2,
+      "title": "洛阳城被大火吞没",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "dong-zhuo"
+      ],
+      "paragraphs": [
+        "吕布刚打了败仗，李儒劝董卓把都城从洛阳迁到西边的长安。董卓说，长安有关口可守，盖宫殿也快。大臣杨彪却担心百姓：“让天下乱起来很容易，要再安定下来可就难了。”",
+        "劝阻迁都的官员，有的被免职，有的丢了性命。董卓限令第二天就走。他派兵抢夺富户的财物，又强迫洛阳百姓离城。路上每走过一队百姓，紧跟着就是一队士兵，哭声一路不断。",
+        "临走，董卓下令放火。民房、宫殿、宗庙都烧了起来。他又派吕布去挖皇陵，抢走财宝，押着皇帝和后妃往长安去了。"
+      ],
+      "words": [
+        {
+          "term": "迁都",
+          "meaning": "把国家的都城从一个地方搬到另一个地方。"
+        },
+        {
+          "term": "免职",
+          "meaning": "不再让一个人担任原来的职务。"
+        },
+        {
+          "term": "宗庙",
+          "meaning": "古代供奉祖先、举行祭礼的地方，这里指皇家的祖庙。"
+        },
+        {
+          "term": "皇陵",
+          "meaning": "古代皇帝的陵墓。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/006/scene-02.webp",
+        "alt": "儿童绘本插画：董卓的军队押着长长的百姓队伍离开洛阳，身后的宫殿和城楼燃起大火",
+        "caption": "第2幕 · 董卓强迫迁都 · 据小说创作"
+      },
+      "question": "董卓说盖宫殿用不了一个月，杨彪说的“难”，也是指盖房子吗？",
+      "insight": "董卓算的是木料、砖瓦多久能运来。杨彪担心的是离家的人怎样重新生活。后面那支一队百姓、一队士兵的队伍，让人看见谁在承受迁都的代价。"
+    },
+    {
+      "section": 3,
+      "title": "曹操独自追了上去",
+      "originalSections": [
+        2,
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "cao-hong"
+      ],
+      "paragraphs": [
+        "孙坚先入汜水关，刘备三兄弟攻进虎牢关。众人赶到洛阳，孙坚忙着救火。曹操催袁绍追击董卓。袁绍说兵马太累，各路诸侯也不肯动，曹操就领自己的一万多人连夜追去。",
+        "到了荥阳，吕布迎战，左右又杀出两路人马。曹操败退，刚要埋锅做饭，徐荣的伏兵又到了！曹操肩膀中箭，战马倒地。曹洪赶来，把自己的马让给他，拖着刀跟在后面跑。",
+        "前面大河拦路，曹洪又背起曹操渡河。天亮后，徐荣从上游追来，幸好夏侯惇、夏侯渊及时赶到。曹操收拢残兵，只剩五百多人。"
+      ],
+      "words": [
+        {
+          "term": "追击",
+          "meaning": "跟在退走的队伍后面继续进攻。"
+        },
+        {
+          "term": "伏兵",
+          "meaning": "事先藏起来，等对方到来再出击的军队。"
+        },
+        {
+          "term": "收拢",
+          "meaning": "把散在各处的人重新聚到一起。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/006/scene-03.webp",
+        "alt": "儿童绘本插画：曹洪背着受伤的曹操渡河，夏侯兄弟在河岸阻挡追兵",
+        "caption": "第3幕 · 曹洪背曹操渡河 · 据小说创作"
+      },
+      "question": "徐荣早已埋伏在荥阳城外，曹操头一次经过时，他为什么让路？",
+      "insight": "李儒算准，追兵去的时候劲头足，退回来时却可能刚打了败仗。徐荣一直等到曹军败退、停下来准备做饭才冲出。曹操来时走得越顺，回去就越难料到这里有埋伏。"
+    },
+    {
+      "section": 4,
+      "title": "井里捞出一枚玉玺",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "sun-jian"
+      ],
+      "paragraphs": [
+        "孙坚扑灭宫里的余火，让士兵清扫瓦砾，重新封好被挖开的陵墓。夜里，他坐在帐外，望着空荡荡的京城，忍不住落了泪。忽听士兵指着殿南喊：“井里有五色光！”",
+        "火把点起来了。士兵从井里打捞出一位穿着宫装、已经去世的女子。她颈上挂着锦囊，里面有只上了金锁的红匣子。打开一看，竟是一枚玉印，一角用黄金补过，刻着八个字，“受命于天，既寿永昌”。",
+        "程普认出这是失踪的传国玉玺，劝孙坚赶快回江东。孙坚吩咐大家保密。可当天夜里，就有个士兵溜出去，把消息报给了袁绍。"
+      ],
+      "words": [
+        {
+          "term": "瓦砾",
+          "meaning": "破碎的砖瓦和小石块。"
+        },
+        {
+          "term": "锦囊",
+          "meaning": "用带花纹的丝织物缝成的小袋子。"
+        },
+        {
+          "term": "匣子",
+          "meaning": "装物件的小盒子。"
+        },
+        {
+          "term": "传国玉玺",
+          "meaning": "故事中一代代皇帝传下来的玉印，象征皇帝的权力。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/006/scene-04.webp",
+        "alt": "儿童绘本插画：夜色中孙坚和程普借着火把查看从井里捞出的玉玺，周围是烧毁的宫殿瓦砾",
+        "caption": "第4幕 · 孙坚发现传国玉玺 · 据小说创作"
+      },
+      "question": "一枚玉印缺了角，为什么反倒更容易认出它来？",
+      "insight": "程普讲过这枚玉玺的来历。相传它曾被摔掉一角，后来用黄金补好。独特的金角，再加上八个刻字，就像两条能互相印证的线索。第三回皇帝回宫时，失踪的正是这件宝物。"
+    },
+    {
+      "section": 5,
+      "title": "同盟散了",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "sun-jian",
+        "yuan-shao",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "第二天，孙坚向袁绍告辞：“我病了，想回长沙。”袁绍笑道：“我知道，你害的是传国玉玺这场病！”他要孙坚交出玉玺，等打败董卓再还给朝廷。",
+        "孙坚指天发誓，说自己没有私藏玉玺。袁绍叫出报信的士兵：“打捞的时候，他在不在？”孙坚拔剑要杀那人，两边的将领也拔出了刀剑。众人急忙劝开。孙坚拔营就走，袁绍连夜写信，请荆州的刘表半路拦截。",
+        "次日，战败的曹操回来了。他说起原先打算怎样分兵守住各处要道，袁绍等人无言以对。曹操失望地去了扬州，其他队伍也陆续散了。"
+      ],
+      "words": [
+        {
+          "term": "告辞",
+          "meaning": "向主人道别，准备离开。"
+        },
+        {
+          "term": "私藏",
+          "meaning": "把本该交出的东西偷偷藏在自己手里。"
+        },
+        {
+          "term": "拔营",
+          "meaning": "收起帐篷，带着队伍离开营地。"
+        },
+        {
+          "term": "要道",
+          "meaning": "来往必须经过的重要道路。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/006/scene-05.webp",
+        "alt": "儿童绘本插画：孙坚和袁绍在营地中对峙，双方将领拔刀，曹操失望地转身离开",
+        "caption": "第5幕 · 讨董联军分开了 · 据小说创作"
+      },
+      "question": "孙坚一发誓，大家差点就信了他。袁绍为什么偏在这时叫出一个普通士兵？",
+      "insight": "诸侯没有亲眼见到打捞玉玺，那个士兵却在现场。孙坚见了他立刻拔剑，读者知道缘故，席上的诸侯也有了重新判断的机会。"
+    },
+    {
+      "section": 6,
+      "title": "玉玺带来了新的追兵",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "sun-jian",
+        "liu-biao"
+      ],
+      "paragraphs": [
+        "刘表收到袁绍的信，派蒯越和蔡瑁带一万人拦住去路。蒯越高声说：“留下传国之宝，就放你过去！”孙坚命黄盖迎战。黄盖一鞭打中蔡瑁胸前的护心镜，蔡瑁掉头就走，孙坚趁机冲过了两地交界的路口。",
+        "山后金鼓齐鸣，刘表亲自来了。孙坚在马上行礼，又发了一遍誓：“我若拿了玉玺，叫我死在刀箭之下！”刘表说：“要我信你也行，让我搜一搜随军的行李。”",
+        "孙坚大怒，正要交手，刘表却往后退了。孙坚纵马去追。突然，两山背后伏兵齐出，蒯越、蔡瑁又从后面赶到，把他围在当中。"
+      ],
+      "words": [
+        {
+          "term": "护心镜",
+          "meaning": "古代铠甲胸前用来防护要害的一块金属片。"
+        },
+        {
+          "term": "金鼓",
+          "meaning": "军中用来传递号令的锣、鼓等器具。"
+        },
+        {
+          "term": "纵马",
+          "meaning": "放开缰绳让马快跑。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/006/scene-06.webp",
+        "alt": "儿童绘本插画：孙坚骑马进入山谷，前后两边突然出现刘表的伏兵，旗帜堵住道路",
+        "caption": "第6幕 · 孙坚被围在山谷 · 据小说创作"
+      },
+      "question": "刚才还是孙坚冲过了拦截，怎么一转眼就成了他被包围？",
+      "insight": "蔡瑁后退，孙坚冲过了第一道拦截。刘表再退，孙坚跟着往前追，身后的蒯越、蔡瑁却还能赶回来。把前后两支队伍的位置连起来，就看见孙坚是怎样进了包围圈的。"
+    }
+  ],
+  "pinyin": {
+    "焚金阙董卓行凶 匿玉玺孙坚背约": "fén jīn què dǒng zhuó xíng xiōng nì yù xǐ sūn jiān bèi yuē",
+    "张飞冲不上虎牢关": "zhāng fēi chōng bù shàng hǔ láo guān",
+    "孙坚质问袁术": "sūn jiān zhì wèn yuán shù",
+    "张飞冲到虎牢关下，箭和石块雨点般落下来，根本近不了关门。他只好退回。八路诸侯来给三兄弟庆功，袁绍传令孙坚进兵。": "zhāng fēi chōng dào hǔ láo guān xià jiàn hé shí kuài yǔ diǎn bān luò xià lái gēn běn jìn bù liǎo guān mén tā zhǐ hǎo tuì huí bā lù zhū hóu lái gěi sān xiōng dì qìng gōng yuán shào chuán lìng sūn jiān jìn bīng",
+    "孙坚先带着程普、黄盖去找袁术。他拿手杖在地上画着，质问道：“我跟董卓又没私仇。我在前面冒着箭雨拼命，你却听信谗言，扣着军粮，害我吃了败仗。你怎么过意得去？”袁术无言以对，处死了当初劝他扣粮的人，向孙坚赔罪。": "sūn jiān xiān dài zhe chéng pǔ huáng gài qù zhǎo yuán shù tā ná shǒu zhàng zài dì shàng huà zhe zhì wèn dào wǒ gēn dǒng zhuó yòu méi sī chóu wǒ zài qián miàn mào zhe jiàn yǔ pīn mìng nǐ què tīng xìn chán yán kòu zhe jūn liáng hài wǒ chī le bài zhàng nǐ zěn me guò yì de qù yuán shù wú yán yǐ duì chǔ sǐ le dāng chū quàn tā kòu liáng de rén xiàng sūn jiān péi zuì",
+    "孙坚刚回到营里，董卓派来的李傕就来提亲，想让董卓的女儿嫁给孙坚的儿子。孙坚大怒：“他害得朝廷大乱，我怎能跟他结亲！”": "sūn jiān gāng huí dào yíng lǐ dǒng zhuó pài lái de lǐ jué jiù lái tí qīn xiǎng ràng dǒng zhuó de nǚ ér jià gěi sūn jiān de ér zi sūn jiān dà nù tā hài de cháo tíng dà luàn wǒ zěn néng gēn tā jié qīn",
+    "庆功": "qìng gōng",
+    "一起庆祝打了胜仗、立了功。": "yī qǐ qìng zhù dǎ le shèng zhàng lì le gōng",
+    "谗言": "chán yán",
+    "为了害人，故意在别人面前说的坏话。": "wèi le hài rén gù yì zài bié rén miàn qián shuō de huài huà",
+    "提亲": "tí qīn",
+    "替一方到另一方家里说亲，商量结婚的事。": "tì yī fāng dào lìng yī fāng jiā lǐ shuō qīn shāng liang jié hūn de shì",
+    "孙坚刚受了盟友的委屈，董卓这时候来提亲，为什么还是碰了钉子？": "sūn jiān gāng shòu le méng yǒu de wěi qu dǒng zhuó zhè shí hou lái tí qīn wèi shén me hái shì pèng le dīng zi",
+    "孙坚讲了两次自己为什么打这场仗。他对袁术说，自己跟董卓没有私仇。他对李傕说，董卓搅乱了朝廷。盟友亏待他，让他生气，却没让他改变出兵的理由。": "sūn jiān jiǎng le liǎng cì zì jǐ wèi shén me dǎ zhè chǎng zhàng tā duì yuán shù shuō zì jǐ gēn dǒng zhuó méi yǒu sī chóu tā duì lǐ jué shuō dǒng zhuó jiǎo luàn le cháo tíng méng yǒu kuī dài tā ràng tā shēng qì què méi ràng tā gǎi biàn chū bīng de lǐ yóu",
+    "洛阳城被大火吞没": "luò yáng chéng bèi dà huǒ tūn mò",
+    "董卓强迫迁都": "dǒng zhuó qiǎng pò qiān dū",
+    "吕布刚打了败仗，李儒劝董卓把都城从洛阳迁到西边的长安。董卓说，长安有关口可守，盖宫殿也快。大臣杨彪却担心百姓：“让天下乱起来很容易，要再安定下来可就难了。”": "lǚ bù gāng dǎ le bài zhàng lǐ rú quàn dǒng zhuó bǎ dū chéng cóng luò yáng qiān dào xī biān de cháng ān dǒng zhuó shuō cháng ān yǒu guān kǒu kě shǒu gài gōng diàn yě kuài dà chén yáng biāo què dān xīn bǎi xìng ràng tiān xià luàn qǐ lái hěn róng yì yào zài ān dìng xià lái kě jiù nán le",
+    "劝阻迁都的官员，有的被免职，有的丢了性命。董卓限令第二天就走。他派兵抢夺富户的财物，又强迫洛阳百姓离城。路上每走过一队百姓，紧跟着就是一队士兵，哭声一路不断。": "quàn zǔ qiān dū de guān yuán yǒu de bèi miǎn zhí yǒu de diū le xìng mìng dǒng zhuó xiàn lìng dì èr tiān jiù zǒu tā pài bīng qiǎng duó fù hù de cái wù yòu qiǎng pò luò yáng bǎi xìng lí chéng lù shàng měi zǒu guò yī duì bǎi xìng jǐn gēn zhe jiù shì yī duì shì bīng kū shēng yī lù bù duàn",
+    "临走，董卓下令放火。民房、宫殿、宗庙都烧了起来。他又派吕布去挖皇陵，抢走财宝，押着皇帝和后妃往长安去了。": "lín zǒu dǒng zhuó xià lìng fàng huǒ mín fáng gōng diàn zōng miào dōu shāo le qǐ lái tā yòu pài lǚ bù qù wā huáng líng qiǎng zǒu cái bǎo yā zhe huáng dì hé hòu fēi wǎng cháng ān qù le",
+    "迁都": "qiān dū",
+    "把国家的都城从一个地方搬到另一个地方。": "bǎ guó jiā de dū chéng cóng yī gè dì fāng bān dào lìng yī gè dì fāng",
+    "免职": "miǎn zhí",
+    "不再让一个人担任原来的职务。": "bù zài ràng yī gè rén dān rèn yuán lái de zhí wù",
+    "宗庙": "zōng miào",
+    "古代供奉祖先、举行祭礼的地方，这里指皇家的祖庙。": "gǔ dài gòng fèng zǔ xiān jǔ xíng jì lǐ de dì fāng zhè lǐ zhǐ huáng jiā de zǔ miào",
+    "皇陵": "huáng líng",
+    "古代皇帝的陵墓。": "gǔ dài huáng dì de líng mù",
+    "董卓说盖宫殿用不了一个月，杨彪说的“难”，也是指盖房子吗？": "dǒng zhuó shuō gài gōng diàn yòng bù liǎo yī gè yuè yáng biāo shuō de nán yě shì zhǐ gài fáng zi ma",
+    "董卓算的是木料、砖瓦多久能运来。杨彪担心的是离家的人怎样重新生活。后面那支一队百姓、一队士兵的队伍，让人看见谁在承受迁都的代价。": "dǒng zhuó suàn de shì mù liào zhuān wǎ duō jiǔ néng yùn lái yáng biāo dān xīn de shì lí jiā de rén zěn yàng chóng xīn shēng huó hòu miàn nà zhī yī duì bǎi xìng yī duì shì bīng de duì wu ràng rén kàn jiàn shéi zài chéng shòu qiān dū de dài jià",
+    "曹操独自追了上去": "cáo cāo dú zì zhuī le shàng qù",
+    "曹洪背曹操渡河": "cáo hóng bēi cáo cāo dù hé",
+    "孙坚先入汜水关，刘备三兄弟攻进虎牢关。众人赶到洛阳，孙坚忙着救火。曹操催袁绍追击董卓。袁绍说兵马太累，各路诸侯也不肯动，曹操就领自己的一万多人连夜追去。": "sūn jiān xiān rù sì shuǐ guān liú bèi sān xiōng dì gōng jìn hǔ láo guān zhòng rén gǎn dào luò yáng sūn jiān máng zhe jiù huǒ cáo cāo cuī yuán shào zhuī jī dǒng zhuó yuán shào shuō bīng mǎ tài lèi gè lù zhū hóu yě bù kěn dòng cáo cāo jiù lǐng zì jǐ de yī wàn duō rén lián yè zhuī qù",
+    "到了荥阳，吕布迎战，左右又杀出两路人马。曹操败退，刚要埋锅做饭，徐荣的伏兵又到了！曹操肩膀中箭，战马倒地。曹洪赶来，把自己的马让给他，拖着刀跟在后面跑。": "dào le xíng yáng lǚ bù yíng zhàn zuǒ yòu yòu shā chū liǎng lù rén mǎ cáo cāo bài tuì gāng yào mái guō zuò fàn xú róng de fú bīng yòu dào le cáo cāo jiān bǎng zhòng jiàn zhàn mǎ dǎo dì cáo hóng gǎn lái bǎ zì jǐ de mǎ ràng gěi tā tuō zhe dāo gēn zài hòu miàn pǎo",
+    "前面大河拦路，曹洪又背起曹操渡河。天亮后，徐荣从上游追来，幸好夏侯惇、夏侯渊及时赶到。曹操收拢残兵，只剩五百多人。": "qián miàn dà hé lán lù cáo hóng yòu bēi qǐ cáo cāo dù hé tiān liàng hòu xú róng cóng shàng yóu zhuī lái xìng hǎo xià hóu dūn xià hóu yuān jí shí gǎn dào cáo cāo shōu lǒng cán bīng zhǐ shèng wǔ bǎi duō rén",
+    "追击": "zhuī jī",
+    "跟在退走的队伍后面继续进攻。": "gēn zài tuì zǒu de duì wu hòu miàn jì xù jìn gōng",
+    "伏兵": "fú bīng",
+    "事先藏起来，等对方到来再出击的军队。": "shì xiān cáng qǐ lái děng duì fāng dào lái zài chū jī de jūn duì",
+    "收拢": "shōu lǒng",
+    "把散在各处的人重新聚到一起。": "bǎ sàn zài gè chù de rén chóng xīn jù dào yī qǐ",
+    "徐荣早已埋伏在荥阳城外，曹操头一次经过时，他为什么让路？": "xú róng zǎo yǐ mái fú zài xíng yáng chéng wài cáo cāo tóu yī cì jīng guò shí tā wèi shén me ràng lù",
+    "李儒算准，追兵去的时候劲头足，退回来时却可能刚打了败仗。徐荣一直等到曹军败退、停下来准备做饭才冲出。曹操来时走得越顺，回去就越难料到这里有埋伏。": "lǐ rú suàn zhǔn zhuī bīng qù de shí hou jìn tóu zú tuì huí lái shí què kě néng gāng dǎ le bài zhàng xú róng yī zhí děng dào cáo jūn bài tuì tíng xià lái zhǔn bèi zuò fàn cái chōng chū cáo cāo lái shí zǒu de yuè shùn huí qù jiù yuè nán liào dào zhè lǐ yǒu mái fú",
+    "井里捞出一枚玉玺": "jǐng lǐ lāo chū yī méi yù xǐ",
+    "孙坚发现传国玉玺": "sūn jiān fā xiàn chuán guó yù xǐ",
+    "孙坚扑灭宫里的余火，让士兵清扫瓦砾，重新封好被挖开的陵墓。夜里，他坐在帐外，望着空荡荡的京城，忍不住落了泪。忽听士兵指着殿南喊：“井里有五色光！”": "sūn jiān pū miè gōng lǐ de yú huǒ ràng shì bīng qīng sǎo wǎ lì chóng xīn fēng hǎo bèi wā kāi de líng mù yè lǐ tā zuò zài zhàng wài wàng zhe kōng dàng dàng de jīng chéng rěn bù zhù luò le lèi hū tīng shì bīng zhǐ zhe diàn nán hǎn jǐng lǐ yǒu wǔ sè guāng",
+    "火把点起来了。士兵从井里打捞出一位穿着宫装、已经去世的女子。她颈上挂着锦囊，里面有只上了金锁的红匣子。打开一看，竟是一枚玉印，一角用黄金补过，刻着八个字，“受命于天，既寿永昌”。": "huǒ bǎ diǎn qǐ lái le shì bīng cóng jǐng lǐ dǎ lāo chū yī wèi chuān zhe gōng zhuāng yǐ jīng qù shì de nǚ zǐ tā jǐng shàng guà zhe jǐn náng lǐ miàn yǒu zhī shàng le jīn suǒ de hóng xiá zi dǎ kāi yī kàn jìng shì yī méi yù yìn yī jiǎo yòng huáng jīn bǔ guò kè zhe bā gè zì shòu mìng yú tiān jì shòu yǒng chāng",
+    "程普认出这是失踪的传国玉玺，劝孙坚赶快回江东。孙坚吩咐大家保密。可当天夜里，就有个士兵溜出去，把消息报给了袁绍。": "chéng pǔ rèn chū zhè shì shī zōng de chuán guó yù xǐ quàn sūn jiān gǎn kuài huí jiāng dōng sūn jiān fēn fu dà jiā bǎo mì kě dàng tiān yè lǐ jiù yǒu gè shì bīng liū chū qù bǎ xiāo xi bào gěi le yuán shào",
+    "瓦砾": "wǎ lì",
+    "破碎的砖瓦和小石块。": "pò suì de zhuān wǎ hé xiǎo shí kuài",
+    "锦囊": "jǐn náng",
+    "用带花纹的丝织物缝成的小袋子。": "yòng dài huā wén de sī zhī wù féng chéng de xiǎo dài zi",
+    "匣子": "xiá zi",
+    "装物件的小盒子。": "zhuāng wù jiàn de xiǎo hé zi",
+    "传国玉玺": "chuán guó yù xǐ",
+    "故事中一代代皇帝传下来的玉印，象征皇帝的权力。": "gù shì zhōng yī dài dài huáng dì chuán xià lái de yù yìn xiàng zhēng huáng dì de quán lì",
+    "一枚玉印缺了角，为什么反倒更容易认出它来？": "yī méi yù yìn quē le jiǎo wèi shén me fǎn dào gèng róng yì rèn chū tā lái",
+    "程普讲过这枚玉玺的来历。相传它曾被摔掉一角，后来用黄金补好。独特的金角，再加上八个刻字，就像两条能互相印证的线索。第三回皇帝回宫时，失踪的正是这件宝物。": "chéng pǔ jiǎng guò zhè méi yù xǐ de lái lì xiāng chuán tā céng bèi shuāi diào yī jiǎo hòu lái yòng huáng jīn bǔ hǎo dú tè de jīn jiǎo zài jiā shàng bā gè kè zì jiù xiàng liǎng tiáo néng hù xiāng yìn zhèng de xiàn suǒ dì sān huí huáng dì huí gōng shí shī zōng de zhèng shì zhè jiàn bǎo wù",
+    "同盟散了": "tóng méng sàn le",
+    "讨董联军分开了": "tǎo dǒng lián jūn fēn kāi le",
+    "第二天，孙坚向袁绍告辞：“我病了，想回长沙。”袁绍笑道：“我知道，你害的是传国玉玺这场病！”他要孙坚交出玉玺，等打败董卓再还给朝廷。": "dì èr tiān sūn jiān xiàng yuán shào gào cí wǒ bìng le xiǎng huí cháng shā yuán shào xiào dào wǒ zhī dào nǐ hài de shì chuán guó yù xǐ zhè chǎng bìng tā yào sūn jiān jiāo chū yù xǐ děng dǎ bài dǒng zhuó zài huán gěi cháo tíng",
+    "孙坚指天发誓，说自己没有私藏玉玺。袁绍叫出报信的士兵：“打捞的时候，他在不在？”孙坚拔剑要杀那人，两边的将领也拔出了刀剑。众人急忙劝开。孙坚拔营就走，袁绍连夜写信，请荆州的刘表半路拦截。": "sūn jiān zhǐ tiān fā shì shuō zì jǐ méi yǒu sī cáng yù xǐ yuán shào jiào chū bào xìn de shì bīng dǎ lāo de shí hou tā zài bù zài sūn jiān bá jiàn yào shā nà rén liǎng biān de jiàng lǐng yě bá chū le dāo jiàn zhòng rén jí máng quàn kāi sūn jiān bá yíng jiù zǒu yuán shào lián yè xiě xìn qǐng jīng zhōu de liú biǎo bàn lù lán jié",
+    "次日，战败的曹操回来了。他说起原先打算怎样分兵守住各处要道，袁绍等人无言以对。曹操失望地去了扬州，其他队伍也陆续散了。": "cì rì zhàn bài de cáo cāo huí lái le tā shuō qǐ yuán xiān dǎ suan zěn yàng fēn bīng shǒu zhù gè chù yào dào yuán shào děng rén wú yán yǐ duì cáo cāo shī wàng de qù le yáng zhōu qí tā duì wu yě lù xù sàn le",
+    "告辞": "gào cí",
+    "向主人道别，准备离开。": "xiàng zhǔ rén dào bié zhǔn bèi lí kāi",
+    "私藏": "sī cáng",
+    "把本该交出的东西偷偷藏在自己手里。": "bǎ běn gāi jiāo chū de dōng xi tōu tōu cáng zài zì jǐ shǒu lǐ",
+    "拔营": "bá yíng",
+    "收起帐篷，带着队伍离开营地。": "shōu qǐ zhàng peng dài zhe duì wu lí kāi yíng dì",
+    "要道": "yào dào",
+    "来往必须经过的重要道路。": "lái wǎng bì xū jīng guò de zhòng yào dào lù",
+    "孙坚一发誓，大家差点就信了他。袁绍为什么偏在这时叫出一个普通士兵？": "sūn jiān yī fā shì dà jiā chà diǎn jiù xìn le tā yuán shào wèi shén me piān zài zhè shí jiào chū yī gè pǔ tōng shì bīng",
+    "诸侯没有亲眼见到打捞玉玺，那个士兵却在现场。孙坚见了他立刻拔剑，读者知道缘故，席上的诸侯也有了重新判断的机会。": "zhū hóu méi yǒu qīn yǎn jiàn dào dǎ lāo yù xǐ nà ge shì bīng què zài xiàn chǎng sūn jiān jiàn le tā lì kè bá jiàn dú zhě zhī dào yuán gù xí shàng de zhū hóu yě yǒu le chóng xīn pàn duàn de jī huì",
+    "玉玺带来了新的追兵": "yù xǐ dài lái le xīn de zhuī bīng",
+    "孙坚被围在山谷": "sūn jiān bèi wéi zài shān gǔ",
+    "刘表收到袁绍的信，派蒯越和蔡瑁带一万人拦住去路。蒯越高声说：“留下传国之宝，就放你过去！”孙坚命黄盖迎战。黄盖一鞭打中蔡瑁胸前的护心镜，蔡瑁掉头就走，孙坚趁机冲过了两地交界的路口。": "liú biǎo shōu dào yuán shào de xìn pài kuǎi yuè hé cài mào dài yī wàn rén lán zhù qù lù kuǎi yuè gāo shēng shuō liú xià chuán guó zhī bǎo jiù fàng nǐ guò qù sūn jiān mìng huáng gài yíng zhàn huáng gài yī biān dǎ zhòng cài mào xiōng qián de hù xīn jìng cài mào diào tóu jiù zǒu sūn jiān chèn jī chōng guò le liǎng dì jiāo jiè de lù kǒu",
+    "山后金鼓齐鸣，刘表亲自来了。孙坚在马上行礼，又发了一遍誓：“我若拿了玉玺，叫我死在刀箭之下！”刘表说：“要我信你也行，让我搜一搜随军的行李。”": "shān hòu jīn gǔ qí míng liú biǎo qīn zì lái le sūn jiān zài mǎ shàng xíng lǐ yòu fā le yī biàn shì wǒ ruò ná le yù xǐ jiào wǒ sǐ zài dāo jiàn zhī xià liú biǎo shuō yào wǒ xìn nǐ yě xíng ràng wǒ sōu yī sōu suí jūn de xíng lǐ",
+    "孙坚大怒，正要交手，刘表却往后退了。孙坚纵马去追。突然，两山背后伏兵齐出，蒯越、蔡瑁又从后面赶到，把他围在当中。": "sūn jiān dà nù zhèng yào jiāo shǒu liú biǎo què wǎng hòu tuì le sūn jiān zòng mǎ qù zhuī tū rán liǎng shān bèi hòu fú bīng qí chū kuǎi yuè cài mào yòu cóng hòu miàn gǎn dào bǎ tā wéi zài dāng zhōng",
+    "护心镜": "hù xīn jìng",
+    "古代铠甲胸前用来防护要害的一块金属片。": "gǔ dài kǎi jiǎ xiōng qián yòng lái fáng hù yào hài de yī kuài jīn shǔ piàn",
+    "金鼓": "jīn gǔ",
+    "军中用来传递号令的锣、鼓等器具。": "jūn zhōng yòng lái chuán dì hào lìng de luó gǔ děng qì jù",
+    "纵马": "zòng mǎ",
+    "放开缰绳让马快跑。": "fàng kāi jiāng shéng ràng mǎ kuài pǎo",
+    "刚才还是孙坚冲过了拦截，怎么一转眼就成了他被包围？": "gāng cái hái shì sūn jiān chōng guò le lán jié zěn me yī zhuǎn yǎn jiù chéng le tā bèi bāo wéi",
+    "蔡瑁后退，孙坚冲过了第一道拦截。刘表再退，孙坚跟着往前追，身后的蒯越、蔡瑁却还能赶回来。把前后两支队伍的位置连起来，就看见孙坚是怎样进了包围圈的。": "cài mào hòu tuì sūn jiān chōng guò le dì yī dào lán jié liú biǎo zài tuì sūn jiān gēn zhe wǎng qián zhuī shēn hòu de kuǎi yuè cài mào què hái néng gǎn huí lái bǎ qián hòu liǎng zhī duì wu de wèi zhì lián qǐ lái jiù kàn jiàn sūn jiān shì zěn yàng jìn le bāo wéi quān de"
+  }
+}

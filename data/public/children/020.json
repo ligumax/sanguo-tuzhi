@@ -1,0 +1,533 @@
+{
+  "number": 20,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第20回改写。刘皇叔的称呼和衣带诏都按本回小说写法改写。保留许田围猎对献帝和董承的影响。",
+  "characterNames": {
+    "cao-cao": "曹操",
+    "zhang-liao": "张辽",
+    "liu-bei": "刘备",
+    "guan-yu": "关羽",
+    "zang-ba": "臧霸",
+    "emperor-xian": "汉献帝",
+    "che-zhou": "车胄",
+    "xun-yu": "荀彧",
+    "yang-biao": "杨彪",
+    "kong-rong": "孔融",
+    "zhao-yan": "赵彦",
+    "cheng-yu": "程昱",
+    "zhang-fei": "张飞",
+    "empress-fu": "伏皇后",
+    "fu-wan": "伏完",
+    "dong-cheng": "董承",
+    "wang-zifu": "王子服",
+    "chong-ji": "种辑",
+    "wu-shuo": "吴硕",
+    "wu-zilan": "吴子兰",
+    "ma-teng": "马腾"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "两个人替张辽说话",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "cao-cao",
+        "zhang-liao",
+        "liu-bei",
+        "guan-yu",
+        "zang-ba"
+      ],
+      "paragraphs": [
+        "白门楼上，拉住曹操胳膊的是刘备，跪在他面前的是关羽。刘备说：“这样一片赤心的人，正该留下！”关羽说：“我知道张辽讲忠义，愿拿性命替他担保。”",
+        "曹操扔下剑，笑着说：“我也知道文远忠义，刚才逗他罢了！”文远是张辽的字。曹操亲手替他松绑，脱下自己的衣裳给他披上，又请他坐上座。",
+        "张辽深受感动，愿意归顺。曹操封他做中郎将，又让他去劝吕布的旧部臧霸。臧霸听说吕布已死，张辽也已归顺，便领着部下来见曹操，又帮着劝来了好几位将领。"
+      ],
+      "words": [
+        {
+          "term": "赤心",
+          "meaning": "真诚、忠实的心。"
+        },
+        {
+          "term": "担保",
+          "meaning": "用自己的信用保证别人值得相信。"
+        },
+        {
+          "term": "上座",
+          "meaning": "留给尊贵客人的座位。"
+        },
+        {
+          "term": "中郎将",
+          "meaning": "古代武官名，这里是曹操授给张辽的军职。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/020/scene-01.webp",
+        "alt": "儿童绘本插画，曹操亲自为张辽解绳，刘备、关羽在一旁。",
+        "caption": "第1幕 · 两个人替张辽说话 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "zhang-liao",
+          "liu-bei",
+          "guan-yu"
+        ]
+      },
+      "question": "回想小沛西门那一面，关羽怎么肯拿性命替张辽担保？",
+      "insight": "当时关羽问张辽为什么跟着吕布，张辽低头不语，后来还主动退兵。关羽那时就觉得他重情义。今天他把自己的判断，当着曹操的面说了出来。"
+    },
+    {
+      "section": 2,
+      "title": "为什么叫他刘皇叔",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "emperor-xian",
+        "liu-bei",
+        "cao-cao",
+        "che-zhou",
+        "xun-yu"
+      ],
+      "paragraphs": [
+        "曹操带兵经过徐州。百姓拦在路上，请他留下刘备来管徐州。曹操说：“等他见过天子，受了封赏，再回来也不迟。”他留下车胄暂管徐州，把刘备安顿在自己府邸附近。",
+        "第二天，汉献帝问刘备祖上是谁。刘备说自己是中山靖王的后人。皇帝叫人取来皇家的家谱，一代代往下念。照小说里排出的辈分，刘备竟是皇帝的叔辈！从此，大家都叫他刘皇叔。",
+        "汉献帝暗自高兴，总算有个亲人能帮自己了。他请刘备到偏殿叙亲。荀彧却替曹操担心。曹操说：“刘备就住在我眼皮底下，怕什么？”"
+      ],
+      "words": [
+        {
+          "term": "府邸",
+          "meaning": "旧时高官居住的大宅子。"
+        },
+        {
+          "term": "家谱",
+          "meaning": "记录一个家族里谁是谁的长辈、晚辈的册子。"
+        },
+        {
+          "term": "辈分",
+          "meaning": "一个人在家族里属于哪一代。"
+        },
+        {
+          "term": "偏殿",
+          "meaning": "正殿旁边的殿堂。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/020/scene-02.webp",
+        "alt": "儿童绘本插画，献帝和刘备在案前叙话，面前摊开了家谱。",
+        "caption": "第2幕 · 为什么叫他刘皇叔 · 据小说创作",
+        "characters": [
+          "emperor-xian",
+          "liu-bei"
+        ]
+      },
+      "question": "皇帝认了叔叔，怎么汉献帝和曹操都觉得这事对自己有利？",
+      "insight": "汉献帝盼着有个亲人能帮自己拿主意。曹操却想，刘备既成了皇叔，自己再拿皇帝的诏令去调动他，他就更难推辞了。"
+    },
+    {
+      "section": 3,
+      "title": "有话也不敢说",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "yang-biao",
+        "kong-rong",
+        "zhao-yan",
+        "cheng-yu",
+        "emperor-xian"
+      ],
+      "paragraphs": [
+        "太尉杨彪和袁术是亲戚。曹操担心他在许都暗中接应袁家，就叫人诬告他和袁术勾结，把他关进牢里。",
+        "孔融当面问曹操：“难道只因为他跟袁家是亲戚，就能定他的罪吗？”曹操不得已放了杨彪，却免了他的官。赵彦又上书，指责曹操不听皇帝的命令，随意抓大臣。曹操大怒，竟把赵彦杀了。",
+        "满朝官员都害怕起来。程昱劝曹操趁机把更多大权抓到手里。曹操觉得，朝里还有许多人一心帮着汉献帝，得先看看他们的反应。他挑好骏马，备齐弓箭，请皇帝出城打猎。"
+      ],
+      "words": [
+        {
+          "term": "太尉",
+          "meaning": "古代朝廷里掌管军事的高级官员。"
+        },
+        {
+          "term": "诬告",
+          "meaning": "编造别人没做过的坏事去告发他。"
+        },
+        {
+          "term": "上书",
+          "meaning": "写成正式的文书，向皇帝陈述意见。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/020/scene-03.webp",
+        "alt": "儿童绘本插画，孔融当面为被关押的杨彪求情。",
+        "caption": "第3幕 · 有话也不敢说 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "kong-rong"
+        ]
+      },
+      "question": "孔融和赵彦都站出来说话了，为什么这一幕反而叫“有话也不敢说”？",
+      "insight": "孔融开口，杨彪被放了出来。赵彦接着指出抓人的不对，却丢了性命。其他大臣看在眼里，即使心里不服，也会担心自己是下一个。"
+    },
+    {
+      "section": 4,
+      "title": "大家在给谁喝彩",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "emperor-xian",
+        "cao-cao",
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "刘备带着关羽、张飞来到许田围场，一箭射中了兔子。草丛里又跑出一头鹿，汉献帝连射三箭都没射中，便叫曹操来试试。",
+        "曹操借来皇帝的弓箭，一箭射中鹿背。大臣们认出金箭，朝皇帝高呼“万岁”。曹操却催马挡在皇帝前面，迎着欢呼。众人一下变了脸色。",
+        "关羽提刀就要冲出去。刘备赶紧朝他摆手，使了个眼色。回去后，刘备才解释：“曹操跟皇帝只隔一个马头，四周又都是他的人。万一伤了皇帝呢？”",
+        "汉献帝回到宫里，流着泪向伏皇后诉说，自己连国家大事都做不了主。"
+      ],
+      "words": [
+        {
+          "term": "围场",
+          "meaning": "圈出一大片地方来围猎，这片地方就叫围场。"
+        },
+        {
+          "term": "万岁",
+          "meaning": "这里是臣子向皇帝欢呼、祝他长寿的称呼。"
+        },
+        {
+          "term": "使了个眼色",
+          "meaning": "没有开口，用眼神把意思传给别人。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/020/scene-04.webp",
+        "alt": "儿童绘本插画，许田围猎时，曹操骑马挡在献帝前面，刘备示意关羽别动。",
+        "caption": "第4幕 · 大家在给谁喝彩 · 据小说创作",
+        "characters": [
+          "emperor-xian",
+          "cao-cao",
+          "liu-bei",
+          "guan-yu"
+        ]
+      },
+      "question": "仔细分一分，箭是谁的？射箭的是谁？欢呼原本是送给谁的？",
+      "insight": "箭属于皇帝，射中鹿的是曹操。远处的人只认出箭，以为是皇帝射中的。“万岁”本来是喊给皇帝听的，曹操却抢到了皇帝前面。"
+    },
+    {
+      "section": 5,
+      "title": "皇帝送出一条玉带",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "emperor-xian",
+        "empress-fu",
+        "fu-wan",
+        "dong-cheng",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "伏皇后的父亲伏完说：“董承从前救过陛下，可以请他帮忙。可您身边到处是曹操的亲信，得想个隐秘的办法。”",
+        "汉献帝亲笔写下一道密诏，请伏皇后把它缝进玉带的紫色衬里。他自己穿上锦袍，系好玉带，这才召董承进宫。",
+        "到了功臣阁，汉献帝指着汉高祖两边的画像：“这两位是张良和萧何吧？”董承说：“是，他们帮高祖打下了天下。”汉献帝见随从离得远，低声说：“你也要像他们一样，站在我身边。”",
+        "他解下袍带，赏给董承，悄悄嘱咐：“回去要细看。”董承刚出宫门，就碰上了曹操！"
+      ],
+      "words": [
+        {
+          "term": "亲信",
+          "meaning": "得到一个人信任，常替他办事的人。"
+        },
+        {
+          "term": "密诏",
+          "meaning": "皇帝秘密发出的命令。"
+        },
+        {
+          "term": "玉带",
+          "meaning": "镶有玉饰的腰带。"
+        },
+        {
+          "term": "衬里",
+          "meaning": "衣物贴近身体那一面的布料。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/020/scene-05.webp",
+        "alt": "儿童绘本插画，献帝亲手把锦袍和玉带交给董承。",
+        "caption": "第5幕 · 皇帝送出一条玉带 · 据小说创作",
+        "characters": [
+          "emperor-xian",
+          "dong-cheng"
+        ]
+      },
+      "question": "已经把密诏藏进玉带，汉献帝为什么还要带董承去看画像？",
+      "insight": "明着说的是汉高祖身边的两位功臣，暗里说的是自己也需要这样的人。董承听懂了这层意思，才会留心皇帝特意送给他的袍带。"
+    },
+    {
+      "section": 6,
+      "title": "灯下露出一角绢",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "dong-cheng",
+        "cao-cao",
+        "emperor-xian"
+      ],
+      "paragraphs": [
+        "“解下玉带给我看看！”曹操看完玉带，又把锦袍举到太阳底下细看。他索性穿上袍，系好带，问董承：“把这两样送我，怎么样？”",
+        "董承先说不敢转送皇帝的赏赐。曹操追问，莫非里头有秘密？董承只好改口请他留下。曹操却笑着说是玩笑，把袍带还给了他。",
+        "夜深了，董承把袍带翻来覆去看了好几遍。玉带背面的针脚整整齐齐，哪里有东西？正犯困，一点灯花落下来，烧破了衬里，露出一角白绢。",
+        "他连忙拆开。是汉献帝亲笔写的密诏！皇帝要他找忠心可靠的人，一起除掉曹操。"
+      ],
+      "words": [
+        {
+          "term": "翻来覆去",
+          "meaning": "这里指翻过来再翻过去，反复查看。"
+        },
+        {
+          "term": "针脚",
+          "meaning": "缝东西时留在布面上的一针针线迹。"
+        },
+        {
+          "term": "灯花",
+          "meaning": "灯芯烧久后结成的花形小块，掉下来时可能还带着火星。"
+        },
+        {
+          "term": "白绢",
+          "meaning": "白色的薄丝织品。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/020/scene-06.webp",
+        "alt": "儿童绘本插画，灯下，董承发现玉带里藏着一块薄绢。",
+        "caption": "第6幕 · 灯下露出一角绢 · 据小说创作",
+        "characters": [
+          "dong-cheng"
+        ]
+      },
+      "question": "曹操对着太阳看，董承对着灯看，谁先发现了秘密？真是灯光更亮吗？",
+      "insight": "曹操举起来对着太阳看的其实是锦袍。董承把玉带检查了好几遍也没看出来。直到灯花烧破衬里，藏在两层布中间的白绢才露了出来。"
+    },
+    {
+      "section": 7,
+      "title": "几个人在绢上签了名",
+      "originalSections": [
+        4,
+        5
+      ],
+      "characters": [
+        "dong-cheng",
+        "wang-zifu",
+        "chong-ji",
+        "wu-shuo",
+        "wu-zilan"
+      ],
+      "paragraphs": [
+        "董承一夜没睡。天亮后，他伏在桌上打起了盹。好友王子服进来，见他袖子底下露出一角白绢，上面有个“朕”字。王子服轻轻抽出来，看完便藏进自己袖里。",
+        "“我要去告发你！”董承惊醒，找不着密诏，急得落泪。王子服才说：“逗你的！我也愿意助你一臂之力。”两人另取一幅白绢，签名立下约定。",
+        "种辑、吴硕来访，王子服躲在屏风后。听两人说也想除掉曹操，他又走出来说要告发。董承笑着说明原委，拿出密诏。两人也签了名。王子服又请来吴子兰，绢上已有五个人的名字。"
+      ],
+      "words": [
+        {
+          "term": "朕",
+          "meaning": "古代皇帝说到自己时用的称呼。"
+        },
+        {
+          "term": "助你一臂之力",
+          "meaning": "伸手帮你一把，和你一起把事办成。"
+        },
+        {
+          "term": "屏风",
+          "meaning": "屋里用来挡风、遮挡视线或分隔地方的摆设。"
+        },
+        {
+          "term": "原委",
+          "meaning": "事情从头到尾的经过。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/020/scene-07.webp",
+        "alt": "儿童绘本插画，王子服把绢书拿给董承看，两人低声商议。",
+        "caption": "第7幕 · 几个人在绢上签了名 · 据小说创作",
+        "characters": [
+          "dong-cheng",
+          "wang-zifu"
+        ]
+      },
+      "question": "桌上先后出现两幅白绢，要找皇帝的话和五个人的名字，分别看哪一幅？",
+      "insight": "有“朕”字的那幅，是从玉带里拆出来的密诏。后来另取的白绢，记下了愿意一起行动的五个人的名字。两幅绢是不同的人写的。"
+    },
+    {
+      "section": 8,
+      "title": "马腾想到了谁",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "dong-cheng",
+        "wang-zifu",
+        "chong-ji",
+        "wu-shuo",
+        "wu-zilan",
+        "ma-teng"
+      ],
+      "paragraphs": [
+        "门外又有人来，是西凉太守马腾。董承推说生病了。马腾不信：“我昨晚还亲眼见他穿着锦袍、系着玉带出宫呢！”董承只好出去相见。",
+        "马腾见董承满脸喜色，转身就走：“都不是肯救国的人！”董承急忙拉住他。听马腾提起许田射猎的事，他还故意替曹操说了句好话。马腾气得又要走。",
+        "董承这才请他进书房看密诏。马腾答应带西凉兵做外应，也在白绢上签了名。他想再找几个人，董承却怕信错了人。",
+        "马腾翻开百官名册，翻到刘氏宗族那一栏，忽然一拍手：“何不找这个人商量？”"
+      ],
+      "words": [
+        {
+          "term": "推说",
+          "meaning": "找个理由来推辞，常常不肯明说自己的真实想法。"
+        },
+        {
+          "term": "射猎",
+          "meaning": "用弓箭等打猎。"
+        },
+        {
+          "term": "外应",
+          "meaning": "留在外面接应里面的人。"
+        },
+        {
+          "term": "宗族",
+          "meaning": "有共同祖先的同族亲属。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/020/scene-08.webp",
+        "alt": "儿童绘本插画，董承向马腾出示绢书，马腾指向案上的卷册。",
+        "caption": "第8幕 · 马腾想到了谁 · 据小说创作",
+        "characters": [
+          "dong-cheng",
+          "ma-teng"
+        ]
+      },
+      "question": "马腾还没说出名字，这一回前面已经给过哪些线索？",
+      "insight": "先找姓刘、又能算得上皇亲的人。再想想，谁刚刚在偏殿和皇帝叙过叔侄之礼？有了猜想，翻到下一回看看马腾想到的是不是他。"
+    }
+  ],
+  "pinyin": {
+    "曹阿瞒许田打围 董国舅内阁受诏": "cáo ā mán xǔ tián dǎ wéi dǒng guó jiù nèi gé shòu zhào",
+    "两个人替张辽说话": "liǎng gè rén tì zhāng liáo shuō huà",
+    "白门楼上，拉住曹操胳膊的是刘备，跪在他面前的是关羽。刘备说：“这样一片赤心的人，正该留下！”关羽说：“我知道张辽讲忠义，愿拿性命替他担保。”": "bái mén lóu shàng lā zhù cáo cāo gē bo de shì liú bèi guì zài tā miàn qián de shì guān yǔ liú bèi shuō zhè yàng yī piàn chì xīn de rén zhèng gāi liú xià guān yǔ shuō wǒ zhī dào zhāng liáo jiǎng zhōng yì yuàn ná xìng mìng tì tā dān bǎo",
+    "曹操扔下剑，笑着说：“我也知道文远忠义，刚才逗他罢了！”文远是张辽的字。曹操亲手替他松绑，脱下自己的衣裳给他披上，又请他坐上座。": "cáo cāo rēng xià jiàn xiào zhe shuō wǒ yě zhī dào wén yuǎn zhōng yì gāng cái dòu tā bà le wén yuǎn shì zhāng liáo de zì cáo cāo qīn shǒu tì tā sōng bǎng tuō xià zì jǐ de yī shang gěi tā pī shàng yòu qǐng tā zuò shàng zuò",
+    "张辽深受感动，愿意归顺。曹操封他做中郎将，又让他去劝吕布的旧部臧霸。臧霸听说吕布已死，张辽也已归顺，便领着部下来见曹操，又帮着劝来了好几位将领。": "zhāng liáo shēn shòu gǎn dòng yuàn yì guī shùn cáo cāo fēng tā zuò zhōng láng jiàng yòu ràng tā qù quàn lǚ bù de jiù bù zāng bà zāng bà tīng shuō lǚ bù yǐ sǐ zhāng liáo yě yǐ guī shùn biàn lǐng zhe bù xià lái jiàn cáo cāo yòu bāng zhe quàn lái le hǎo jǐ wèi jiàng lǐng",
+    "赤心": "chì xīn",
+    "真诚、忠实的心。": "zhēn chéng zhōng shí de xīn",
+    "担保": "dān bǎo",
+    "用自己的信用保证别人值得相信。": "yòng zì jǐ de xìn yòng bǎo zhèng bié rén zhí de xiāng xìn",
+    "上座": "shàng zuò",
+    "留给尊贵客人的座位。": "liú gěi zūn guì kè rén de zuò wèi",
+    "中郎将": "zhōng láng jiàng",
+    "古代武官名，这里是曹操授给张辽的军职。": "gǔ dài wǔ guān míng zhè lǐ shì cáo cāo shòu gěi zhāng liáo de jūn zhí",
+    "回想小沛西门那一面，关羽怎么肯拿性命替张辽担保？": "huí xiǎng xiǎo pèi xī mén nà yī miàn guān yǔ zěn me kěn ná xìng mìng tì zhāng liáo dān bǎo",
+    "当时关羽问张辽为什么跟着吕布，张辽低头不语，后来还主动退兵。关羽那时就觉得他重情义。今天他把自己的判断，当着曹操的面说了出来。": "dāng shí guān yǔ wèn zhāng liáo wèi shén me gēn zhe lǚ bù zhāng liáo dī tóu bù yǔ hòu lái hái zhǔ dòng tuì bīng guān yǔ nà shí jiù jué de tā zhòng qíng yì jīn tiān tā bǎ zì jǐ de pàn duàn dāng zhe cáo cāo de miàn shuō le chū lái",
+    "为什么叫他刘皇叔": "wèi shén me jiào tā liú huáng shū",
+    "曹操带兵经过徐州。百姓拦在路上，请他留下刘备来管徐州。曹操说：“等他见过天子，受了封赏，再回来也不迟。”他留下车胄暂管徐州，把刘备安顿在自己府邸附近。": "cáo cāo dài bīng jīng guò xú zhōu bǎi xìng lán zài lù shàng qǐng tā liú xià liú bèi lái guǎn xú zhōu cáo cāo shuō děng tā jiàn guò tiān zǐ shòu le fēng shǎng zài huí lái yě bù chí tā liú xià chē zhòu zàn guǎn xú zhōu bǎ liú bèi ān dùn zài zì jǐ fǔ dǐ fù jìn",
+    "第二天，汉献帝问刘备祖上是谁。刘备说自己是中山靖王的后人。皇帝叫人取来皇家的家谱，一代代往下念。照小说里排出的辈分，刘备竟是皇帝的叔辈！从此，大家都叫他刘皇叔。": "dì èr tiān hàn xiàn dì wèn liú bèi zǔ shàng shì shéi liú bèi shuō zì jǐ shì zhōng shān jìng wáng de hòu rén huáng dì jiào rén qǔ lái huáng jiā de jiā pǔ yī dài dài wǎng xià niàn zhào xiǎo shuō lǐ pái chū de bèi fèn liú bèi jìng shì huáng dì de shū bèi cóng cǐ dà jiā dōu jiào tā liú huáng shū",
+    "汉献帝暗自高兴，总算有个亲人能帮自己了。他请刘备到偏殿叙亲。荀彧却替曹操担心。曹操说：“刘备就住在我眼皮底下，怕什么？”": "hàn xiàn dì àn zì gāo xìng zǒng suàn yǒu gè qīn rén néng bāng zì jǐ le tā qǐng liú bèi dào piān diàn xù qīn xún yù què tì cáo cāo dān xīn cáo cāo shuō liú bèi jiù zhù zài wǒ yǎn pí dǐ xià pà shén me",
+    "府邸": "fǔ dǐ",
+    "旧时高官居住的大宅子。": "jiù shí gāo guān jū zhù de dà zhái zi",
+    "家谱": "jiā pǔ",
+    "记录一个家族里谁是谁的长辈、晚辈的册子。": "jì lù yī gè jiā zú lǐ shéi shì shéi de zhǎng bèi wǎn bèi de cè zi",
+    "辈分": "bèi fèn",
+    "一个人在家族里属于哪一代。": "yī gè rén zài jiā zú lǐ shǔ yú nǎ yī dài",
+    "偏殿": "piān diàn",
+    "正殿旁边的殿堂。": "zhèng diàn páng biān de diàn táng",
+    "皇帝认了叔叔，怎么汉献帝和曹操都觉得这事对自己有利？": "huáng dì rèn le shū shu zěn me hàn xiàn dì hé cáo cāo dōu jué de zhè shì duì zì jǐ yǒu lì",
+    "汉献帝盼着有个亲人能帮自己拿主意。曹操却想，刘备既成了皇叔，自己再拿皇帝的诏令去调动他，他就更难推辞了。": "hàn xiàn dì pàn zhe yǒu gè qīn rén néng bāng zì jǐ ná zhǔ yi cáo cāo què xiǎng liú bèi jì chéng le huáng shū zì jǐ zài ná huáng dì de zhào lìng qù diào dòng tā tā jiù gèng nán tuī cí le",
+    "有话也不敢说": "yǒu huà yě bù gǎn shuō",
+    "太尉杨彪和袁术是亲戚。曹操担心他在许都暗中接应袁家，就叫人诬告他和袁术勾结，把他关进牢里。": "tài wèi yáng biāo hé yuán shù shì qīn qi cáo cāo dān xīn tā zài xǔ dū àn zhōng jiē yìng yuán jiā jiù jiào rén wū gào tā hé yuán shù gōu jié bǎ tā guān jìn láo lǐ",
+    "孔融当面问曹操：“难道只因为他跟袁家是亲戚，就能定他的罪吗？”曹操不得已放了杨彪，却免了他的官。赵彦又上书，指责曹操不听皇帝的命令，随意抓大臣。曹操大怒，竟把赵彦杀了。": "kǒng róng dāng miàn wèn cáo cāo nán dào zhǐ yīn wèi tā gēn yuán jiā shì qīn qi jiù néng dìng tā de zuì ma cáo cāo bù dé yǐ fàng le yáng biāo què miǎn le tā de guān zhào yàn yòu shàng shū zhǐ zé cáo cāo bù tīng huáng dì de mìng lìng suí yì zhuā dà chén cáo cāo dà nù jìng bǎ zhào yàn shā le",
+    "满朝官员都害怕起来。程昱劝曹操趁机把更多大权抓到手里。曹操觉得，朝里还有许多人一心帮着汉献帝，得先看看他们的反应。他挑好骏马，备齐弓箭，请皇帝出城打猎。": "mǎn cháo guān yuán dōu hài pà qǐ lái chéng yù quàn cáo cāo chèn jī bǎ gèng duō dà quán zhuā dào shǒu lǐ cáo cāo jué de cháo lǐ hái yǒu xǔ duō rén yī xīn bāng zhe hàn xiàn dì děi xiān kàn kàn tā men de fǎn yìng tā tiāo hǎo jùn mǎ bèi qí gōng jiàn qǐng huáng dì chū chéng dǎ liè",
+    "太尉": "tài wèi",
+    "古代朝廷里掌管军事的高级官员。": "gǔ dài cháo tíng lǐ zhǎng guǎn jūn shì de gāo jí guān yuán",
+    "诬告": "wū gào",
+    "编造别人没做过的坏事去告发他。": "biān zào bié rén méi zuò guò de huài shì qù gào fā tā",
+    "上书": "shàng shū",
+    "写成正式的文书，向皇帝陈述意见。": "xiě chéng zhèng shì de wén shū xiàng huáng dì chén shù yì jiàn",
+    "孔融和赵彦都站出来说话了，为什么这一幕反而叫“有话也不敢说”？": "kǒng róng hé zhào yàn dōu zhàn chū lái shuō huà le wèi shén me zhè yī mù fǎn ér jiào yǒu huà yě bù gǎn shuō",
+    "孔融开口，杨彪被放了出来。赵彦接着指出抓人的不对，却丢了性命。其他大臣看在眼里，即使心里不服，也会担心自己是下一个。": "kǒng róng kāi kǒu yáng biāo bèi fàng le chū lái zhào yàn jiē zhe zhǐ chū zhuā rén de bù duì què diū le xìng mìng qí tā dà chén kàn zài yǎn lǐ jí shǐ xīn lǐ bù fú yě huì dān xīn zì jǐ shì xià yī gè",
+    "大家在给谁喝彩": "dà jiā zài gěi shéi hè cǎi",
+    "刘备带着关羽、张飞来到许田围场，一箭射中了兔子。草丛里又跑出一头鹿，汉献帝连射三箭都没射中，便叫曹操来试试。": "liú bèi dài zhe guān yǔ zhāng fēi lái dào xǔ tián wéi chǎng yī jiàn shè zhòng le tù zi cǎo cóng lǐ yòu pǎo chū yī tóu lù hàn xiàn dì lián shè sān jiàn dōu méi shè zhòng biàn jiào cáo cāo lái shì shì",
+    "曹操借来皇帝的弓箭，一箭射中鹿背。大臣们认出金箭，朝皇帝高呼“万岁”。曹操却催马挡在皇帝前面，迎着欢呼。众人一下变了脸色。": "cáo cāo jiè lái huáng dì de gōng jiàn yī jiàn shè zhòng lù bèi dà chén men rèn chū jīn jiàn cháo huáng dì gāo hū wàn suì cáo cāo què cuī mǎ dǎng zài huáng dì qián miàn yíng zhe huān hū zhòng rén yī xià biàn le liǎn sè",
+    "关羽提刀就要冲出去。刘备赶紧朝他摆手，使了个眼色。回去后，刘备才解释：“曹操跟皇帝只隔一个马头，四周又都是他的人。万一伤了皇帝呢？”": "guān yǔ tí dāo jiù yào chōng chū qù liú bèi gǎn jǐn cháo tā bǎi shǒu shǐ le gè yǎn sè huí qù hòu liú bèi cái jiě shì cáo cāo gēn huáng dì zhǐ gé yī gè mǎ tóu sì zhōu yòu dōu shì tā de rén wàn yī shāng le huáng dì ne",
+    "汉献帝回到宫里，流着泪向伏皇后诉说，自己连国家大事都做不了主。": "hàn xiàn dì huí dào gōng lǐ liú zhe lèi xiàng fú huáng hòu sù shuō zì jǐ lián guó jiā dà shì dōu zuò bù liǎo zhǔ",
+    "围场": "wéi chǎng",
+    "圈出一大片地方来围猎，这片地方就叫围场。": "quān chū yī dà piàn dì fāng lái wéi liè zhè piàn dì fāng jiù jiào wéi chǎng",
+    "万岁": "wàn suì",
+    "这里是臣子向皇帝欢呼、祝他长寿的称呼。": "zhè lǐ shì chén zǐ xiàng huáng dì huān hū zhù tā cháng shòu de chēng hu",
+    "使了个眼色": "shǐ le gè yǎn sè",
+    "没有开口，用眼神把意思传给别人。": "méi yǒu kāi kǒu yòng yǎn shén bǎ yì si chuán gěi bié rén",
+    "仔细分一分，箭是谁的？射箭的是谁？欢呼原本是送给谁的？": "zǐ xì fēn yī fēn jiàn shì shéi de shè jiàn de shì shéi huān hū yuán běn shì sòng gěi shéi de",
+    "箭属于皇帝，射中鹿的是曹操。远处的人只认出箭，以为是皇帝射中的。“万岁”本来是喊给皇帝听的，曹操却抢到了皇帝前面。": "jiàn shǔ yú huáng dì shè zhòng lù de shì cáo cāo yuǎn chù de rén zhǐ rèn chū jiàn yǐ wéi shì huáng dì shè zhòng de wàn suì běn lái shì hǎn gěi huáng dì tīng de cáo cāo què qiǎng dào le huáng dì qián miàn",
+    "皇帝送出一条玉带": "huáng dì sòng chū yī tiáo yù dài",
+    "伏皇后的父亲伏完说：“董承从前救过陛下，可以请他帮忙。可您身边到处是曹操的亲信，得想个隐秘的办法。”": "fú huáng hòu de fù qin fú wán shuō dǒng chéng cóng qián jiù guò bì xià kě yǐ qǐng tā bāng máng kě nín shēn biān dào chù shì cáo cāo de qīn xìn děi xiǎng gè yǐn mì de bàn fǎ",
+    "汉献帝亲笔写下一道密诏，请伏皇后把它缝进玉带的紫色衬里。他自己穿上锦袍，系好玉带，这才召董承进宫。": "hàn xiàn dì qīn bǐ xiě xià yī dào mì zhào qǐng fú huáng hòu bǎ tā féng jìn yù dài de zǐ sè chèn lǐ tā zì jǐ chuān shàng jǐn páo jì hǎo yù dài zhè cái zhào dǒng chéng jìn gōng",
+    "到了功臣阁，汉献帝指着汉高祖两边的画像：“这两位是张良和萧何吧？”董承说：“是，他们帮高祖打下了天下。”汉献帝见随从离得远，低声说：“你也要像他们一样，站在我身边。”": "dào le gōng chén gé hàn xiàn dì zhǐ zhe hàn gāo zǔ liǎng biān de huà xiàng zhè liǎng wèi shì zhāng liáng hé xiāo hé ba dǒng chéng shuō shì tā men bāng gāo zǔ dǎ xià le tiān xià hàn xiàn dì jiàn suí cóng lí de yuǎn dī shēng shuō nǐ yě yào xiàng tā men yī yàng zhàn zài wǒ shēn biān",
+    "他解下袍带，赏给董承，悄悄嘱咐：“回去要细看。”董承刚出宫门，就碰上了曹操！": "tā jiě xià páo dài shǎng gěi dǒng chéng qiāo qiāo zhǔ fu huí qù yào xì kàn dǒng chéng gāng chū gōng mén jiù pèng shàng le cáo cāo",
+    "亲信": "qīn xìn",
+    "得到一个人信任，常替他办事的人。": "dé dào yī gè rén xìn rèn cháng tì tā bàn shì de rén",
+    "密诏": "mì zhào",
+    "皇帝秘密发出的命令。": "huáng dì mì mì fā chū de mìng lìng",
+    "玉带": "yù dài",
+    "镶有玉饰的腰带。": "xiāng yǒu yù shì de yāo dài",
+    "衬里": "chèn lǐ",
+    "衣物贴近身体那一面的布料。": "yī wù tiē jìn shēn tǐ nà yī miàn de bù liào",
+    "已经把密诏藏进玉带，汉献帝为什么还要带董承去看画像？": "yǐ jīng bǎ mì zhào cáng jìn yù dài hàn xiàn dì wèi shén me hái yào dài dǒng chéng qù kàn huà xiàng",
+    "明着说的是汉高祖身边的两位功臣，暗里说的是自己也需要这样的人。董承听懂了这层意思，才会留心皇帝特意送给他的袍带。": "míng zhe shuō de shì hàn gāo zǔ shēn biān de liǎng wèi gōng chén àn lǐ shuō de shì zì jǐ yě xū yào zhè yàng de rén dǒng chéng tīng dǒng le zhè céng yì si cái huì liú xīn huáng dì tè yì sòng gěi tā de páo dài",
+    "灯下露出一角绢": "dēng xià lù chū yī jiǎo juàn",
+    "“解下玉带给我看看！”曹操看完玉带，又把锦袍举到太阳底下细看。他索性穿上袍，系好带，问董承：“把这两样送我，怎么样？”": "jiě xià yù dài gěi wǒ kàn kàn cáo cāo kàn wán yù dài yòu bǎ jǐn páo jǔ dào tài yáng dǐ xià xì kàn tā suǒ xìng chuān shàng páo jì hǎo dài wèn dǒng chéng bǎ zhè liǎng yàng sòng wǒ zěn me yàng",
+    "董承先说不敢转送皇帝的赏赐。曹操追问，莫非里头有秘密？董承只好改口请他留下。曹操却笑着说是玩笑，把袍带还给了他。": "dǒng chéng xiān shuō bù gǎn zhuǎn sòng huáng dì de shǎng cì cáo cāo zhuī wèn mò fēi lǐ tou yǒu mì mì dǒng chéng zhǐ hǎo gǎi kǒu qǐng tā liú xià cáo cāo què xiào zhe shuō shì wán xiào bǎ páo dài huán gěi le tā",
+    "夜深了，董承把袍带翻来覆去看了好几遍。玉带背面的针脚整整齐齐，哪里有东西？正犯困，一点灯花落下来，烧破了衬里，露出一角白绢。": "yè shēn le dǒng chéng bǎ páo dài fān lái fù qù kàn le hǎo jǐ biàn yù dài bèi miàn de zhēn jiǎo zhěng zhěng qí qí nǎ lǐ yǒu dōng xi zhèng fàn kùn yī diǎn dēng huā luò xià lái shāo pò le chèn lǐ lù chū yī jiǎo bái juàn",
+    "他连忙拆开。是汉献帝亲笔写的密诏！皇帝要他找忠心可靠的人，一起除掉曹操。": "tā lián máng chāi kāi shì hàn xiàn dì qīn bǐ xiě de mì zhào huáng dì yào tā zhǎo zhōng xīn kě kào de rén yī qǐ chú diào cáo cāo",
+    "翻来覆去": "fān lái fù qù",
+    "这里指翻过来再翻过去，反复查看。": "zhè lǐ zhǐ fān guò lái zài fān guò qù fǎn fù chá kàn",
+    "针脚": "zhēn jiǎo",
+    "缝东西时留在布面上的一针针线迹。": "féng dōng xi shí liú zài bù miàn shàng de yī zhēn zhēn xiàn jì",
+    "灯花": "dēng huā",
+    "灯芯烧久后结成的花形小块，掉下来时可能还带着火星。": "dēng xīn shāo jiǔ hòu jié chéng de huā xíng xiǎo kuài diào xià lái shí kě néng hái dài zhe huǒ xīng",
+    "白绢": "bái juàn",
+    "白色的薄丝织品。": "bái sè de báo sī zhī pǐn",
+    "曹操对着太阳看，董承对着灯看，谁先发现了秘密？真是灯光更亮吗？": "cáo cāo duì zhe tài yáng kàn dǒng chéng duì zhe dēng kàn shéi xiān fā xiàn le mì mì zhēn shì dēng guāng gèng liàng ma",
+    "曹操举起来对着太阳看的其实是锦袍。董承把玉带检查了好几遍也没看出来。直到灯花烧破衬里，藏在两层布中间的白绢才露了出来。": "cáo cāo jǔ qǐ lái duì zhe tài yáng kàn de qí shí shì jǐn páo dǒng chéng bǎ yù dài jiǎn chá le hǎo jǐ biàn yě méi kàn chū lái zhí dào dēng huā shāo pò chèn lǐ cáng zài liǎng céng bù zhōng jiān de bái juàn cái lù le chū lái",
+    "几个人在绢上签了名": "jǐ gè rén zài juàn shàng qiān le míng",
+    "董承一夜没睡。天亮后，他伏在桌上打起了盹。好友王子服进来，见他袖子底下露出一角白绢，上面有个“朕”字。王子服轻轻抽出来，看完便藏进自己袖里。": "dǒng chéng yī yè méi shuì tiān liàng hòu tā fú zài zhuō shàng dǎ qǐ le dǔn hǎo yǒu wáng zǐ fú jìn lái jiàn tā xiù zi dǐ xià lù chū yī jiǎo bái juàn shàng miàn yǒu gè zhèn zì wáng zǐ fú qīng qīng chōu chū lái kàn wán biàn cáng jìn zì jǐ xiù lǐ",
+    "“我要去告发你！”董承惊醒，找不着密诏，急得落泪。王子服才说：“逗你的！我也愿意助你一臂之力。”两人另取一幅白绢，签名立下约定。": "wǒ yào qù gào fā nǐ dǒng chéng jīng xǐng zhǎo bù zháo mì zhào jí de luò lèi wáng zǐ fú cái shuō dòu nǐ de wǒ yě yuàn yì zhù nǐ yī bì zhī lì liǎng rén lìng qǔ yī fú bái juàn qiān míng lì xià yuē dìng",
+    "种辑、吴硕来访，王子服躲在屏风后。听两人说也想除掉曹操，他又走出来说要告发。董承笑着说明原委，拿出密诏。两人也签了名。王子服又请来吴子兰，绢上已有五个人的名字。": "chóng jí wú shuò lái fǎng wáng zǐ fú duǒ zài píng fēng hòu tīng liǎng rén shuō yě xiǎng chú diào cáo cāo tā yòu zǒu chū lái shuō yào gào fā dǒng chéng xiào zhe shuō míng yuán wěi ná chū mì zhào liǎng rén yě qiān le míng wáng zǐ fú yòu qǐng lái wú zi lán juàn shàng yǐ yǒu wǔ gè rén de míng zi",
+    "朕": "zhèn",
+    "古代皇帝说到自己时用的称呼。": "gǔ dài huáng dì shuō dào zì jǐ shí yòng de chēng hu",
+    "助你一臂之力": "zhù nǐ yī bì zhī lì",
+    "伸手帮你一把，和你一起把事办成。": "shēn shǒu bāng nǐ yī bǎ hé nǐ yī qǐ bǎ shì bàn chéng",
+    "屏风": "píng fēng",
+    "屋里用来挡风、遮挡视线或分隔地方的摆设。": "wū lǐ yòng lái dǎng fēng zhē dǎng shì xiàn huò fēn gé dì fāng de bǎi shè",
+    "原委": "yuán wěi",
+    "事情从头到尾的经过。": "shì qing cóng tóu dào wěi de jīng guò",
+    "桌上先后出现两幅白绢，要找皇帝的话和五个人的名字，分别看哪一幅？": "zhuō shàng xiān hòu chū xiàn liǎng fú bái juàn yào zhǎo huáng dì de huà hé wǔ gè rén de míng zi fēn bié kàn nǎ yī fú",
+    "有“朕”字的那幅，是从玉带里拆出来的密诏。后来另取的白绢，记下了愿意一起行动的五个人的名字。两幅绢是不同的人写的。": "yǒu zhèn zì de nà fú shì cóng yù dài lǐ chāi chū lái de mì zhào hòu lái lìng qǔ de bái juàn jì xià le yuàn yì yī qǐ xíng dòng de wǔ gè rén de míng zi liǎng fú juàn shì bù tóng de rén xiě de",
+    "马腾想到了谁": "mǎ téng xiǎng dào le shéi",
+    "门外又有人来，是西凉太守马腾。董承推说生病了。马腾不信：“我昨晚还亲眼见他穿着锦袍、系着玉带出宫呢！”董承只好出去相见。": "mén wài yòu yǒu rén lái shì xī liáng tài shǒu mǎ téng dǒng chéng tuī shuō shēng bìng le mǎ téng bù xìn wǒ zuó wǎn hái qīn yǎn jiàn tā chuān zhe jǐn páo jì zhe yù dài chū gōng ne dǒng chéng zhǐ hǎo chū qù xiāng jiàn",
+    "马腾见董承满脸喜色，转身就走：“都不是肯救国的人！”董承急忙拉住他。听马腾提起许田射猎的事，他还故意替曹操说了句好话。马腾气得又要走。": "mǎ téng jiàn dǒng chéng mǎn liǎn xǐ sè zhuǎn shēn jiù zǒu dōu bù shì kěn jiù guó de rén dǒng chéng jí máng lā zhù tā tīng mǎ téng tí qǐ xǔ tián shè liè de shì tā hái gù yì tì cáo cāo shuō le jù hǎo huà mǎ téng qì de yòu yào zǒu",
+    "董承这才请他进书房看密诏。马腾答应带西凉兵做外应，也在白绢上签了名。他想再找几个人，董承却怕信错了人。": "dǒng chéng zhè cái qǐng tā jìn shū fáng kàn mì zhào mǎ téng dā ying dài xī liáng bīng zuò wài yìng yě zài bái juàn shàng qiān le míng tā xiǎng zài zhǎo jǐ gè rén dǒng chéng què pà xìn cuò le rén",
+    "马腾翻开百官名册，翻到刘氏宗族那一栏，忽然一拍手：“何不找这个人商量？”": "mǎ téng fān kāi bǎi guān míng cè fān dào liú shì zōng zú nà yī lán hū rán yī pāi shǒu hé bù zhǎo zhè ge rén shāng liang",
+    "推说": "tuī shuō",
+    "找个理由来推辞，常常不肯明说自己的真实想法。": "zhǎo gè lǐ yóu lái tuī cí cháng cháng bù kěn míng shuō zì jǐ de zhēn shí xiǎng fǎ",
+    "射猎": "shè liè",
+    "用弓箭等打猎。": "yòng gōng jiàn děng dǎ liè",
+    "外应": "wài yìng",
+    "留在外面接应里面的人。": "liú zài wài miàn jiē yìng lǐ miàn de rén",
+    "宗族": "zōng zú",
+    "有共同祖先的同族亲属。": "yǒu gòng tóng zǔ xiān de tóng zú qīn shǔ",
+    "马腾还没说出名字，这一回前面已经给过哪些线索？": "mǎ téng hái méi shuō chū míng zi zhè yī huí qián miàn yǐ jīng gěi guò nǎ xiē xiàn suǒ",
+    "先找姓刘、又能算得上皇亲的人。再想想，谁刚刚在偏殿和皇帝叙过叔侄之礼？有了猜想，翻到下一回看看马腾想到的是不是他。": "xiān zhǎo xìng liú yòu néng suàn de shàng huáng qīn de rén zài xiǎng xiǎng shéi gāng gāng zài piān diàn hé huáng dì xù guò shū zhí zhī lǐ yǒu le cāi xiǎng fān dào xià yī huí kàn kàn mǎ téng xiǎng dào de shì bù shì tā"
+  }
+}

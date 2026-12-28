@@ -1,0 +1,384 @@
+{
+  "number": 7,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "这六幕故事根据《三国演义》第七回改写。北方讲袁绍、公孙瓒与赵云，南方讲孙坚攻打刘表以及孙坚之死。",
+  "characterNames": {
+    "sun-jian": "孙坚",
+    "sun-ce": "孙策",
+    "yuan-shao": "袁绍",
+    "gong-sun-zan": "公孙瓒",
+    "zhao-yun": "赵云",
+    "liu-bei": "刘备",
+    "guan-yu": "关羽",
+    "zhang-fei": "张飞",
+    "yuan-shu": "袁术",
+    "liu-biao": "刘表"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "袁绍得到冀州",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "yuan-shao",
+        "gong-sun-zan"
+      ],
+      "paragraphs": [
+        "程普、黄盖、韩当拼死相救，孙坚才冲出包围，折了大半人马，回到江东。他和刘表从此结下了仇。",
+        "北方，袁绍正缺粮，冀州牧韩馥好心送来粮食。谋士逢纪却劝袁绍拿下富足的冀州。袁绍写信约公孙瓒两面夹攻，平分冀州。公孙瓒一出兵，袁绍转头就把消息偷偷送给韩馥。",
+        "韩馥慌了，竟请袁绍来一同管冀州。袁绍进城，立刻把大权全交给自己人。公孙瓒派弟弟公孙越去讨说好的那一份。公孙越在归途中被一群自称董卓部下的人射杀。公孙瓒认定是袁绍设的计，带兵赶来问罪。"
+      ],
+      "words": [
+        {
+          "term": "折了",
+          "meaning": "这里指在战斗中损失了人马。"
+        },
+        {
+          "term": "冀州牧",
+          "meaning": "掌管冀州军政事务的长官，冀州是当时的一个州。"
+        },
+        {
+          "term": "谋士",
+          "meaning": "替人分析局势、出主意的人。"
+        },
+        {
+          "term": "问罪",
+          "meaning": "追究对方的过错，要求对方承担责任。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/007/scene-01.webp",
+        "alt": "儿童绘本插画：袁绍进入冀州城接过印信，远处公孙瓒读信后愤怒起兵",
+        "caption": "第1幕 · 袁绍夺得冀州 · 据小说创作"
+      },
+      "question": "袁绍给韩馥通风报信时，藏起了哪半句话？",
+      "insight": "他告诉韩馥，公孙瓒要来攻打冀州，却没有说，正是自己约公孙瓒出兵。韩馥于是把招来对手的人当成了能替他解围的人，还主动把他请进城。"
+    },
+    {
+      "section": 2,
+      "title": "青年赵云救下公孙瓒",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "gong-sun-zan",
+        "zhao-yun",
+        "yuan-shao"
+      ],
+      "paragraphs": [
+        "袁绍和公孙瓒在磐河桥两头摆开阵势。公孙瓒在桥上责问袁绍，袁绍却说：“韩馥愿意把冀州让给我，与你有什么关系？”两人越吵越凶，袁绍手下的文丑挺枪冲上桥来。",
+        "公孙瓒抵挡不住，一路败逃，连头盔都掉了。转过山坡，战马前蹄一绊，他滚到了坡下。文丑正要刺来，草坡左边忽然冲出一位少年将军！",
+        "少年和文丑大战五六十个回合，不分胜负。援军一到，文丑便走。公孙瓒忙问恩人姓名。少年答道：“我叫赵云，字子龙，从常山真定来。我看袁绍无心救百姓，特地来投奔您。”"
+      ],
+      "words": [
+        {
+          "term": "阵势",
+          "meaning": "军队为了迎战而排成的队形。"
+        },
+        {
+          "term": "回合",
+          "meaning": "这里指骑马交战的两人交手一个来回。"
+        },
+        {
+          "term": "常山真定",
+          "meaning": "赵云的家乡。真定是县名，当时归常山管辖。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/007/scene-02.webp",
+        "alt": "儿童绘本插画：年轻的赵云穿白袍持长枪挡住文丑，公孙瓒从山坡下起身",
+        "caption": "第2幕 · 赵云第一次出现 · 据小说创作",
+        "characters": [
+          "gong-sun-zan",
+          "zhao-yun"
+        ]
+      },
+      "question": "少年在草坡旁出现时，小说为什么不马上报出他的名字？",
+      "insight": "我们跟着公孙瓒先看见长枪，再看见少年和文丑打了五六十个回合。等危险过去，公孙瓒才有机会问姓名。这时“赵云”两个字，已经让人想起他救人的那一幕。"
+    },
+    {
+      "section": 3,
+      "title": "界桥上的来回冲锋",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "zhao-yun",
+        "gong-sun-zan",
+        "yuan-shao",
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "第二天，袁绍手下的麹义让八百名弓弩手藏在盾牌后。公孙瓒的先锋越冲越近，他们一动不动。忽然一声炮响，八百人齐射！麹义一路冲到界桥，砍倒了公孙瓒的帅旗。",
+        "谁知追到后军，麹义撞上了赵云。赵云一枪打倒麹义，直冲到袁绍面前。袁绍的援军赶到，赵云护着公孙瓒冲出重围，退回界桥。袁绍抢先追过桥，山后又冲出刘备、关羽、张飞，逼得他掉头逃回。",
+        "两军相持一个多月，董卓借皇帝的名义派人来劝和。临别时，刘备和新结识的赵云握着手，谁也舍不得走。"
+      ],
+      "words": [
+        {
+          "term": "弓弩手",
+          "meaning": "使用弓或弩放箭的士兵，弩是装有发射机关的射箭兵器。"
+        },
+        {
+          "term": "帅旗",
+          "meaning": "标明主帅所在位置的大旗。"
+        },
+        {
+          "term": "后军",
+          "meaning": "行军、列阵时排在大队后面的部队。"
+        },
+        {
+          "term": "相持",
+          "meaning": "双方互不相让，谁也没能取胜。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/007/scene-03.webp",
+        "alt": "儿童绘本插画：赵云在界桥前护住公孙瓒，刘备、关羽和张飞从侧面带兵赶到",
+        "caption": "第3幕 · 界桥前的援军 · 据小说创作",
+        "characters": [
+          "zhao-yun",
+          "gong-sun-zan",
+          "liu-bei",
+          "guan-yu",
+          "zhang-fei"
+        ]
+      },
+      "question": "同一座界桥，袁绍的人马来来回回。哪两次增援让追兵吃了苦头？",
+      "insight": "公孙瓒把刚来投奔的赵云留在后军，麹义追得太深，正撞上他。等袁绍追过桥，刘备三兄弟又从山后赶来。两次追兵都只看见眼前的败军。"
+    },
+    {
+      "section": 4,
+      "title": "一封信点燃旧仇",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "yuan-shu",
+        "sun-jian",
+        "sun-ce",
+        "liu-biao"
+      ],
+      "paragraphs": [
+        "袁术向哥哥袁绍要一千匹马，没要到。又向刘表借粮，刘表也拒绝了。袁术怀恨在心，悄悄给孙坚写了封信，说袁绍正和刘表商量偷袭江东，叫孙坚赶快打荆州，自己去打冀州。",
+        "程普提醒孙坚：“袁术的话可不能全信。”孙坚说：“刘表上次拦我的路，这个仇我自己就要报，哪用等袁术来帮忙！”他让黄盖备好战船，把兵器、粮草和战马都装上船。",
+        "临行前，弟弟孙静还在劝：“江东才刚安定，何苦为旧恨起大军？”孙坚不听。长子孙策请求随行，父子俩一同登船。"
+      ],
+      "words": [
+        {
+          "term": "偷袭",
+          "meaning": "趁对方没有防备，突然发起进攻。"
+        },
+        {
+          "term": "荆州",
+          "meaning": "当时的一个州，刘表掌管的地方。"
+        },
+        {
+          "term": "江东",
+          "meaning": "这里指长江下游南岸一带，孙坚从那里出兵。"
+        },
+        {
+          "term": "长子",
+          "meaning": "几个儿子中年纪最大的一个。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/007/scene-04.webp",
+        "alt": "儿童绘本插画：孙坚在江边展开袁术的信，少年孙策站在身旁，战船正在装载粮草",
+        "caption": "第4幕 · 孙策随父亲出征 · 据小说创作",
+        "characters": [
+          "sun-jian",
+          "sun-ce"
+        ]
+      },
+      "question": "假如孙坚没有收到袁术的信，他还想不想打刘表？",
+      "insight": "程普担心袁术使诈，孙坚却说不指望袁术帮忙。再看弟弟孙静的劝告，两个人都提到旧仇。袁术这封信找准了孙坚心里一直放不下的那件事。"
+    },
+    {
+      "section": 5,
+      "title": "把敌人的箭还回去",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "sun-jian",
+        "sun-ce",
+        "liu-biao"
+      ],
+      "paragraphs": [
+        "战船一靠岸，刘表手下的黄祖就让弓弩手放箭。孙坚却叫士兵伏在船里。接连三天，战船几十次靠近岸边，又退回江中。岸上的箭射光了，船上却拔下十几万支箭！",
+        "恰好顺风，孙坚一声令下，士兵把收来的箭齐射回去。黄祖的队伍挡不住，孙坚趁机登岸。后来两军又在邓城外交战。孙策见敌将陈生要上前助战，按住长枪，拉弓一箭，把他射下马来。",
+        "孙坚一路打到襄阳，分兵围城。忽然狂风吹断了帅旗的旗杆。韩当劝他暂时退兵。孙坚说：“眼看就要赢了！”反倒催得更急了。"
+      ],
+      "words": [
+        {
+          "term": "弓弩手",
+          "meaning": "军队中用弓或弩射箭的士兵。"
+        },
+        {
+          "term": "顺风",
+          "meaning": "风朝着船前进或箭射出的方向吹。"
+        },
+        {
+          "term": "分兵",
+          "meaning": "把一支军队分成几队，分别行动。"
+        },
+        {
+          "term": "帅旗",
+          "meaning": "表示主帅在哪里的大旗。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/007/scene-05.webp",
+        "alt": "儿童绘本插画：孙坚的战船借顺风把收集的箭射回岸上，孙策站在父亲身旁指挥士兵",
+        "caption": "第5幕 · 收箭再射回去 · 据小说创作",
+        "characters": [
+          "sun-jian",
+          "sun-ce"
+        ]
+      },
+      "question": "孙坚为什么让船一次次靠岸，却连着三天都不叫士兵上岸？",
+      "insight": "每靠岸一次，黄祖的士兵就得再放一轮箭。等岸上用完了箭，孙坚这边却攒够了。再加上风正往岸上吹，他才下令还击，给登岸的队伍开路。"
+    },
+    {
+      "section": 6,
+      "title": "岘山里的埋伏",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "sun-jian",
+        "sun-ce",
+        "liu-biao"
+      ],
+      "paragraphs": [
+        "黄昏，吕公带兵出襄阳，去向袁绍求救。谋士蒯良早已交代，若有追兵，就把他们引到岘山的埋伏处。",
+        "孙坚没等诸将会合，只带三十多名骑兵追去。他马快，独自冲在前面。吕公只接了一招就拐进山路，不见了。孙坚正要上山，忽然锣声一响，山上落石滚滚，林中乱箭齐发。孙坚在岘山战死了。",
+        "天亮收兵，孙策才得知父亲战死，遗体还被抬进了城，放声大哭。黄盖说：“我活捉了黄祖，可以用他换回主公。”使者桓楷进城讲和，刘表刚刚答应，蒯良却站出来，要求先杀了使者！"
+      ],
+      "words": [
+        {
+          "term": "黄昏",
+          "meaning": "太阳刚落山、天还没完全黑的时候。"
+        },
+        {
+          "term": "收兵",
+          "meaning": "结束这一次战斗，让队伍撤回。"
+        },
+        {
+          "term": "使者",
+          "meaning": "受人委托，去向另一方传话、商量事情的人。"
+        },
+        {
+          "term": "讲和",
+          "meaning": "交战的双方商量停战。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/007/scene-06.webp",
+        "alt": "儿童绘本插画：少年孙策在江边营地悲伤落泪，程普和黄盖站在旁边，远处是岘山和襄阳城",
+        "caption": "第6幕 · 孙策想接父亲回家 · 据小说创作",
+        "characters": [
+          "sun-ce"
+        ]
+      },
+      "question": "吕公带着求救信出城，要是孙坚没有追，他的任务就落空了吗？",
+      "insight": "蒯良留了两种安排。有人追，就把追兵引进埋伏，得手后放炮通知城里接应。没人追，就不放炮，赶路送信。同一支出城的队伍，两种情形都用得上。"
+    }
+  ],
+  "pinyin": {
+    "袁绍磐河战公孙 孙坚跨江击刘表": "yuán shào pán hé zhàn gōng sūn sūn jiān kuà jiāng jī liú biǎo",
+    "袁绍得到冀州": "yuán shào dé dào jì zhōu",
+    "袁绍夺得冀州": "yuán shào duó dé jì zhōu",
+    "程普、黄盖、韩当拼死相救，孙坚才冲出包围，折了大半人马，回到江东。他和刘表从此结下了仇。": "chéng pǔ huáng gài hán dāng pīn sǐ xiāng jiù sūn jiān cái chōng chū bāo wéi zhé le dà bàn rén mǎ huí dào jiāng dōng tā hé liú biǎo cóng cǐ jié xià le chóu",
+    "北方，袁绍正缺粮，冀州牧韩馥好心送来粮食。谋士逢纪却劝袁绍拿下富足的冀州。袁绍写信约公孙瓒两面夹攻，平分冀州。公孙瓒一出兵，袁绍转头就把消息偷偷送给韩馥。": "běi fāng yuán shào zhèng quē liáng jì zhōu mù hán fù hǎo xīn sòng lái liáng shi móu shì páng jì què quàn yuán shào ná xià fù zú de jì zhōu yuán shào xiě xìn yuē gōng sūn zàn liǎng miàn jiā gōng píng fēn jì zhōu gōng sūn zàn yī chū bīng yuán shào zhuǎn tóu jiù bǎ xiāo xi tōu tōu sòng gěi hán fù",
+    "韩馥慌了，竟请袁绍来一同管冀州。袁绍进城，立刻把大权全交给自己人。公孙瓒派弟弟公孙越去讨说好的那一份。公孙越在归途中被一群自称董卓部下的人射杀。公孙瓒认定是袁绍设的计，带兵赶来问罪。": "hán fù huāng le jìng qǐng yuán shào lái yī tóng guǎn jì zhōu yuán shào jìn chéng lì kè bǎ dà quán quán jiāo gěi zì jǐ rén gōng sūn zàn pài dì di gōng sūn yuè qù tǎo shuō hǎo de nà yī fèn gōng sūn yuè zài guī tú zhōng bèi yī qún zì chēng dǒng zhuó bù xià de rén shè shā gōng sūn zàn rèn dìng shì yuán shào shè de jì dài bīng gǎn lái wèn zuì",
+    "折了": "zhé le",
+    "这里指在战斗中损失了人马。": "zhè lǐ zhǐ zài zhàn dòu zhōng sǔn shī le rén mǎ",
+    "冀州牧": "jì zhōu mù",
+    "掌管冀州军政事务的长官，冀州是当时的一个州。": "zhǎng guǎn jì zhōu jūn zhèng shì wù de zhǎng guān jì zhōu shì dāng shí de yī gè zhōu",
+    "谋士": "móu shì",
+    "替人分析局势、出主意的人。": "tì rén fēn xī jú shì chū zhǔ yi de rén",
+    "问罪": "wèn zuì",
+    "追究对方的过错，要求对方承担责任。": "zhuī jiū duì fāng de guò cuò yāo qiú duì fāng chéng dān zé rèn",
+    "袁绍给韩馥通风报信时，藏起了哪半句话？": "yuán shào gěi hán fù tōng fēng bào xìn shí cáng qǐ le nǎ bàn jù huà",
+    "他告诉韩馥，公孙瓒要来攻打冀州，却没有说，正是自己约公孙瓒出兵。韩馥于是把招来对手的人当成了能替他解围的人，还主动把他请进城。": "tā gào su hán fù gōng sūn zàn yào lái gōng dǎ jì zhōu què méi yǒu shuō zhèng shì zì jǐ yuē gōng sūn zàn chū bīng hán fù yú shì bǎ zhāo lái duì shǒu de rén dàng chéng le néng tì tā jiě wéi de rén hái zhǔ dòng bǎ tā qǐng jìn chéng",
+    "青年赵云救下公孙瓒": "qīng nián zhào yún jiù xià gōng sūn zàn",
+    "赵云第一次出现": "zhào yún dì yī cì chū xiàn",
+    "袁绍和公孙瓒在磐河桥两头摆开阵势。公孙瓒在桥上责问袁绍，袁绍却说：“韩馥愿意把冀州让给我，与你有什么关系？”两人越吵越凶，袁绍手下的文丑挺枪冲上桥来。": "yuán shào hé gōng sūn zàn zài pán hé qiáo liǎng tóu bǎi kāi zhèn shì gōng sūn zàn zài qiáo shàng zé wèn yuán shào yuán shào què shuō hán fù yuàn yì bǎ jì zhōu ràng gěi wǒ yǔ nǐ yǒu shén me guān xi liǎng rén yuè chǎo yuè xiōng yuán shào shǒu xià de wén chǒu tǐng qiāng chōng shàng qiáo lái",
+    "公孙瓒抵挡不住，一路败逃，连头盔都掉了。转过山坡，战马前蹄一绊，他滚到了坡下。文丑正要刺来，草坡左边忽然冲出一位少年将军！": "gōng sūn zàn dǐ dǎng bù zhù yī lù bài táo lián tóu kuī dōu diào le zhuǎn guò shān pō zhàn mǎ qián tí yī bàn tā gǔn dào le pō xià wén chǒu zhèng yào cì lái cǎo pō zuǒ biān hū rán chōng chū yī wèi shào nián jiāng jūn",
+    "少年和文丑大战五六十个回合，不分胜负。援军一到，文丑便走。公孙瓒忙问恩人姓名。少年答道：“我叫赵云，字子龙，从常山真定来。我看袁绍无心救百姓，特地来投奔您。”": "shào nián hé wén chǒu dà zhàn wǔ liù shí gè huí hé bù fēn shèng fù yuán jūn yī dào wén chǒu biàn zǒu gōng sūn zàn máng wèn ēn rén xìng míng shào nián dá dào wǒ jiào zhào yún zì zǐ lóng cóng cháng shān zhēn dìng lái wǒ kàn yuán shào wú xīn jiù bǎi xìng tè dì lái tóu bèn nín",
+    "阵势": "zhèn shì",
+    "军队为了迎战而排成的队形。": "jūn duì wèi le yíng zhàn ér pái chéng de duì xíng",
+    "回合": "huí hé",
+    "这里指骑马交战的两人交手一个来回。": "zhè lǐ zhǐ qí mǎ jiāo zhàn de liǎng rén jiāo shǒu yī gè lái huí",
+    "常山真定": "cháng shān zhēn dìng",
+    "赵云的家乡。真定是县名，当时归常山管辖。": "zhào yún de jiā xiāng zhēn dìng shì xiàn míng dāng shí guī cháng shān guǎn xiá",
+    "少年在草坡旁出现时，小说为什么不马上报出他的名字？": "shào nián zài cǎo pō páng chū xiàn shí xiǎo shuō wèi shén me bù mǎ shàng bào chū tā de míng zi",
+    "我们跟着公孙瓒先看见长枪，再看见少年和文丑打了五六十个回合。等危险过去，公孙瓒才有机会问姓名。这时“赵云”两个字，已经让人想起他救人的那一幕。": "wǒ men gēn zhe gōng sūn zàn xiān kàn jiàn cháng qiāng zài kàn jiàn shào nián hé wén chǒu dǎ le wǔ liù shí gè huí hé děng wēi xiǎn guò qù gōng sūn zàn cái yǒu jī huì wèn xìng míng zhè shí zhào yún liǎng gè zì yǐ jīng ràng rén xiǎng qǐ tā jiù rén de nà yī mù",
+    "界桥上的来回冲锋": "jiè qiáo shàng de lái huí chōng fēng",
+    "界桥前的援军": "jiè qiáo qián de yuán jūn",
+    "第二天，袁绍手下的麹义让八百名弓弩手藏在盾牌后。公孙瓒的先锋越冲越近，他们一动不动。忽然一声炮响，八百人齐射！麹义一路冲到界桥，砍倒了公孙瓒的帅旗。": "dì èr tiān yuán shào shǒu xià de qū yì ràng bā bǎi míng gōng nǔ shǒu cáng zài dùn pái hòu gōng sūn zàn de xiān fēng yuè chōng yuè jìn tā men yī dòng bù dòng hū rán yī shēng pào xiǎng bā bǎi rén qí shè qū yì yī lù chōng dào jiè qiáo kǎn dǎo le gōng sūn zàn de shuài qí",
+    "谁知追到后军，麹义撞上了赵云。赵云一枪打倒麹义，直冲到袁绍面前。袁绍的援军赶到，赵云护着公孙瓒冲出重围，退回界桥。袁绍抢先追过桥，山后又冲出刘备、关羽、张飞，逼得他掉头逃回。": "shéi zhī zhuī dào hòu jūn qū yì zhuàng shàng le zhào yún zhào yún yī qiāng dǎ dǎo qū yì zhí chōng dào yuán shào miàn qián yuán shào de yuán jūn gǎn dào zhào yún hù zhe gōng sūn zàn chōng chū chóng wéi tuì huí jiè qiáo yuán shào qiǎng xiān zhuī guò qiáo shān hòu yòu chōng chū liú bèi guān yǔ zhāng fēi bī de tā diào tóu táo huí",
+    "两军相持一个多月，董卓借皇帝的名义派人来劝和。临别时，刘备和新结识的赵云握着手，谁也舍不得走。": "liǎng jūn xiāng chí yī gè duō yuè dǒng zhuó jiè huáng dì de míng yì pài rén lái quàn hé lín bié shí liú bèi hé xīn jié shí de zhào yún wò zhe shǒu shéi yě shě bu de zǒu",
+    "弓弩手": "gōng nǔ shǒu",
+    "使用弓或弩放箭的士兵，弩是装有发射机关的射箭兵器。": "shǐ yòng gōng huò nǔ fàng jiàn de shì bīng nǔ shì zhuāng yǒu fā shè jī guān de shè jiàn bīng qì",
+    "帅旗": "shuài qí",
+    "标明主帅所在位置的大旗。": "biāo míng zhǔ shuài suǒ zài wèi zhì de dà qí",
+    "后军": "hòu jūn",
+    "行军、列阵时排在大队后面的部队。": "xíng jūn liè zhèn shí pái zài dà duì hòu miàn de bù duì",
+    "相持": "xiāng chí",
+    "双方互不相让，谁也没能取胜。": "shuāng fāng hù bù xiāng ràng shéi yě méi néng qǔ shèng",
+    "同一座界桥，袁绍的人马来来回回。哪两次增援让追兵吃了苦头？": "tóng yī zuò jiè qiáo yuán shào de rén mǎ lái lái huí huí nǎ liǎng cì zēng yuán ràng zhuī bīng chī le kǔ tou",
+    "公孙瓒把刚来投奔的赵云留在后军，麹义追得太深，正撞上他。等袁绍追过桥，刘备三兄弟又从山后赶来。两次追兵都只看见眼前的败军。": "gōng sūn zàn bǎ gāng lái tóu bèn de zhào yún liú zài hòu jūn qū yì zhuī de tài shēn zhèng zhuàng shàng tā děng yuán shào zhuī guò qiáo liú bèi sān xiōng dì yòu cóng shān hòu gǎn lái liǎng cì zhuī bīng dōu zhǐ kàn jiàn yǎn qián de bài jūn",
+    "一封信点燃旧仇": "yī fēng xìn diǎn rán jiù chóu",
+    "孙策随父亲出征": "sūn cè suí fù qin chū zhēng",
+    "袁术向哥哥袁绍要一千匹马，没要到。又向刘表借粮，刘表也拒绝了。袁术怀恨在心，悄悄给孙坚写了封信，说袁绍正和刘表商量偷袭江东，叫孙坚赶快打荆州，自己去打冀州。": "yuán shù xiàng gē ge yuán shào yào yī qiān pǐ mǎ méi yào dào yòu xiàng liú biǎo jiè liáng liú biǎo yě jù jué le yuán shù huái hèn zài xīn qiāo qiāo gěi sūn jiān xiě le fēng xìn shuō yuán shào zhèng hé liú biǎo shāng liang tōu xí jiāng dōng jiào sūn jiān gǎn kuài dǎ jīng zhōu zì jǐ qù dǎ jì zhōu",
+    "程普提醒孙坚：“袁术的话可不能全信。”孙坚说：“刘表上次拦我的路，这个仇我自己就要报，哪用等袁术来帮忙！”他让黄盖备好战船，把兵器、粮草和战马都装上船。": "chéng pǔ tí xǐng sūn jiān yuán shù de huà kě bù néng quán xìn sūn jiān shuō liú biǎo shàng cì lán wǒ de lù zhè ge chóu wǒ zì jǐ jiù yào bào nǎ yòng děng yuán shù lái bāng máng tā ràng huáng gài bèi hǎo zhàn chuán bǎ bīng qì liáng cǎo hé zhàn mǎ dōu zhuāng shàng chuán",
+    "临行前，弟弟孙静还在劝：“江东才刚安定，何苦为旧恨起大军？”孙坚不听。长子孙策请求随行，父子俩一同登船。": "lín xíng qián dì di sūn jìng hái zài quàn jiāng dōng cái gāng ān dìng hé kǔ wèi jiù hèn qǐ dà jūn sūn jiān bù tīng zhǎng zǐ sūn cè qǐng qiú suí xíng fù zǐ liǎ yī tóng dēng chuán",
+    "偷袭": "tōu xí",
+    "趁对方没有防备，突然发起进攻。": "chèn duì fāng méi yǒu fáng bèi tū rán fā qǐ jìn gōng",
+    "荆州": "jīng zhōu",
+    "当时的一个州，刘表掌管的地方。": "dāng shí de yī gè zhōu liú biǎo zhǎng guǎn de dì fāng",
+    "江东": "jiāng dōng",
+    "这里指长江下游南岸一带，孙坚从那里出兵。": "zhè lǐ zhǐ cháng jiāng xià yóu nán àn yī dài sūn jiān cóng nà lǐ chū bīng",
+    "长子": "zhǎng zǐ",
+    "几个儿子中年纪最大的一个。": "jǐ gè ér zi zhōng nián jì zuì dà de yī gè",
+    "假如孙坚没有收到袁术的信，他还想不想打刘表？": "jiǎ rú sūn jiān méi yǒu shōu dào yuán shù de xìn tā hái xiǎng bù xiǎng dǎ liú biǎo",
+    "程普担心袁术使诈，孙坚却说不指望袁术帮忙。再看弟弟孙静的劝告，两个人都提到旧仇。袁术这封信找准了孙坚心里一直放不下的那件事。": "chéng pǔ dān xīn yuán shù shǐ zhà sūn jiān què shuō bù zhǐ wàng yuán shù bāng máng zài kàn dì di sūn jìng de quàn gào liǎng gè rén dōu tí dào jiù chóu yuán shù zhè fēng xìn zhǎo zhǔn le sūn jiān xīn lǐ yī zhí fàng bù xià de nà jiàn shì",
+    "把敌人的箭还回去": "bǎ dí rén de jiàn huán huí qù",
+    "收箭再射回去": "shōu jiàn zài shè huí qù",
+    "战船一靠岸，刘表手下的黄祖就让弓弩手放箭。孙坚却叫士兵伏在船里。接连三天，战船几十次靠近岸边，又退回江中。岸上的箭射光了，船上却拔下十几万支箭！": "zhàn chuán yī kào àn liú biǎo shǒu xià de huáng zǔ jiù ràng gōng nǔ shǒu fàng jiàn sūn jiān què jiào shì bīng fú zài chuán lǐ jiē lián sān tiān zhàn chuán jǐ shí cì kào jìn àn biān yòu tuì huí jiāng zhōng àn shàng de jiàn shè guāng le chuán shàng què bá xià shí jǐ wàn zhī jiàn",
+    "恰好顺风，孙坚一声令下，士兵把收来的箭齐射回去。黄祖的队伍挡不住，孙坚趁机登岸。后来两军又在邓城外交战。孙策见敌将陈生要上前助战，按住长枪，拉弓一箭，把他射下马来。": "qià hǎo shùn fēng sūn jiān yī shēng lìng xià shì bīng bǎ shōu lái de jiàn qí shè huí qù huáng zǔ de duì wu dǎng bù zhù sūn jiān chèn jī dēng àn hòu lái liǎng jūn yòu zài dèng chéng wài jiāo zhàn sūn cè jiàn dí jiàng chén shēng yào shàng qián zhù zhàn àn zhù cháng qiāng lā gōng yī jiàn bǎ tā shè xià mǎ lái",
+    "孙坚一路打到襄阳，分兵围城。忽然狂风吹断了帅旗的旗杆。韩当劝他暂时退兵。孙坚说：“眼看就要赢了！”反倒催得更急了。": "sūn jiān yī lù dǎ dào xiāng yáng fēn bīng wéi chéng hū rán kuáng fēng chuī duàn le shuài qí de qí gān hán dāng quàn tā zàn shí tuì bīng sūn jiān shuō yǎn kàn jiù yào yíng le fǎn dào cuī de gèng jí le",
+    "军队中用弓或弩射箭的士兵。": "jūn duì zhōng yòng gōng huò nǔ shè jiàn de shì bīng",
+    "顺风": "shùn fēng",
+    "风朝着船前进或箭射出的方向吹。": "fēng cháo zhe chuán qián jìn huò jiàn shè chū de fāng xiàng chuī",
+    "分兵": "fēn bīng",
+    "把一支军队分成几队，分别行动。": "bǎ yī zhī jūn duì fēn chéng jǐ duì fēn bié xíng dòng",
+    "表示主帅在哪里的大旗。": "biǎo shì zhǔ shuài zài nǎ lǐ de dà qí",
+    "孙坚为什么让船一次次靠岸，却连着三天都不叫士兵上岸？": "sūn jiān wèi shén me ràng chuán yī cì cì kào àn què lián zhe sān tiān dōu bù jiào shì bīng shàng àn",
+    "每靠岸一次，黄祖的士兵就得再放一轮箭。等岸上用完了箭，孙坚这边却攒够了。再加上风正往岸上吹，他才下令还击，给登岸的队伍开路。": "měi kào àn yī cì huáng zǔ de shì bīng jiù děi zài fàng yī lún jiàn děng àn shàng yòng wán le jiàn sūn jiān zhè biān què zǎn gòu le zài jiā shàng fēng zhèng wǎng àn shàng chuī tā cái xià lìng huán jī gěi dēng àn de duì wu kāi lù",
+    "岘山里的埋伏": "xiàn shān lǐ de mái fú",
+    "孙策想接父亲回家": "sūn cè xiǎng jiē fù qin huí jiā",
+    "黄昏，吕公带兵出襄阳，去向袁绍求救。谋士蒯良早已交代，若有追兵，就把他们引到岘山的埋伏处。": "huáng hūn lǚ gōng dài bīng chū xiāng yáng qù xiàng yuán shào qiú jiù móu shì kuǎi liáng zǎo yǐ jiāo dài ruò yǒu zhuī bīng jiù bǎ tā men yǐn dào xiàn shān de mái fú chù",
+    "孙坚没等诸将会合，只带三十多名骑兵追去。他马快，独自冲在前面。吕公只接了一招就拐进山路，不见了。孙坚正要上山，忽然锣声一响，山上落石滚滚，林中乱箭齐发。孙坚在岘山战死了。": "sūn jiān méi děng zhū jiàng huì hé zhǐ dài sān shí duō míng qí bīng zhuī qù tā mǎ kuài dú zì chōng zài qián miàn lǚ gōng zhǐ jiē le yī zhāo jiù guǎi jìn shān lù bù jiàn le sūn jiān zhèng yào shàng shān hū rán luó shēng yī xiǎng shān shàng luò shí gǔn gǔn lín zhōng luàn jiàn qí fā sūn jiān zài xiàn shān zhàn sǐ le",
+    "天亮收兵，孙策才得知父亲战死，遗体还被抬进了城，放声大哭。黄盖说：“我活捉了黄祖，可以用他换回主公。”使者桓楷进城讲和，刘表刚刚答应，蒯良却站出来，要求先杀了使者！": "tiān liàng shōu bīng sūn cè cái dé zhī fù qin zhàn sǐ yí tǐ hái bèi tái jìn le chéng fàng shēng dà kū huáng gài shuō wǒ huó zhuō le huáng zǔ kě yǐ yòng tā huàn huí zhǔ gōng shǐ zhě huán kǎi jìn chéng jiǎng hé liú biǎo gāng gāng dā ying kuǎi liáng què zhàn chū lái yāo qiú xiān shā le shǐ zhě",
+    "黄昏": "huáng hūn",
+    "太阳刚落山、天还没完全黑的时候。": "tài yáng gāng luò shān tiān hái méi wán quán hēi de shí hou",
+    "收兵": "shōu bīng",
+    "结束这一次战斗，让队伍撤回。": "jié shù zhè yī cì zhàn dòu ràng duì wu chè huí",
+    "使者": "shǐ zhě",
+    "受人委托，去向另一方传话、商量事情的人。": "shòu rén wěi tuō qù xiàng lìng yī fāng chuán huà shāng liang shì qing de rén",
+    "讲和": "jiǎng hé",
+    "交战的双方商量停战。": "jiāo zhàn de shuāng fāng shāng liang tíng zhàn",
+    "吕公带着求救信出城，要是孙坚没有追，他的任务就落空了吗？": "lǚ gōng dài zhe qiú jiù xìn chū chéng yào shì sūn jiān méi yǒu zhuī tā de rèn wù jiù luò kōng le ma",
+    "蒯良留了两种安排。有人追，就把追兵引进埋伏，得手后放炮通知城里接应。没人追，就不放炮，赶路送信。同一支出城的队伍，两种情形都用得上。": "kuǎi liáng liú le liǎng zhǒng ān pái yǒu rén zhuī jiù bǎ zhuī bīng yǐn jìn mái fú dé shǒu hòu fàng pào tōng zhī chéng lǐ jiē yìng méi rén zhuī jiù bù fàng pào gǎn lù sòng xìn tóng yī zhī chū chéng de duì wu liǎng zhǒng qíng xíng dōu yòng de shàng"
+  }
+}

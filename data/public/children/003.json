@@ -1,0 +1,347 @@
+{
+  "number": 3,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "这六幕故事根据《三国演义》第三回改写。保留何进遇害、董卓进京、吕布改变阵营以及袁绍反对废立等主要情节。",
+  "characterNames": {
+    "cao-cao": "曹操",
+    "he-jin": "何进",
+    "yuan-shao": "袁绍",
+    "dong-zhuo": "董卓",
+    "lv-bu": "吕布",
+    "ding-yuan": "丁原",
+    "li-su": "李肃"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "何进独自走进宫门",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "he-jin",
+        "yuan-shao",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "曹操说：“只办那几个带头作恶的就够了。调这么多兵，消息还能瞒得住吗？”何进不听，连夜派人去送密诏。董卓接到命令，立刻带兵向洛阳进发。",
+        "张让等人果然得了消息，抢先在宫门内埋伏了五十名刀斧手，又求何太后召哥哥进宫。陈琳、袁绍都劝何进别去。曹操说：“请十常侍先出来，您再进去。”何进笑了：“大权在我，他们能怎样？”",
+        "袁绍和曹操带剑护送。到了宫门，里面传话，只许何进一人入内。何进昂首走了进去。等他发觉四面宫门紧闭，伏兵已经冲了出来。"
+      ],
+      "words": [
+        {
+          "term": "密诏",
+          "meaning": "秘密传送的皇帝命令。"
+        },
+        {
+          "term": "刀斧手",
+          "meaning": "拿着刀、斧等兵器，听命行事的武士。"
+        },
+        {
+          "term": "昂首",
+          "meaning": "把头高高抬起。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/003/scene-01.webp",
+        "alt": "儿童绘本插画：何进独自走进正在关闭的宫门，袁绍和曹操在门外焦急地阻拦",
+        "caption": "第1幕 · 何进走进陷阱 · 据小说创作"
+      },
+      "question": "何进身边有带剑的袁绍、曹操，为什么还是独自撞进了埋伏？",
+      "insight": "十常侍借太后的名义划了一道界线。护送的人到宫门就得停下，何进却相信自己的权势仍能保护他。曹操让十常侍先出来，恰好能让他们离开布置好了的地方。"
+    },
+    {
+      "section": 2,
+      "title": "宫里宫外乱成一团",
+      "originalSections": [
+        2,
+        3
+      ],
+      "characters": [
+        "yuan-shao",
+        "cao-cao",
+        "emperor-shao",
+        "emperor-xian"
+      ],
+      "paragraphs": [
+        "“请将军上车！”袁绍等了好久，朝宫里大喊。墙内传来回话，何进已被杀了！宫门外燃起大火，袁术率先冲入，袁绍、曹操也破门而进。乱兵追杀宦官，还错杀了许多无辜的人。",
+        "张让等人挟持少帝刘辩和弟弟陈留王刘协，连夜逃到河边。追兵赶到，张让投河而死。兄弟俩躲在草里，又饿又怕，连哭也不敢出声。",
+        "刘协说：“得另找条活路！”两人把衣服系在一起，跟着成群的萤火虫摸到了路。庄主崔毅收留了他们。官员闵贡寻来，刘辩骑上庄里的瘦马，刘协与闵贡同骑，动身回京。"
+      ],
+      "words": [
+        {
+          "term": "挟持",
+          "meaning": "强行控制住别人，逼他听从自己的安排。"
+        },
+        {
+          "term": "少帝",
+          "meaning": "这里指年纪很小就当上皇帝的刘辩。"
+        },
+        {
+          "term": "陈留王",
+          "meaning": "刘协当时的封号，陈留是地名。"
+        },
+        {
+          "term": "庄主",
+          "meaning": "这里指庄院的主人。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/003/scene-02.webp",
+        "alt": "儿童绘本插画：夜色中袁绍和曹操带人寻找两位皇子，远处宫城有火光",
+        "caption": "第2幕 · 混乱中的皇宫 · 据小说创作"
+      },
+      "question": "明明有人在找皇帝，兄弟俩为什么躲在草里不出声？",
+      "insight": "黑暗中只有喊声和马蹄声。他们连来的是谁都弄不清，哪敢贸然呼救？读者知道闵贡正在找人，躲在草里的两个孩子却不知道。"
+    },
+    {
+      "section": 3,
+      "title": "董卓把军队带进洛阳",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "dong-zhuo"
+      ],
+      "paragraphs": [
+        "回京路上，忽然尘土遮天，一员大将高声喝问：“天子在哪儿？”刘辩吓得说不出话。刘协勒马上前：“你是谁？”",
+        "“西凉刺史董卓！”刘协问：“你来保驾，还是来劫驾？”董卓答：“特来保驾。”刘协又问：“天子就在这里，你怎么还不下马？”董卓慌忙跳下马，在路旁行礼。他暗暗惊奇，竟动了改立刘协为帝的念头。",
+        "回宫后，传国玉玺不见了。董卓驻军城外，天天带铁甲骑兵进城，闹得百姓不得安宁。他又收编了何进兄弟的军队，听从谋士李儒的建议，请百官到温明园赴宴。"
+      ],
+      "words": [
+        {
+          "term": "刺史",
+          "meaning": "古时朝廷派到各州监察地方的官员，东汉末年有些刺史还统领军队。"
+        },
+        {
+          "term": "保驾",
+          "meaning": "保护出行的皇帝。"
+        },
+        {
+          "term": "传国玉玺",
+          "meaning": "相传由历代皇帝传下来的玉印。"
+        },
+        {
+          "term": "收编",
+          "meaning": "把别的队伍接收过来，编入自己的军队。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/003/scene-03.webp",
+        "alt": "儿童绘本插画：董卓骑马带大军进入洛阳，街边百姓紧张躲避，远处是皇宫",
+        "caption": "第3幕 · 董卓带兵进京 · 据小说创作"
+      },
+      "question": "董卓刚才还威风凛凛，刘协哪句话让他非下马不可？",
+      "insight": "刘协先让董卓亲口说出自己是来保护皇帝的，才请他下马行礼。董卓若还骑着马对天子大呼小叫，就跟自己刚说的话对不上了。"
+    },
+    {
+      "section": 4,
+      "title": "丁原身后的猛将",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "dong-zhuo",
+        "ding-yuan",
+        "lv-bu"
+      ],
+      "paragraphs": [
+        "酒过几巡，董卓叫停了乐声：“少帝太软弱，我要改立陈留王！”满座鸦雀无声。忽然，有人推开桌子走上前：“不可！不可！天子有什么过错？”说话的是丁原。",
+        "董卓拔剑要动手。李儒瞧见丁原身后站着一员猛将，手握方天画戟，正怒目而视，连忙说：“今天喝酒，国事改天再议。”丁原走后，卢植也站出来反对。酒宴不欢而散。",
+        "散席后，那员猛将在园门外纵马来回奔驰。董卓才知道，他是丁原的义子吕布。第二天两军交战，吕布挺戟冲来，董卓大败，退了三十多里。"
+      ],
+      "words": [
+        {
+          "term": "鸦雀无声",
+          "meaning": "形容周围安静得一点声音也没有。"
+        },
+        {
+          "term": "方天画戟",
+          "meaning": "一种长柄兵器，顶端有尖头，两旁有弯月形的利刃。"
+        },
+        {
+          "term": "义子",
+          "meaning": "没有亲生父子关系，后来认下的儿子。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/003/scene-04.webp",
+        "alt": "儿童绘本插画：丁原站在宴席前反对董卓，吕布手握方天画戟站在他身后",
+        "caption": "第4幕 · 丁原反对董卓 · 据小说创作"
+      },
+      "question": "请百官来议论换皇帝的明明是李儒，怎么劝大家改天再谈的也是他？",
+      "insight": "李儒原想借董卓的兵威压住众人。看见吕布手里的戟，他知道丁原也有人保护。说一句“改天再议”，既让董卓有台阶下，也避开了眼前的冲突。"
+    },
+    {
+      "section": 5,
+      "title": "一匹赤兔马，换走了吕布",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "lv-bu",
+        "li-su",
+        "dong-zhuo",
+        "ding-yuan"
+      ],
+      "paragraphs": [
+        "董卓想让吕布转过来帮自己。吕布的同乡李肃说：“我去劝他！请把您的赤兔马给我，再备些金银珠宝。”",
+        "那匹马浑身火红，找不出半根杂毛。吕布一见就喜欢，摆酒款待李肃。席间，李肃故意说起丁原。听吕布抱怨没遇上好主公，他便大夸董卓。等吕布说想去投奔，李肃才摆出金子、珍珠和玉带：“这些，连同赤兔马，都是董公送你的。”",
+        "吕布想了很久，决定拿丁原的性命做见面礼。当晚，丁原正点着蜡烛读书，吕布进帐杀了他。第二天，吕布拜见董卓，认他做了义父。"
+      ],
+      "words": [
+        {
+          "term": "同乡",
+          "meaning": "来自同一个地方的人。"
+        },
+        {
+          "term": "款待",
+          "meaning": "热情地招待客人。"
+        },
+        {
+          "term": "主公",
+          "meaning": "旧时部下对自己所跟随的首领的尊称。"
+        },
+        {
+          "term": "义父",
+          "meaning": "自己认作父亲的人。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/003/scene-05.webp",
+        "alt": "儿童绘本插画：吕布抚摸红色的赤兔马，李肃在旁展示金子和玉带，远处董卓等待消息",
+        "caption": "第5幕 · 李肃用赤兔马劝吕布 · 据小说创作"
+      },
+      "question": "李肃刚牵来赤兔马时，为什么还不说送马的人是董卓？",
+      "insight": "吕布起初只知道老乡来送礼。等他说出自己在丁原手下并不如意，李肃才推荐董卓。吕布又愁没门路，这时再揭开送礼人的身份，门路就摆在了眼前。"
+    },
+    {
+      "section": 6,
+      "title": "两把剑同时出了鞘",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "dong-zhuo",
+        "lv-bu",
+        "yuan-shao"
+      ],
+      "paragraphs": [
+        "董卓又摆下酒宴。这一次，吕布带着一千多名披甲士兵，守在董卓身边。",
+        "酒过几巡，董卓拔出剑：“我要把少帝降为弘农王，改立陈留王为皇帝。谁不答应，就杀谁！”大臣们吓得不敢开口。袁绍却挺身而出：“天子才刚即位，又没做错什么。你擅自换皇帝，跟造反有什么两样？”",
+        "董卓大怒：“天下的事由我说了算！你以为我的剑不够锋利吗？”袁绍也拔出剑来：“你的剑利，我的剑也不钝！”两人在宴席上持剑相对，谁也不让。"
+      ],
+      "words": [
+        {
+          "term": "披甲",
+          "meaning": "穿上作战时保护身体的铠甲。"
+        },
+        {
+          "term": "即位",
+          "meaning": "正式登上君主的位置。"
+        },
+        {
+          "term": "擅自",
+          "meaning": "没有得到允许，自己就作了决定。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/003/scene-06.webp",
+        "alt": "儿童绘本插画：袁绍和董卓在宴席前同时拔剑，吕布持戟站在董卓身后，大臣们惊慌退开",
+        "caption": "第6幕 · 袁绍拔剑反对董卓 · 据小说创作"
+      },
+      "question": "两场酒宴都有大臣反对董卓，也都有吕布在场。最要紧的变化在哪里？",
+      "insight": "头一回，吕布站在丁原身后，李儒见了他赶紧劝董卓收手。第二回，吕布带着士兵护卫董卓。袁绍这时拔剑，面对的除了董卓，还有上一次让董卓都害怕的吕布。"
+    }
+  ],
+  "pinyin": {
+    "议温明董卓叱丁原 馈金珠李肃说吕布": "yì wēn míng dǒng zhuó chì dīng yuán kuì jīn zhū lǐ sù shuì lǚ bù",
+    "何进独自走进宫门": "hé jìn dú zì zǒu jìn gōng mén",
+    "何进走进陷阱": "hé jìn zǒu jìn xiàn jǐng",
+    "曹操说：“只办那几个带头作恶的就够了。调这么多兵，消息还能瞒得住吗？”何进不听，连夜派人去送密诏。董卓接到命令，立刻带兵向洛阳进发。": "cáo cāo shuō zhǐ bàn nà jǐ gè dài tóu zuò è de jiù gòu le diào zhè me duō bīng xiāo xi hái néng mán de zhù ma hé jìn bù tīng lián yè pài rén qù sòng mì zhào dǒng zhuó jiē dào mìng lìng lì kè dài bīng xiàng luò yáng jìn fā",
+    "张让等人果然得了消息，抢先在宫门内埋伏了五十名刀斧手，又求何太后召哥哥进宫。陈琳、袁绍都劝何进别去。曹操说：“请十常侍先出来，您再进去。”何进笑了：“大权在我，他们能怎样？”": "zhāng ràng děng rén guǒ rán dé le xiāo xi qiǎng xiān zài gōng mén nèi mái fú le wǔ shí míng dāo fǔ shǒu yòu qiú hé tài hòu zhào gē ge jìn gōng chén lín yuán shào dōu quàn hé jìn bié qù cáo cāo shuō qǐng shí cháng shì xiān chū lái nín zài jìn qù hé jìn xiào le dà quán zài wǒ tā men néng zěn yàng",
+    "袁绍和曹操带剑护送。到了宫门，里面传话，只许何进一人入内。何进昂首走了进去。等他发觉四面宫门紧闭，伏兵已经冲了出来。": "yuán shào hé cáo cāo dài jiàn hù sòng dào le gōng mén lǐ miàn chuán huà zhǐ xǔ hé jìn yī rén rù nèi hé jìn áng shǒu zǒu le jìn qù děng tā fā jué sì miàn gōng mén jǐn bì fú bīng yǐ jīng chōng le chū lái",
+    "密诏": "mì zhào",
+    "秘密传送的皇帝命令。": "mì mì chuán sòng de huáng dì mìng lìng",
+    "刀斧手": "dāo fǔ shǒu",
+    "拿着刀、斧等兵器，听命行事的武士。": "ná zhe dāo fǔ děng bīng qì tīng mìng xíng shì de wǔ shì",
+    "昂首": "áng shǒu",
+    "把头高高抬起。": "bǎ tóu gāo gāo tái qǐ",
+    "何进身边有带剑的袁绍、曹操，为什么还是独自撞进了埋伏？": "hé jìn shēn biān yǒu dài jiàn de yuán shào cáo cāo wèi shén me hái shì dú zì zhuàng jìn le mái fú",
+    "十常侍借太后的名义划了一道界线。护送的人到宫门就得停下，何进却相信自己的权势仍能保护他。曹操让十常侍先出来，恰好能让他们离开布置好了的地方。": "shí cháng shì jiè tài hòu de míng yì huà le yī dào jiè xiàn hù sòng de rén dào gōng mén jiù děi tíng xià hé jìn què xiāng xìn zì jǐ de quán shì réng néng bǎo hù tā cáo cāo ràng shí cháng shì xiān chū lái qià hǎo néng ràng tā men lí kāi bù zhì hǎo le de dì fāng",
+    "宫里宫外乱成一团": "gōng lǐ gōng wài luàn chéng yī tuán",
+    "混乱中的皇宫": "hùn luàn zhōng de huáng gōng",
+    "“请将军上车！”袁绍等了好久，朝宫里大喊。墙内传来回话，何进已被杀了！宫门外燃起大火，袁术率先冲入，袁绍、曹操也破门而进。乱兵追杀宦官，还错杀了许多无辜的人。": "qǐng jiāng jūn shàng chē yuán shào děng le hǎo jiǔ cháo gōng lǐ dà hǎn qiáng nèi chuán lái huí huà hé jìn yǐ bèi shā le gōng mén wài rán qǐ dà huǒ yuán shù shuài xiān chōng rù yuán shào cáo cāo yě pò mén ér jìn luàn bīng zhuī shā huàn guān hái cuò shā le xǔ duō wú gū de rén",
+    "张让等人挟持少帝刘辩和弟弟陈留王刘协，连夜逃到河边。追兵赶到，张让投河而死。兄弟俩躲在草里，又饿又怕，连哭也不敢出声。": "zhāng ràng děng rén xié chí shào dì liú biàn hé dì di chén liú wáng liú xié lián yè táo dào hé biān zhuī bīng gǎn dào zhāng ràng tóu hé ér sǐ xiōng dì liǎ duǒ zài cǎo lǐ yòu è yòu pà lián kū yě bù gǎn chū shēng",
+    "刘协说：“得另找条活路！”两人把衣服系在一起，跟着成群的萤火虫摸到了路。庄主崔毅收留了他们。官员闵贡寻来，刘辩骑上庄里的瘦马，刘协与闵贡同骑，动身回京。": "liú xié shuō děi lìng zhǎo tiáo huó lù liǎng rén bǎ yī fu jì zài yī qǐ gēn zhe chéng qún de yíng huǒ chóng mō dào le lù zhuāng zhǔ cuī yì shōu liú le tā men guān yuán mǐn gòng xún lái liú biàn qí shàng zhuāng lǐ de shòu mǎ liú xié yǔ mǐn gòng tóng qí dòng shēn huí jīng",
+    "挟持": "xié chí",
+    "强行控制住别人，逼他听从自己的安排。": "qiáng xíng kòng zhì zhù bié rén bī tā tīng cóng zì jǐ de ān pái",
+    "少帝": "shào dì",
+    "这里指年纪很小就当上皇帝的刘辩。": "zhè lǐ zhǐ nián jì hěn xiǎo jiù dāng shàng huáng dì de liú biàn",
+    "陈留王": "chén liú wáng",
+    "刘协当时的封号，陈留是地名。": "liú xié dāng shí de fēng hào chén liú shì dì míng",
+    "庄主": "zhuāng zhǔ",
+    "这里指庄院的主人。": "zhè lǐ zhǐ zhuāng yuàn de zhǔ rén",
+    "明明有人在找皇帝，兄弟俩为什么躲在草里不出声？": "míng míng yǒu rén zài zhǎo huáng dì xiōng dì liǎ wèi shén me duǒ zài cǎo lǐ bù chū shēng",
+    "黑暗中只有喊声和马蹄声。他们连来的是谁都弄不清，哪敢贸然呼救？读者知道闵贡正在找人，躲在草里的两个孩子却不知道。": "hēi àn zhōng zhǐ yǒu hǎn shēng hé mǎ tí shēng tā men lián lái de shì shéi dōu nòng bù qīng nǎ gǎn mào rán hū jiù dú zhě zhī dào mǐn gòng zhèng zài zhǎo rén duǒ zài cǎo lǐ de liǎng gè hái zi què bù zhī dào",
+    "董卓把军队带进洛阳": "dǒng zhuó bǎ jūn duì dài jìn luò yáng",
+    "董卓带兵进京": "dǒng zhuó dài bīng jìn jīng",
+    "回京路上，忽然尘土遮天，一员大将高声喝问：“天子在哪儿？”刘辩吓得说不出话。刘协勒马上前：“你是谁？”": "huí jīng lù shàng hū rán chén tǔ zhē tiān yī yuán dà jiàng gāo shēng hè wèn tiān zǐ zài nǎ ér liú biàn xià de shuō bù chū huà liú xié lè mǎ shàng qián nǐ shì shéi",
+    "“西凉刺史董卓！”刘协问：“你来保驾，还是来劫驾？”董卓答：“特来保驾。”刘协又问：“天子就在这里，你怎么还不下马？”董卓慌忙跳下马，在路旁行礼。他暗暗惊奇，竟动了改立刘协为帝的念头。": "xī liáng cì shǐ dǒng zhuó liú xié wèn nǐ lái bǎo jià hái shì lái jié jià dǒng zhuó dá tè lái bǎo jià liú xié yòu wèn tiān zǐ jiù zài zhè lǐ nǐ zěn me hái bù xià mǎ dǒng zhuó huāng máng tiào xià mǎ zài lù páng xíng lǐ tā àn àn jīng qí jìng dòng le gǎi lì liú xié wéi dì de niàn tou",
+    "回宫后，传国玉玺不见了。董卓驻军城外，天天带铁甲骑兵进城，闹得百姓不得安宁。他又收编了何进兄弟的军队，听从谋士李儒的建议，请百官到温明园赴宴。": "huí gōng hòu chuán guó yù xǐ bù jiàn le dǒng zhuó zhù jūn chéng wài tiān tiān dài tiě jiǎ qí bīng jìn chéng nào de bǎi xìng bù dé ān níng tā yòu shōu biān le hé jìn xiōng dì de jūn duì tīng cóng móu shì lǐ rú de jiàn yì qǐng bǎi guān dào wēn míng yuán fù yàn",
+    "刺史": "cì shǐ",
+    "古时朝廷派到各州监察地方的官员，东汉末年有些刺史还统领军队。": "gǔ shí cháo tíng pài dào gè zhōu jiān chá dì fāng de guān yuán dōng hàn mò nián yǒu xiē cì shǐ hái tǒng lǐng jūn duì",
+    "保驾": "bǎo jià",
+    "保护出行的皇帝。": "bǎo hù chū xíng de huáng dì",
+    "传国玉玺": "chuán guó yù xǐ",
+    "相传由历代皇帝传下来的玉印。": "xiāng chuán yóu lì dài huáng dì chuán xià lái de yù yìn",
+    "收编": "shōu biān",
+    "把别的队伍接收过来，编入自己的军队。": "bǎ bié de duì wu jiē shōu guò lái biān rù zì jǐ de jūn duì",
+    "董卓刚才还威风凛凛，刘协哪句话让他非下马不可？": "dǒng zhuó gāng cái hái wēi fēng lǐn lǐn liú xié nǎ jù huà ràng tā fēi xià mǎ bù kě",
+    "刘协先让董卓亲口说出自己是来保护皇帝的，才请他下马行礼。董卓若还骑着马对天子大呼小叫，就跟自己刚说的话对不上了。": "liú xié xiān ràng dǒng zhuó qīn kǒu shuō chū zì jǐ shì lái bǎo hù huáng dì de cái qǐng tā xià mǎ xíng lǐ dǒng zhuó ruò hái qí zhe mǎ duì tiān zǐ dà hū xiǎo jiào jiù gēn zì jǐ gāng shuō de huà duì bù shàng le",
+    "丁原身后的猛将": "dīng yuán shēn hòu de měng jiàng",
+    "丁原反对董卓": "dīng yuán fǎn duì dǒng zhuó",
+    "酒过几巡，董卓叫停了乐声：“少帝太软弱，我要改立陈留王！”满座鸦雀无声。忽然，有人推开桌子走上前：“不可！不可！天子有什么过错？”说话的是丁原。": "jiǔ guò jǐ xún dǒng zhuó jiào tíng le yuè shēng shào dì tài ruǎn ruò wǒ yào gǎi lì chén liú wáng mǎn zuò yā què wú shēng hū rán yǒu rén tuī kāi zhuō zi zǒu shàng qián bù kě bù kě tiān zǐ yǒu shén me guò cuò shuō huà de shì dīng yuán",
+    "董卓拔剑要动手。李儒瞧见丁原身后站着一员猛将，手握方天画戟，正怒目而视，连忙说：“今天喝酒，国事改天再议。”丁原走后，卢植也站出来反对。酒宴不欢而散。": "dǒng zhuó bá jiàn yào dòng shǒu lǐ rú qiáo jiàn dīng yuán shēn hòu zhàn zhe yī yuán měng jiàng shǒu wò fāng tiān huà jǐ zhèng nù mù ér shì lián máng shuō jīn tiān hē jiǔ guó shì gǎi tiān zài yì dīng yuán zǒu hòu lú zhí yě zhàn chū lái fǎn duì jiǔ yàn bù huān ér sàn",
+    "散席后，那员猛将在园门外纵马来回奔驰。董卓才知道，他是丁原的义子吕布。第二天两军交战，吕布挺戟冲来，董卓大败，退了三十多里。": "sàn xí hòu nà yuán měng jiàng zài yuán mén wài zòng mǎ lái huí bēn chí dǒng zhuó cái zhī dào tā shì dīng yuán de yì zǐ lǚ bù dì èr tiān liǎng jūn jiāo zhàn lǚ bù tǐng jǐ chōng lái dǒng zhuó dà bài tuì le sān shí duō lǐ",
+    "鸦雀无声": "yā què wú shēng",
+    "形容周围安静得一点声音也没有。": "xíng róng zhōu wéi ān jìng de yī diǎn shēng yīn yě méi yǒu",
+    "方天画戟": "fāng tiān huà jǐ",
+    "一种长柄兵器，顶端有尖头，两旁有弯月形的利刃。": "yī zhǒng cháng bǐng bīng qì dǐng duān yǒu jiān tóu liǎng páng yǒu wān yuè xíng de lì rèn",
+    "义子": "yì zǐ",
+    "没有亲生父子关系，后来认下的儿子。": "méi yǒu qīn shēng fù zǐ guān xi hòu lái rèn xià de ér zi",
+    "请百官来议论换皇帝的明明是李儒，怎么劝大家改天再谈的也是他？": "qǐng bǎi guān lái yì lùn huàn huáng dì de míng míng shì lǐ rú zěn me quàn dà jiā gǎi tiān zài tán de yě shì tā",
+    "李儒原想借董卓的兵威压住众人。看见吕布手里的戟，他知道丁原也有人保护。说一句“改天再议”，既让董卓有台阶下，也避开了眼前的冲突。": "lǐ rú yuán xiǎng jiè dǒng zhuó de bīng wēi yā zhù zhòng rén kàn jiàn lǚ bù shǒu lǐ de jǐ tā zhī dào dīng yuán yě yǒu rén bǎo hù shuō yī jù gǎi tiān zài yì jì ràng dǒng zhuó yǒu tái jiē xià yě bì kāi le yǎn qián de chōng tū",
+    "一匹赤兔马，换走了吕布": "yī pǐ chì tù mǎ huàn zǒu le lǚ bù",
+    "李肃用赤兔马劝吕布": "lǐ sù yòng chì tù mǎ quàn lǚ bù",
+    "董卓想让吕布转过来帮自己。吕布的同乡李肃说：“我去劝他！请把您的赤兔马给我，再备些金银珠宝。”": "dǒng zhuó xiǎng ràng lǚ bù zhuǎn guò lái bāng zì jǐ lǚ bù de tóng xiāng lǐ sù shuō wǒ qù quàn tā qǐng bǎ nín de chì tù mǎ gěi wǒ zài bèi xiē jīn yín zhū bǎo",
+    "那匹马浑身火红，找不出半根杂毛。吕布一见就喜欢，摆酒款待李肃。席间，李肃故意说起丁原。听吕布抱怨没遇上好主公，他便大夸董卓。等吕布说想去投奔，李肃才摆出金子、珍珠和玉带：“这些，连同赤兔马，都是董公送你的。”": "nà pǐ mǎ hún shēn huǒ hóng zhǎo bù chū bàn gēn zá máo lǚ bù yī jiàn jiù xǐ huan bǎi jiǔ kuǎn dài lǐ sù xí jiān lǐ sù gù yì shuō qǐ dīng yuán tīng lǚ bù bào yuàn méi yù shàng hǎo zhǔ gōng tā biàn dà kuā dǒng zhuó děng lǚ bù shuō xiǎng qù tóu bèn lǐ sù cái bǎi chū jīn zi zhēn zhū hé yù dài zhè xiē lián tóng chì tù mǎ dōu shì dǒng gōng sòng nǐ de",
+    "吕布想了很久，决定拿丁原的性命做见面礼。当晚，丁原正点着蜡烛读书，吕布进帐杀了他。第二天，吕布拜见董卓，认他做了义父。": "lǚ bù xiǎng le hěn jiǔ jué dìng ná dīng yuán de xìng mìng zuò jiàn miàn lǐ dàng wǎn dīng yuán zhèng diǎn zhe là zhú dú shū lǚ bù jìn zhàng shā le tā dì èr tiān lǚ bù bài jiàn dǒng zhuó rèn tā zuò le yì fù",
+    "同乡": "tóng xiāng",
+    "来自同一个地方的人。": "lái zì tóng yī gè dì fāng de rén",
+    "款待": "kuǎn dài",
+    "热情地招待客人。": "rè qíng de zhāo dài kè rén",
+    "主公": "zhǔ gōng",
+    "旧时部下对自己所跟随的首领的尊称。": "jiù shí bù xià duì zì jǐ suǒ gēn suí de shǒu lǐng de zūn chēng",
+    "义父": "yì fù",
+    "自己认作父亲的人。": "zì jǐ rèn zuò fù qin de rén",
+    "李肃刚牵来赤兔马时，为什么还不说送马的人是董卓？": "lǐ sù gāng qiān lái chì tù mǎ shí wèi shén me hái bù shuō sòng mǎ de rén shì dǒng zhuó",
+    "吕布起初只知道老乡来送礼。等他说出自己在丁原手下并不如意，李肃才推荐董卓。吕布又愁没门路，这时再揭开送礼人的身份，门路就摆在了眼前。": "lǚ bù qǐ chū zhǐ zhī dào lǎo xiāng lái sòng lǐ děng tā shuō chū zì jǐ zài dīng yuán shǒu xià bìng bù rú yì lǐ sù cái tuī jiàn dǒng zhuó lǚ bù yòu chóu méi mén lù zhè shí zài jiē kāi sòng lǐ rén de shēn fèn mén lù jiù bǎi zài le yǎn qián",
+    "两把剑同时出了鞘": "liǎng bǎ jiàn tóng shí chū le qiào",
+    "袁绍拔剑反对董卓": "yuán shào bá jiàn fǎn duì dǒng zhuó",
+    "董卓又摆下酒宴。这一次，吕布带着一千多名披甲士兵，守在董卓身边。": "dǒng zhuó yòu bǎi xià jiǔ yàn zhè yī cì lǚ bù dài zhe yī qiān duō míng pī jiǎ shì bīng shǒu zài dǒng zhuó shēn biān",
+    "酒过几巡，董卓拔出剑：“我要把少帝降为弘农王，改立陈留王为皇帝。谁不答应，就杀谁！”大臣们吓得不敢开口。袁绍却挺身而出：“天子才刚即位，又没做错什么。你擅自换皇帝，跟造反有什么两样？”": "jiǔ guò jǐ xún dǒng zhuó bá chū jiàn wǒ yào bǎ shào dì jiàng wéi hóng nóng wáng gǎi lì chén liú wáng wéi huáng dì shéi bù dā ying jiù shā shéi dà chén men xià de bù gǎn kāi kǒu yuán shào què tǐng shēn ér chū tiān zǐ cái gāng jí wèi yòu méi zuò cuò shén me nǐ shàn zì huàn huáng dì gēn zào fǎn yǒu shén me liǎng yàng",
+    "董卓大怒：“天下的事由我说了算！你以为我的剑不够锋利吗？”袁绍也拔出剑来：“你的剑利，我的剑也不钝！”两人在宴席上持剑相对，谁也不让。": "dǒng zhuó dà nù tiān xià de shì yóu wǒ shuō le suàn nǐ yǐ wéi wǒ de jiàn bù gòu fēng lì ma yuán shào yě bá chū jiàn lái nǐ de jiàn lì wǒ de jiàn yě bù dùn liǎng rén zài yàn xí shàng chí jiàn xiāng duì shéi yě bù ràng",
+    "披甲": "pī jiǎ",
+    "穿上作战时保护身体的铠甲。": "chuān shàng zuò zhàn shí bǎo hù shēn tǐ de kǎi jiǎ",
+    "即位": "jí wèi",
+    "正式登上君主的位置。": "zhèng shì dēng shàng jūn zhǔ de wèi zhì",
+    "擅自": "shàn zì",
+    "没有得到允许，自己就作了决定。": "méi yǒu dé dào yǔn xǔ zì jǐ jiù zuò le jué dìng",
+    "两场酒宴都有大臣反对董卓，也都有吕布在场。最要紧的变化在哪里？": "liǎng chǎng jiǔ yàn dōu yǒu dà chén fǎn duì dǒng zhuó yě dōu yǒu lǚ bù zài chǎng zuì yào jǐn de biàn huà zài nǎ lǐ",
+    "头一回，吕布站在丁原身后，李儒见了他赶紧劝董卓收手。第二回，吕布带着士兵护卫董卓。袁绍这时拔剑，面对的除了董卓，还有上一次让董卓都害怕的吕布。": "tóu yī huí lǚ bù zhàn zài dīng yuán shēn hòu lǐ rú jiàn le tā gǎn jǐn quàn dǒng zhuó shōu shǒu dì èr huí lǚ bù dài zhe shì bīng hù wèi dǒng zhuó yuán shào zhè shí bá jiàn miàn duì de chú le dǒng zhuó hái yǒu shàng yī cì ràng dǒng zhuó dōu hài pà de lǚ bù"
+  }
+}

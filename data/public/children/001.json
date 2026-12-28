@@ -1,0 +1,445 @@
+{
+  "number": 1,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "儿童绘本",
+  "adaptationNote": "这八幕故事根据《三国演义》第一回改写。保留了主要情节和原来的结尾，诗词和一些细节讲得简短些。人物说的话用白话重新讲了一遍，插画也按小说情节绘制。",
+  "characterNames": {
+    "liu-bei": "刘备",
+    "guan-yu": "关羽",
+    "zhang-fei": "张飞",
+    "cao-cao": "曹操",
+    "lu-zhi": "卢植",
+    "dong-zhuo": "董卓"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "一张榜文，一声叹气",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "liu-bei",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "东汉末年，皇帝十分信任身边的十个宦官，人们叫他们“十常侍”。他们合起伙来排挤敢说真话的大臣。各地又接连闹灾，百姓的日子越来越难。",
+        "许多人跟随张角。张角和弟弟张宝、张梁约好日子，要起兵反抗朝廷。谁知送信的徒弟去告了密，三兄弟只好连夜起兵。跟着他们的人都用黄布裹头，这就是黄巾军。",
+        "黄巾军逼近幽州，招兵的榜文贴到了涿县。有个卖草鞋、编草席的年轻人，名叫刘备，字玄德，这年二十八岁。他站在榜前，读完榜文，长长地叹了口气。"
+      ],
+      "words": [
+        {
+          "term": "宦官",
+          "meaning": "古时专在皇宫里服侍皇帝和皇族的一类人。"
+        },
+        {
+          "term": "朝廷",
+          "meaning": "古时皇帝和大臣们商议、处理国家大事的地方，也指他们组成的政府。"
+        },
+        {
+          "term": "榜文",
+          "meaning": "官府张贴出来、让大家都知道的告示。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/001/scene-01.webp",
+        "alt": "儿童漫画：刘备站在涿县招兵榜前，脚边放着草席和草鞋，张飞从一旁走来",
+        "caption": "第1幕 · 榜文前的刘备 · 据小说创作"
+      },
+      "question": "送信的人没有把信送到，为什么反倒让起兵的日子提前了？",
+      "insight": "送信的徒弟把秘密告诉了朝廷，原先约好在京城接应的人被捕了。再等下去，张角兄弟也可能被抓。原定的日子已经守不住了。"
+    },
+    {
+      "section": 2,
+      "title": "这顿饭，坐齐了三个人",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "“想为国家出力，怎么光叹气呢？”身后的嗓门大得像打雷。刘备回过头，只见一个圆眼睛、蓄着一把硬胡子的大汉。他叫张飞，字翼德，家有田庄，平日卖酒卖肉。",
+        "刘备说，自己想保护乡亲，却有心无力。张飞一听就说：“我有钱！咱们一起招募乡勇，怎么样？”",
+        "两人进了村店。又有个长胡子大汉把车一停，催店家快倒酒，他急着进城投军。刘备请他同坐，才知他叫关羽，字云长，因杀了家乡一个欺压百姓的恶霸，已经逃亡五六年了。三人一拍即合，约好明天到张飞家的桃园结为兄弟。"
+      ],
+      "words": [
+        {
+          "term": "田庄",
+          "meaning": "田地和建在那里的房屋。"
+        },
+        {
+          "term": "乡勇",
+          "meaning": "当地自愿组织起来保卫家乡的人。"
+        },
+        {
+          "term": "投军",
+          "meaning": "报名去当兵。"
+        },
+        {
+          "term": "一拍即合",
+          "meaning": "刚一商量，彼此的主意就合到了一起。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/001/scene-02.webp",
+        "alt": "儿童漫画：村店木桌旁，刘备、关羽、张飞相对交谈，神情逐渐亲近",
+        "caption": "第2幕 · 在小店认识了关羽 · 据小说创作"
+      },
+      "question": "关羽正急着赶路，刘备为什么偏偏请他坐下来？",
+      "insight": "刘备刚和张飞商量好要招人，就听见有人说要进城投军。一个急着找同伴，一个急着找队伍，都在这家村店里等到了机会。"
+    },
+    {
+      "section": 3,
+      "title": "桃花下，说好了",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "第二天，桃花开得正盛。三个人在树下点香行礼，许下誓言：“我们虽然不同姓，从今往后要同心协力，帮助有难的人，让百姓过上安稳日子。”刘备做大哥，关羽排第二，张飞做三弟。这就是“桃园结义”。",
+        "三百多位乡勇聚到了桃园。等到收拾兵器，大家才犯愁，连一匹马也没有！恰巧两位马商赶着马群来到张飞的庄上，听了刘备的打算，送给他们五十匹好马，还有金银和铁。",
+        "刘备请人打了一对双股剑，关羽有了青龙偃月刀，张飞有了丈八点钢矛。三人又备齐了铠甲。"
+      ],
+      "words": [
+        {
+          "term": "结义",
+          "meaning": "没有血缘关系的人立下誓言，彼此像亲人一样相待。"
+        },
+        {
+          "term": "青龙偃月刀",
+          "meaning": "故事中关羽用的长柄大刀，刀刃弯得像一弯月亮。"
+        },
+        {
+          "term": "铠甲",
+          "meaning": "古代打仗时穿在身上、用来保护身体的装备。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/001/scene-03.webp",
+        "alt": "儿童漫画：刘备、关羽和张飞跪在桃树下，约好从此像亲兄弟一样，面前摆着香炉",
+        "caption": "第3幕 · 桃园结义 · 据小说创作"
+      },
+      "question": "马商送来的礼物里，哪一样能在铁匠手里变成剑、刀、矛三种兵器？",
+      "insight": "是一千斤铁。铁匠可以把铁打成剑、刀和矛。马商还送了马匹和金银，三兄弟这才有了带着乡亲们出发的本钱。"
+    },
+    {
+      "section": 4,
+      "title": "赢过一仗，也会遇到难题",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "队伍渐渐有了五百多人。军官邹靖领着三兄弟去见太守刘焉。刘备说起祖上，两家原来都是汉朝皇族的后代，刘焉高兴地认他做了侄子。",
+        "黄巾军打到涿郡，邹靖带三兄弟赶到大兴山下。张飞挺矛打倒了副将邓茂。主将程远志挥刀直奔张飞，关羽已从旁边迎上来，一刀取胜。两员大将都死了，黄巾军纷纷败退。",
+        "第二天，青州来信求救。刘备和邹靖领兵赶去，这回却打输了，只好退后三十里扎营。刘备对两个弟弟说：“他们人多，咱们得想个出奇制胜的办法。”"
+      ],
+      "words": [
+        {
+          "term": "太守",
+          "meaning": "古时掌管一郡政务的长官。"
+        },
+        {
+          "term": "副将",
+          "meaning": "协助主将带兵打仗的将领。"
+        },
+        {
+          "term": "扎营",
+          "meaning": "选好地方搭起帐篷，让队伍安顿下来。"
+        },
+        {
+          "term": "出奇制胜",
+          "meaning": "用对手没有料到的办法取胜。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/001/scene-04.webp",
+        "alt": "儿童漫画：刘备、关羽和张飞在帐篷外看着地图，商量怎么去救青州，远处的士兵在歇息",
+        "caption": "第4幕 · 三兄弟商量新办法 · 据小说创作"
+      },
+      "question": "大兴山下，程远志明明是朝张飞去的，怎么会跟关羽交上手？",
+      "insight": "邓茂刚倒下，程远志便冲向张飞。关羽趁他来不及防备，纵马迎了上去。小说只写了一来一往，就让我们看见兄弟二人怎样互相照应。"
+    },
+    {
+      "section": 5,
+      "title": "铜锣一响，三队一起上",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "lu-zhi"
+      ],
+      "paragraphs": [
+        "关羽领一千人埋伏在山左，张飞领一千人藏在山右。刘备跟他们约好，听见铜锣响，就一起冲出来。",
+        "第二天，刘备和邹靖带兵上前，刚一交手就往后退。黄巾军追过山岭，忽听锣声大作！两边的伏兵一齐冲出，刘备也掉头杀了回来。三路夹攻，直追到青州城下。太守龚景又带人出城接应，青州终于解了围。",
+        "邹靖带兵回去。刘备听说老师卢植正在广宗和张角交战，便和两个弟弟带着自己的五百人前去帮忙。卢植大喜，派他们再往颍川打探军情。"
+      ],
+      "words": [
+        {
+          "term": "埋伏",
+          "meaning": "事先藏在附近，等对手走近再行动。"
+        },
+        {
+          "term": "接应",
+          "meaning": "赶去帮助自己一方的人，彼此配合。"
+        },
+        {
+          "term": "军情",
+          "meaning": "军队的位置、兵力、战况等消息。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/001/scene-05.webp",
+        "alt": "儿童漫画：营帐中，刘备与关羽、张飞拜见老师卢植，卢植起身迎接",
+        "caption": "第5幕 · 打完仗后去见卢植 · 据小说创作"
+      },
+      "question": "刘备为什么等追兵过了山岭才叫人敲锣？",
+      "insight": "追兵还在山那边时，伏兵一露面，追兵就能停下来。等他们越过山岭、进了两支伏兵中间，刘备再回头，三面便能同时打到他们。"
+    },
+    {
+      "section": 6,
+      "title": "红旗下，曹操来了",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "颍川的黄巾军挨着草地扎营。汉军将领皇甫嵩和朱儁叫士兵各捆一把草，趁夜里风大，放火攻营。张梁、张宝好容易逃出来，迎面又撞上一片红旗。领兵的是曹操！",
+        "曹操小时候贪玩，叔叔常向他父亲告状。他在叔叔面前装病倒下，等父亲赶来，又说叔叔不喜欢他，故意乱讲。从此父亲再也不信叔叔的话。后来曹操在洛阳做官，巡夜时撞见大宦官的叔叔犯了禁，也照样处罚。",
+        "张梁、张宝突围，曹操追了上去。刘备三人循着火光赶到时，仗已打完。皇甫嵩料想兄弟俩会去投奔张角。"
+      ],
+      "words": [
+        {
+          "term": "攻营",
+          "meaning": "进攻对手驻扎的营地。"
+        },
+        {
+          "term": "巡夜",
+          "meaning": "夜里四处巡视，查看有没有异常。"
+        },
+        {
+          "term": "突围",
+          "meaning": "从包围自己的队伍中冲出去。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/001/scene-06.webp",
+        "alt": "儿童漫画：曹操在红旗下带兵往前走，远处的帐篷旁还有火，刘备三人站在高处看着",
+        "caption": "第6幕 · 曹操第一次出现 · 据小说创作"
+      },
+      "question": "故事里提到两个“叔叔”，曹操在谁面前想躲开规矩，在谁面前坚持按规矩办？",
+      "insight": "小时候他用计骗过自己的父亲，好躲开管教。做官后，他抓到的是大宦官蹇硕的叔叔，这回轮到他执行禁令。两件小事把同一个人写出了两副模样。"
+    },
+    {
+      "section": 7,
+      "title": "老师怎么在囚车里？",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "lu-zhi"
+      ],
+      "paragraphs": [
+        "皇甫嵩请刘备赶回广宗帮忙。半路上，一队士兵押着一辆囚车迎面而来。刘备大吃一惊，翻身下马。车里竟是老师卢植！",
+        "卢植说：“朝廷派左丰来查看战况，他却向我要钱。我说，军粮还不够，哪有闲钱送你？”左丰记了仇，回去说卢植只顾筑高墙，不肯打仗。朝廷便派董卓接管军队，把卢植押回京城问罪。",
+        "张飞气得要上前劫车，刘备急忙拦下他：“朝廷自会评理，别莽撞！”关羽见军中已无人可以投奔，提议先回涿郡。"
+      ],
+      "words": [
+        {
+          "term": "投奔",
+          "meaning": "去找一个可以依靠的人。"
+        },
+        {
+          "term": "囚车",
+          "meaning": "古代用来押送犯人或被抓的人的车。"
+        },
+        {
+          "term": "问罪",
+          "meaning": "追查一个人犯了什么过错，要怎样处罚。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/001/scene-07.webp",
+        "alt": "儿童漫画：卢植坐在路边的囚车里，刘备抬手拦住张飞，关羽站在一旁看着士兵",
+        "caption": "第7幕 · 路上遇见囚车 · 据小说创作"
+      },
+      "question": "卢植和左丰都说仗还没打完，两人讲的原因有什么不同？",
+      "insight": "卢植说自己已经围住张角，只是还没取胜。左丰却说他躲在高墙后不肯出战。朝廷听到的这一句，把“还没赢”说成了“不肯打”。"
+    },
+    {
+      "section": 8,
+      "title": "救了人，却被瞧不起",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "dong-zhuo"
+      ],
+      "paragraphs": [
+        "往北走了还不到两天，山后突然喊声震天。三兄弟纵马登上高坡，只见汉军一路败退，身后漫山遍野都是黄头巾。一面大旗上写着“天公将军”。",
+        "“是张角！快去迎战！”刘备领着关羽、张飞直冲下去。追兵没料到半路会杀出一支人马，乱了阵脚，退了五十多里。三兄弟救回的，正是接替卢植的董卓。",
+        "回到营里，董卓问：“三位当的什么官？”刘备答：“白身。”一听他们没有官职，董卓就怠慢起来。张飞气极了，提起刀便要闯进大帐去杀董卓。"
+      ],
+      "words": [
+        {
+          "term": "天公将军",
+          "meaning": "小说里张角起兵后给自己取的称号。"
+        },
+        {
+          "term": "白身",
+          "meaning": "这里指没有官职的普通人。"
+        },
+        {
+          "term": "怠慢",
+          "meaning": "对人不够尊重，待人很不客气。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/001/scene-08.webp",
+        "alt": "儿童漫画：董卓站在帐篷门前，张飞紧紧握着刀，刘备和关羽在旁边",
+        "caption": "第8幕 · 董卓瞧不起救他的人 · 据小说创作"
+      },
+      "question": "要是董卓先问“刚才是谁打退了追兵”，他会听到怎样的回答？",
+      "insight": "救他的恰恰是这三个“白身”。小说先让我们看见三兄弟怎样打退追兵，再让我们听见董卓只问官职，难怪张飞觉得委屈。"
+    }
+  ],
+  "pinyin": {
+    "宴桃园豪杰三结义 斩黄巾英雄首立功": "yàn táo yuán háo jié sān jié yì zhǎn huáng jīn yīng xióng shǒu lì gōng",
+    "一张榜文，一声叹气": "yī zhāng bǎng wén yī shēng tàn qì",
+    "榜文前的刘备": "bǎng wén qián de liú bèi",
+    "东汉末年，皇帝十分信任身边的十个宦官，人们叫他们“十常侍”。他们合起伙来排挤敢说真话的大臣。各地又接连闹灾，百姓的日子越来越难。": "dōng hàn mò nián huáng dì shí fēn xìn rèn shēn biān de shí gè huàn guān rén men jiào tā men shí cháng shì tā men hé qǐ huǒ lái pái jǐ gǎn shuō zhēn huà de dà chén gè dì yòu jiē lián nào zāi bǎi xìng de rì zi yuè lái yuè nán",
+    "许多人跟随张角。张角和弟弟张宝、张梁约好日子，要起兵反抗朝廷。谁知送信的徒弟去告了密，三兄弟只好连夜起兵。跟着他们的人都用黄布裹头，这就是黄巾军。": "xǔ duō rén gēn suí zhāng jué zhāng jué hé dì di zhāng bǎo zhāng liáng yuē hǎo rì zi yào qǐ bīng fǎn kàng cháo tíng shéi zhī sòng xìn de tú dì qù gào le mì sān xiōng dì zhǐ hǎo lián yè qǐ bīng gēn zhe tā men de rén dōu yòng huáng bù guǒ tóu zhè jiù shì huáng jīn jūn",
+    "黄巾军逼近幽州，招兵的榜文贴到了涿县。有个卖草鞋、编草席的年轻人，名叫刘备，字玄德，这年二十八岁。他站在榜前，读完榜文，长长地叹了口气。": "huáng jīn jūn bī jìn yōu zhōu zhāo bīng de bǎng wén tiē dào le zhuō xiàn yǒu gè mài cǎo xié biān cǎo xí de nián qīng rén míng jiào liú bèi zì xuán dé zhè nián èr shí bā suì tā zhàn zài bǎng qián dú wán bǎng wén cháng cháng de tàn le kǒu qì",
+    "宦官": "huàn guān",
+    "古时专在皇宫里服侍皇帝和皇族的一类人。": "gǔ shí zhuān zài huáng gōng lǐ fú shì huáng dì hé huáng zú de yī lèi rén",
+    "朝廷": "cháo tíng",
+    "古时皇帝和大臣们商议、处理国家大事的地方，也指他们组成的政府。": "gǔ shí huáng dì hé dà chén men shāng yì chǔ lǐ guó jiā dà shì de dì fāng yě zhǐ tā men zǔ chéng de zhèng fǔ",
+    "榜文": "bǎng wén",
+    "官府张贴出来、让大家都知道的告示。": "guān fǔ zhāng tiē chū lái ràng dà jiā dōu zhī dào de gào shì",
+    "送信的人没有把信送到，为什么反倒让起兵的日子提前了？": "sòng xìn de rén méi yǒu bǎ xìn sòng dào wèi shén me fǎn dào ràng qǐ bīng de rì zi tí qián le",
+    "送信的徒弟把秘密告诉了朝廷，原先约好在京城接应的人被捕了。再等下去，张角兄弟也可能被抓。原定的日子已经守不住了。": "sòng xìn de tú dì bǎ mì mì gào su le cháo tíng yuán xiān yuē hǎo zài jīng chéng jiē yìng de rén bèi bǔ le zài děng xià qù zhāng jué xiōng dì yě kě néng bèi zhuā yuán dìng de rì zi yǐ jīng shǒu bù zhù le",
+    "这顿饭，坐齐了三个人": "zhè dùn fàn zuò qí le sān gè rén",
+    "在小店认识了关羽": "zài xiǎo diàn rèn shi le guān yǔ",
+    "“想为国家出力，怎么光叹气呢？”身后的嗓门大得像打雷。刘备回过头，只见一个圆眼睛、蓄着一把硬胡子的大汉。他叫张飞，字翼德，家有田庄，平日卖酒卖肉。": "xiǎng wèi guó jiā chū lì zěn me guāng tàn qì ne shēn hòu de sǎng mén dà de xiàng dǎ léi liú bèi huí guò tóu zhǐ jiàn yī gè yuán yǎn jing xù zhe yī bǎ yìng hú zi de dà hàn tā jiào zhāng fēi zì yì dé jiā yǒu tián zhuāng píng rì mài jiǔ mài ròu",
+    "刘备说，自己想保护乡亲，却有心无力。张飞一听就说：“我有钱！咱们一起招募乡勇，怎么样？”": "liú bèi shuō zì jǐ xiǎng bǎo hù xiāng qīn què yǒu xīn wú lì zhāng fēi yī tīng jiù shuō wǒ yǒu qián zán men yī qǐ zhāo mù xiāng yǒng zěn me yàng",
+    "两人进了村店。又有个长胡子大汉把车一停，催店家快倒酒，他急着进城投军。刘备请他同坐，才知他叫关羽，字云长，因杀了家乡一个欺压百姓的恶霸，已经逃亡五六年了。三人一拍即合，约好明天到张飞家的桃园结为兄弟。": "liǎng rén jìn le cūn diàn yòu yǒu gè cháng hú zi dà hàn bǎ chē yī tíng cuī diàn jiā kuài dào jiǔ tā jí zhe jìn chéng tóu jūn liú bèi qǐng tā tóng zuò cái zhī tā jiào guān yǔ zì yún cháng yīn shā le jiā xiāng yī gè qī yā bǎi xìng de è bà yǐ jīng táo wáng wǔ liù nián le sān rén yī pāi jí hé yuē hǎo míng tiān dào zhāng fēi jiā de táo yuán jié wéi xiōng dì",
+    "田庄": "tián zhuāng",
+    "田地和建在那里的房屋。": "tián dì hé jiàn zài nà lǐ de fáng wū",
+    "乡勇": "xiāng yǒng",
+    "当地自愿组织起来保卫家乡的人。": "dāng dì zì yuàn zǔ zhī qǐ lái bǎo wèi jiā xiāng de rén",
+    "投军": "tóu jūn",
+    "报名去当兵。": "bào míng qù dāng bīng",
+    "一拍即合": "yī pāi jí hé",
+    "刚一商量，彼此的主意就合到了一起。": "gāng yī shāng liang bǐ cǐ de zhǔ yi jiù hé dào le yī qǐ",
+    "关羽正急着赶路，刘备为什么偏偏请他坐下来？": "guān yǔ zhèng jí zhe gǎn lù liú bèi wèi shén me piān piān qǐng tā zuò xià lái",
+    "刘备刚和张飞商量好要招人，就听见有人说要进城投军。一个急着找同伴，一个急着找队伍，都在这家村店里等到了机会。": "liú bèi gāng hé zhāng fēi shāng liang hǎo yào zhāo rén jiù tīng jiàn yǒu rén shuō yào jìn chéng tóu jūn yī gè jí zhe zhǎo tóng bàn yī gè jí zhe zhǎo duì wu dōu zài zhè jiā cūn diàn lǐ děng dào le jī huì",
+    "桃花下，说好了": "táo huā xià shuō hǎo le",
+    "桃园结义": "táo yuán jié yì",
+    "第二天，桃花开得正盛。三个人在树下点香行礼，许下誓言：“我们虽然不同姓，从今往后要同心协力，帮助有难的人，让百姓过上安稳日子。”刘备做大哥，关羽排第二，张飞做三弟。这就是“桃园结义”。": "dì èr tiān táo huā kāi de zhèng shèng sān gè rén zài shù xià diǎn xiāng xíng lǐ xǔ xià shì yán wǒ men suī rán bù tóng xìng cóng jīn wǎng hòu yào tóng xīn xié lì bāng zhù yǒu nàn de rén ràng bǎi xìng guò shàng ān wěn rì zi liú bèi zuò dà gē guān yǔ pái dì èr zhāng fēi zuò sān dì zhè jiù shì táo yuán jié yì",
+    "三百多位乡勇聚到了桃园。等到收拾兵器，大家才犯愁，连一匹马也没有！恰巧两位马商赶着马群来到张飞的庄上，听了刘备的打算，送给他们五十匹好马，还有金银和铁。": "sān bǎi duō wèi xiāng yǒng jù dào le táo yuán děng dào shōu shi bīng qì dà jiā cái fàn chóu lián yī pǐ mǎ yě méi yǒu qià qiǎo liǎng wèi mǎ shāng gǎn zhe mǎ qún lái dào zhāng fēi de zhuāng shàng tīng le liú bèi de dǎ suan sòng gěi tā men wǔ shí pǐ hǎo mǎ hái yǒu jīn yín hé tiě",
+    "刘备请人打了一对双股剑，关羽有了青龙偃月刀，张飞有了丈八点钢矛。三人又备齐了铠甲。": "liú bèi qǐng rén dǎ le yī duì shuāng gǔ jiàn guān yǔ yǒu le qīng lóng yǎn yuè dāo zhāng fēi yǒu le zhàng bā diǎn gāng máo sān rén yòu bèi qí le kǎi jiǎ",
+    "结义": "jié yì",
+    "没有血缘关系的人立下誓言，彼此像亲人一样相待。": "méi yǒu xuè yuán guān xi de rén lì xià shì yán bǐ cǐ xiàng qīn rén yī yàng xiāng dài",
+    "青龙偃月刀": "qīng lóng yǎn yuè dāo",
+    "故事中关羽用的长柄大刀，刀刃弯得像一弯月亮。": "gù shì zhōng guān yǔ yòng de cháng bǐng dà dāo dāo rèn wān de xiàng yī wān yuè liang",
+    "铠甲": "kǎi jiǎ",
+    "古代打仗时穿在身上、用来保护身体的装备。": "gǔ dài dǎ zhàng shí chuān zài shēn shàng yòng lái bǎo hù shēn tǐ de zhuāng bèi",
+    "马商送来的礼物里，哪一样能在铁匠手里变成剑、刀、矛三种兵器？": "mǎ shāng sòng lái de lǐ wù lǐ nǎ yī yàng néng zài tiě jiàng shǒu lǐ biàn chéng jiàn dāo máo sān zhǒng bīng qì",
+    "是一千斤铁。铁匠可以把铁打成剑、刀和矛。马商还送了马匹和金银，三兄弟这才有了带着乡亲们出发的本钱。": "shì yī qiān jīn tiě tiě jiàng kě yǐ bǎ tiě dǎ chéng jiàn dāo hé máo mǎ shāng hái sòng le mǎ pǐ hé jīn yín sān xiōng dì zhè cái yǒu le dài zhe xiāng qīn men chū fā de běn qián",
+    "赢过一仗，也会遇到难题": "yíng guò yī zhàng yě huì yù dào nán tí",
+    "三兄弟商量新办法": "sān xiōng dì shāng liang xīn bàn fǎ",
+    "队伍渐渐有了五百多人。军官邹靖领着三兄弟去见太守刘焉。刘备说起祖上，两家原来都是汉朝皇族的后代，刘焉高兴地认他做了侄子。": "duì wu jiàn jiàn yǒu le wǔ bǎi duō rén jūn guān zōu jìng lǐng zhe sān xiōng dì qù jiàn tài shǒu liú yān liú bèi shuō qǐ zǔ shàng liǎng jiā yuán lái dōu shì hàn cháo huáng zú de hòu dài liú yān gāo xìng de rèn tā zuò le zhí zi",
+    "黄巾军打到涿郡，邹靖带三兄弟赶到大兴山下。张飞挺矛打倒了副将邓茂。主将程远志挥刀直奔张飞，关羽已从旁边迎上来，一刀取胜。两员大将都死了，黄巾军纷纷败退。": "huáng jīn jūn dǎ dào zhuō jùn zōu jìng dài sān xiōng dì gǎn dào dà xīng shān xià zhāng fēi tǐng máo dǎ dǎo le fù jiàng dèng mào zhǔ jiàng chéng yuǎn zhì huī dāo zhí bèn zhāng fēi guān yǔ yǐ cóng páng biān yíng shàng lái yī dāo qǔ shèng liǎng yuán dà jiàng dōu sǐ le huáng jīn jūn fēn fēn bài tuì",
+    "第二天，青州来信求救。刘备和邹靖领兵赶去，这回却打输了，只好退后三十里扎营。刘备对两个弟弟说：“他们人多，咱们得想个出奇制胜的办法。”": "dì èr tiān qīng zhōu lái xìn qiú jiù liú bèi hé zōu jìng lǐng bīng gǎn qù zhè huí què dǎ shū le zhǐ hǎo tuì hòu sān shí lǐ zhā yíng liú bèi duì liǎng gè dì di shuō tā men rén duō zán men děi xiǎng gè chū qí zhì shèng de bàn fǎ",
+    "太守": "tài shǒu",
+    "古时掌管一郡政务的长官。": "gǔ shí zhǎng guǎn yī jùn zhèng wù de zhǎng guān",
+    "副将": "fù jiàng",
+    "协助主将带兵打仗的将领。": "xié zhù zhǔ jiàng dài bīng dǎ zhàng de jiàng lǐng",
+    "扎营": "zhā yíng",
+    "选好地方搭起帐篷，让队伍安顿下来。": "xuǎn hǎo dì fāng dā qǐ zhàng peng ràng duì wu ān dùn xià lái",
+    "出奇制胜": "chū qí zhì shèng",
+    "用对手没有料到的办法取胜。": "yòng duì shǒu méi yǒu liào dào de bàn fǎ qǔ shèng",
+    "大兴山下，程远志明明是朝张飞去的，怎么会跟关羽交上手？": "dà xīng shān xià chéng yuǎn zhì míng míng shì cháo zhāng fēi qù de zěn me huì gēn guān yǔ jiāo shàng shǒu",
+    "邓茂刚倒下，程远志便冲向张飞。关羽趁他来不及防备，纵马迎了上去。小说只写了一来一往，就让我们看见兄弟二人怎样互相照应。": "dèng mào gāng dǎo xià chéng yuǎn zhì biàn chōng xiàng zhāng fēi guān yǔ chèn tā lái bu jí fáng bèi zòng mǎ yíng le shàng qù xiǎo shuō zhǐ xiě le yī lái yī wǎng jiù ràng wǒ men kàn jiàn xiōng dì èr rén zěn yàng hù xiāng zhào ying",
+    "铜锣一响，三队一起上": "tóng luó yī xiǎng sān duì yī qǐ shàng",
+    "打完仗后去见卢植": "dǎ wán zhàng hòu qù jiàn lú zhí",
+    "关羽领一千人埋伏在山左，张飞领一千人藏在山右。刘备跟他们约好，听见铜锣响，就一起冲出来。": "guān yǔ lǐng yī qiān rén mái fú zài shān zuǒ zhāng fēi lǐng yī qiān rén cáng zài shān yòu liú bèi gēn tā men yuē hǎo tīng jiàn tóng luó xiǎng jiù yī qǐ chōng chū lái",
+    "第二天，刘备和邹靖带兵上前，刚一交手就往后退。黄巾军追过山岭，忽听锣声大作！两边的伏兵一齐冲出，刘备也掉头杀了回来。三路夹攻，直追到青州城下。太守龚景又带人出城接应，青州终于解了围。": "dì èr tiān liú bèi hé zōu jìng dài bīng shàng qián gāng yī jiāo shǒu jiù wǎng hòu tuì huáng jīn jūn zhuī guò shān lǐng hū tīng luó shēng dà zuò liǎng biān de fú bīng yī qí chōng chū liú bèi yě diào tóu shā le huí lái sān lù jiā gōng zhí zhuī dào qīng zhōu chéng xià tài shǒu gōng jǐng yòu dài rén chū chéng jiē yìng qīng zhōu zhōng yú jiě le wéi",
+    "邹靖带兵回去。刘备听说老师卢植正在广宗和张角交战，便和两个弟弟带着自己的五百人前去帮忙。卢植大喜，派他们再往颍川打探军情。": "zōu jìng dài bīng huí qù liú bèi tīng shuō lǎo shī lú zhí zhèng zài guǎng zōng hé zhāng jué jiāo zhàn biàn hé liǎng gè dì di dài zhe zì jǐ de wǔ bǎi rén qián qù bāng máng lú zhí dà xǐ pài tā men zài wǎng yǐng chuān dǎ tàn jūn qíng",
+    "埋伏": "mái fú",
+    "事先藏在附近，等对手走近再行动。": "shì xiān cáng zài fù jìn děng duì shǒu zǒu jìn zài xíng dòng",
+    "接应": "jiē yìng",
+    "赶去帮助自己一方的人，彼此配合。": "gǎn qù bāng zhù zì jǐ yī fāng de rén bǐ cǐ pèi hé",
+    "军情": "jūn qíng",
+    "军队的位置、兵力、战况等消息。": "jūn duì de wèi zhì bīng lì zhàn kuàng děng xiāo xi",
+    "刘备为什么等追兵过了山岭才叫人敲锣？": "liú bèi wèi shén me děng zhuī bīng guò le shān lǐng cái jiào rén qiāo luó",
+    "追兵还在山那边时，伏兵一露面，追兵就能停下来。等他们越过山岭、进了两支伏兵中间，刘备再回头，三面便能同时打到他们。": "zhuī bīng hái zài shān nà biān shí fú bīng yī lòu miàn zhuī bīng jiù néng tíng xià lái děng tā men yuè guò shān lǐng jìn le liǎng zhī fú bīng zhōng jiān liú bèi zài huí tóu sān miàn biàn néng tóng shí dǎ dào tā men",
+    "红旗下，曹操来了": "hóng qí xià cáo cāo lái le",
+    "曹操第一次出现": "cáo cāo dì yī cì chū xiàn",
+    "颍川的黄巾军挨着草地扎营。汉军将领皇甫嵩和朱儁叫士兵各捆一把草，趁夜里风大，放火攻营。张梁、张宝好容易逃出来，迎面又撞上一片红旗。领兵的是曹操！": "yǐng chuān de huáng jīn jūn āi zhe cǎo dì zhā yíng hàn jūn jiàng lǐng huáng fǔ sōng hé zhū jùn jiào shì bīng gè kǔn yī bǎ cǎo chèn yè lǐ fēng dà fàng huǒ gōng yíng zhāng liáng zhāng bǎo hǎo róng yì táo chū lái yíng miàn yòu zhuàng shàng yī piàn hóng qí lǐng bīng de shì cáo cāo",
+    "曹操小时候贪玩，叔叔常向他父亲告状。他在叔叔面前装病倒下，等父亲赶来，又说叔叔不喜欢他，故意乱讲。从此父亲再也不信叔叔的话。后来曹操在洛阳做官，巡夜时撞见大宦官的叔叔犯了禁，也照样处罚。": "cáo cāo xiǎo shí hou tān wán shū shu cháng xiàng tā fù qin gào zhuàng tā zài shū shu miàn qián zhuāng bìng dǎo xià děng fù qin gǎn lái yòu shuō shū shu bù xǐ huan tā gù yì luàn jiǎng cóng cǐ fù qin zài yě bù xìn shū shu de huà hòu lái cáo cāo zài luò yáng zuò guān xún yè shí zhuàng jiàn dà huàn guān de shū shu fàn le jìn yě zhào yàng chǔ fá",
+    "张梁、张宝突围，曹操追了上去。刘备三人循着火光赶到时，仗已打完。皇甫嵩料想兄弟俩会去投奔张角。": "zhāng liáng zhāng bǎo tū wéi cáo cāo zhuī le shàng qù liú bèi sān rén xún zhe huǒ guāng gǎn dào shí zhàng yǐ dǎ wán huáng fǔ sōng liào xiǎng xiōng dì liǎ huì qù tóu bèn zhāng jué",
+    "攻营": "gōng yíng",
+    "进攻对手驻扎的营地。": "jìn gōng duì shǒu zhù zhā de yíng dì",
+    "巡夜": "xún yè",
+    "夜里四处巡视，查看有没有异常。": "yè lǐ sì chù xún shì chá kàn yǒu méi yǒu yì cháng",
+    "突围": "tū wéi",
+    "从包围自己的队伍中冲出去。": "cóng bāo wéi zì jǐ de duì wu zhōng chōng chū qù",
+    "故事里提到两个“叔叔”，曹操在谁面前想躲开规矩，在谁面前坚持按规矩办？": "gù shì lǐ tí dào liǎng gè shū shu cáo cāo zài shéi miàn qián xiǎng duǒ kāi guī ju zài shéi miàn qián jiān chí àn guī ju bàn",
+    "小时候他用计骗过自己的父亲，好躲开管教。做官后，他抓到的是大宦官蹇硕的叔叔，这回轮到他执行禁令。两件小事把同一个人写出了两副模样。": "xiǎo shí hou tā yòng jì piàn guò zì jǐ de fù qin hǎo duǒ kāi guǎn jiào zuò guān hòu tā zhuā dào de shì dà huàn guān jiǎn shuò de shū shu zhè huí lún dào tā zhí xíng jìn lìng liǎng jiàn xiǎo shì bǎ tóng yī gè rén xiě chū le liǎng fù mú yàng",
+    "老师怎么在囚车里？": "lǎo shī zěn me zài qiú chē lǐ",
+    "路上遇见囚车": "lù shàng yù jiàn qiú chē",
+    "皇甫嵩请刘备赶回广宗帮忙。半路上，一队士兵押着一辆囚车迎面而来。刘备大吃一惊，翻身下马。车里竟是老师卢植！": "huáng fǔ sōng qǐng liú bèi gǎn huí guǎng zōng bāng máng bàn lù shàng yī duì shì bīng yā zhe yī liàng qiú chē yíng miàn ér lái liú bèi dà chī yī jīng fān shēn xià mǎ chē lǐ jìng shì lǎo shī lú zhí",
+    "卢植说：“朝廷派左丰来查看战况，他却向我要钱。我说，军粮还不够，哪有闲钱送你？”左丰记了仇，回去说卢植只顾筑高墙，不肯打仗。朝廷便派董卓接管军队，把卢植押回京城问罪。": "lú zhí shuō cháo tíng pài zuǒ fēng lái chá kàn zhàn kuàng tā què xiàng wǒ yào qián wǒ shuō jūn liáng hái bù gòu nǎ yǒu xián qián sòng nǐ zuǒ fēng jì le chóu huí qù shuō lú zhí zhǐ gù zhù gāo qiáng bù kěn dǎ zhàng cháo tíng biàn pài dǒng zhuó jiē guǎn jūn duì bǎ lú zhí yā huí jīng chéng wèn zuì",
+    "张飞气得要上前劫车，刘备急忙拦下他：“朝廷自会评理，别莽撞！”关羽见军中已无人可以投奔，提议先回涿郡。": "zhāng fēi qì de yào shàng qián jié chē liú bèi jí máng lán xià tā cháo tíng zì huì píng lǐ bié mǎng zhuàng guān yǔ jiàn jūn zhōng yǐ wú rén kě yǐ tóu bèn tí yì xiān huí zhuō jùn",
+    "投奔": "tóu bèn",
+    "去找一个可以依靠的人。": "qù zhǎo yī gè kě yǐ yī kào de rén",
+    "囚车": "qiú chē",
+    "古代用来押送犯人或被抓的人的车。": "gǔ dài yòng lái yā sòng fàn rén huò bèi zhuā de rén de chē",
+    "问罪": "wèn zuì",
+    "追查一个人犯了什么过错，要怎样处罚。": "zhuī chá yī gè rén fàn le shén me guò cuò yào zěn yàng chǔ fá",
+    "卢植和左丰都说仗还没打完，两人讲的原因有什么不同？": "lú zhí hé zuǒ fēng dōu shuō zhàng hái méi dǎ wán liǎng rén jiǎng de yuán yīn yǒu shén me bù tóng",
+    "卢植说自己已经围住张角，只是还没取胜。左丰却说他躲在高墙后不肯出战。朝廷听到的这一句，把“还没赢”说成了“不肯打”。": "lú zhí shuō zì jǐ yǐ jīng wéi zhù zhāng jué zhǐ shì hái méi qǔ shèng zuǒ fēng què shuō tā duǒ zài gāo qiáng hòu bù kěn chū zhàn cháo tíng tīng dào de zhè yī jù bǎ hái méi yíng shuō chéng le bù kěn dǎ",
+    "救了人，却被瞧不起": "jiù le rén què bèi qiáo bù qǐ",
+    "董卓瞧不起救他的人": "dǒng zhuó qiáo bù qǐ jiù tā de rén",
+    "往北走了还不到两天，山后突然喊声震天。三兄弟纵马登上高坡，只见汉军一路败退，身后漫山遍野都是黄头巾。一面大旗上写着“天公将军”。": "wǎng běi zǒu le hái bù dào liǎng tiān shān hòu tū rán hǎn shēng zhèn tiān sān xiōng dì zòng mǎ dēng shàng gāo pō zhǐ jiàn hàn jūn yī lù bài tuì shēn hòu màn shān biàn yě dōu shì huáng tóu jīn yī miàn dà qí shàng xiě zhe tiān gōng jiāng jūn",
+    "“是张角！快去迎战！”刘备领着关羽、张飞直冲下去。追兵没料到半路会杀出一支人马，乱了阵脚，退了五十多里。三兄弟救回的，正是接替卢植的董卓。": "shì zhāng jué kuài qù yíng zhàn liú bèi lǐng zhe guān yǔ zhāng fēi zhí chōng xià qù zhuī bīng méi liào dào bàn lù huì shā chū yī zhī rén mǎ luàn le zhèn jiǎo tuì le wǔ shí duō lǐ sān xiōng dì jiù huí de zhèng shì jiē tì lú zhí de dǒng zhuó",
+    "回到营里，董卓问：“三位当的什么官？”刘备答：“白身。”一听他们没有官职，董卓就怠慢起来。张飞气极了，提起刀便要闯进大帐去杀董卓。": "huí dào yíng lǐ dǒng zhuó wèn sān wèi dāng de shén me guān liú bèi dá bái shēn yī tīng tā men méi yǒu guān zhí dǒng zhuó jiù dài màn qǐ lái zhāng fēi qì jí le tí qǐ dāo biàn yào chuǎng jìn dà zhàng qù shā dǒng zhuó",
+    "天公将军": "tiān gōng jiāng jūn",
+    "小说里张角起兵后给自己取的称号。": "xiǎo shuō lǐ zhāng jué qǐ bīng hòu gěi zì jǐ qǔ de chēng hào",
+    "白身": "bái shēn",
+    "这里指没有官职的普通人。": "zhè lǐ zhǐ méi yǒu guān zhí de pǔ tōng rén",
+    "怠慢": "dài màn",
+    "对人不够尊重，待人很不客气。": "duì rén bù gòu zūn zhòng dài rén hěn bù kè qì",
+    "要是董卓先问“刚才是谁打退了追兵”，他会听到怎样的回答？": "yào shì dǒng zhuó xiān wèn gāng cái shì shéi dǎ tuì le zhuī bīng tā huì tīng dào zěn yàng de huí dá",
+    "救他的恰恰是这三个“白身”。小说先让我们看见三兄弟怎样打退追兵，再让我们听见董卓只问官职，难怪张飞觉得委屈。": "jiù tā de qià qià shì zhè sān gè bái shēn xiǎo shuō xiān ràng wǒ men kàn jiàn sān xiōng dì zěn yàng dǎ tuì zhuī bīng zài ràng wǒ men tīng jiàn dǒng zhuó zhǐ wèn guān zhí nán guài zhāng fēi jué de wěi qu"
+  }
+}

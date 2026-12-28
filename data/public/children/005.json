@@ -1,0 +1,410 @@
+{
+  "number": 5,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "这七幕故事根据《三国演义》第五回改写。保留诸侯会盟、关羽斩华雄和刘关张三人合战吕布等主要情节。战争伤亡用简短白话交代。",
+  "characterNames": {
+    "cao-cao": "曹操",
+    "yuan-shao": "袁绍",
+    "yuan-shu": "袁术",
+    "sun-jian": "孙坚",
+    "liu-bei": "刘备",
+    "guan-yu": "关羽",
+    "zhang-fei": "张飞",
+    "lv-bu": "吕布",
+    "dong-zhuo": "董卓",
+    "gong-sun-zan": "公孙瓒"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "一张假诏书，召来许多兵马",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "cao-cao",
+        "yuan-shao"
+      ],
+      "paragraphs": [
+        "陈宫刚要拔剑，又停了下来。他想，自己为报国才跟随曹操，趁人熟睡动手也不合道义。天还没亮，他就独自回东郡去了。",
+        "曹操赶到陈留，想变卖家产招兵。父亲怕钱不够，推荐了当地的富商卫弘。卫弘一听就说：“我早有这个心，只愁找不到带头的人！”",
+        "有了这笔钱，曹操先冒用皇帝的名义发出诏书，再竖起一面写着“忠义”的白旗，招募义兵。夏侯惇、夏侯渊、曹仁、曹洪各带人马来投。袁绍也带着三万人动身了。曹操又写下檄文，号召各地将领一起讨伐董卓。"
+      ],
+      "words": [
+        {
+          "term": "道义",
+          "meaning": "大家认为做事应当遵守的道理和规矩。"
+        },
+        {
+          "term": "义兵",
+          "meaning": "为了共同认定的正义之事，自愿参加的军队。"
+        },
+        {
+          "term": "檄文",
+          "meaning": "古时公开列举对方罪过、号召大家起来讨伐的文书。"
+        },
+        {
+          "term": "讨伐",
+          "meaning": "出兵攻打被认为有罪的一方。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/005/scene-01.webp",
+        "alt": "儿童绘本插画：曹操在桌前写讨伐董卓的书信，帐外各路人马举旗赶来",
+        "caption": "第1幕 · 曹操号召各地讨董卓 · 据小说创作"
+      },
+      "question": "曹操为什么既要找卫弘，又要搬出皇帝的名义？",
+      "insight": "卫弘可以拿钱置办衣甲、旗帜，却不能命令各地出兵。曹操假称接到了皇帝的密令，好让各路将领有个共同出兵的理由。读到檄文时，别忘了那道密令的来历。"
+    },
+    {
+      "section": 2,
+      "title": "十八路诸侯结成同盟",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "yuan-shao",
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "gong-sun-zan"
+      ],
+      "paragraphs": [
+        "公孙瓒路过平原县，老同学刘备出城相迎。听说关羽、张飞还只是弓手，公孙瓒直叹可惜，邀三人同行。张飞想起旧事：“当初要是让我杀了董卓，哪有今天的麻烦！”",
+        "十八路诸侯的营帐连绵二百多里。谁来发号施令？曹操推荐袁绍，说袁家四代都有人做朝廷大官，老部下又多。袁绍再三推辞才答应。第二天，他登上高台，领大家立誓，同心保卫汉室。",
+        "袁绍当了盟主，叫弟弟袁术负责各营的粮草。孙坚自告奋勇做先锋，直奔汜水关。关上急忙向洛阳求救，董卓派华雄带五万人赶来。"
+      ],
+      "words": [
+        {
+          "term": "弓手",
+          "meaning": "军中用弓箭作战的士兵。"
+        },
+        {
+          "term": "诸侯",
+          "meaning": "这里指各自带领一支军队来会合的地方首领。"
+        },
+        {
+          "term": "盟主",
+          "meaning": "各方结成同盟后，共同推举出来的首领。"
+        },
+        {
+          "term": "粮草",
+          "meaning": "军队中人吃的粮食和马吃的草料。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/005/scene-02.webp",
+        "alt": "儿童绘本插画：袁绍登上会盟高台，曹操和各路诸侯站在台下，刘备三兄弟跟随公孙瓒到来",
+        "caption": "第2幕 · 各路诸侯会盟 · 据小说创作"
+      },
+      "question": "号召大家出兵的是曹操，为什么他却推荐袁绍来指挥？",
+      "insight": "各路人马原先只听自家首领的命令。袁家几代为官，许多人和袁家有旧交。曹操把这些关系说给大家听，想选出一个能让各方都肯听令的人。"
+    },
+    {
+      "section": 3,
+      "title": "没送到的粮草",
+      "originalSections": [
+        2,
+        3
+      ],
+      "characters": [
+        "sun-jian",
+        "yuan-shu"
+      ],
+      "paragraphs": [
+        "孙坚手下的程普打败守将，孙坚派人向袁绍报捷，向袁术催粮。有人却劝袁术：“孙坚是江东猛虎。打败了董卓，岂不是送走一头狼，又来一只虎？”袁术扣住了粮草。",
+        "孙坚的队伍饿得乱了起来。半夜，华雄从营前攻入，李肃绕到营后放火。孙坚突围时连放两箭，都被华雄躲过。再拉弓，弓竟断了！",
+        "部将祖茂喊道：“主公，您的红头巾太显眼，给我戴！”两人换了头盔和头巾，分路逃走。追兵果然追着红头巾跑。孙坚从小路脱身，祖茂却在回身迎战时牺牲了。"
+      ],
+      "words": [
+        {
+          "term": "报捷",
+          "meaning": "把战胜的好消息送回去。"
+        },
+        {
+          "term": "催粮",
+          "meaning": "催促负责运粮的人尽快把粮食送来。"
+        },
+        {
+          "term": "部将",
+          "meaning": "听从主将指挥、带领一部分军队的将领。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/005/scene-03.webp",
+        "alt": "儿童绘本插画：夜色中孙坚带兵突围，祖茂戴着红头巾把华雄的追兵引向另一边",
+        "caption": "第3幕 · 祖茂引开追兵 · 据小说创作"
+      },
+      "question": "追兵认准了红头巾。祖茂除了自己戴上它，还能怎么用它？",
+      "insight": "小说里，祖茂后来把红头巾挂上半截烧剩的柱子，自己躲进树林。月光下，追兵围住柱子，放箭以后才发现上了当。可惜祖茂从林后出击时，还是没能战胜华雄。"
+    },
+    {
+      "section": 4,
+      "title": "酒还温着，关羽回来了",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "yuan-shao",
+        "cao-cao",
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei"
+      ],
+      "paragraphs": [
+        "华雄用长竿挑着孙坚的红头巾，来到联军营前挑战。俞涉出战，阵亡了。潘凤提着大斧上马，也没能回来。帐下忽然一声大喊：“我去！”是关羽。",
+        "袁术听说他只是个马弓手，喝令把人赶出去。袁绍也怕华雄笑话。曹操拦住他们：“华雄怎么知道他是弓手？让他试试！”曹操叫人斟了一杯热酒。关羽说：“先放着，我去就来。”",
+        "帐外鼓声大作，喊声震天。众人正想派人去打听，忽听马铃一响，关羽已经斩了华雄，提刀回来了。桌上那杯酒，还温着。"
+      ],
+      "words": [
+        {
+          "term": "联军",
+          "meaning": "为同一个目标联合起来作战的几支军队。"
+        },
+        {
+          "term": "马弓手",
+          "meaning": "骑在马上使用弓箭的士兵。"
+        },
+        {
+          "term": "斟",
+          "meaning": "把酒或茶水慢慢倒进杯子里。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/005/scene-04.webp",
+        "alt": "儿童绘本插画：关羽提刀回到大帐，曹操桌前的酒杯还冒着热气，刘备和张飞在旁迎接",
+        "caption": "第4幕 · 关羽温酒斩华雄 · 据小说创作"
+      },
+      "question": "关羽怎样打赢华雄，小说连一招都没写。你从哪里听出这场仗快得惊人？",
+      "insight": "鼓声、喊声、马铃声，一声接一声。我们和帐中人一样，只能竖着耳朵听。最后再看那杯还没凉的酒，刚才听见的动静原来都挤在这么短的时间里。"
+    },
+    {
+      "section": 5,
+      "title": "虎牢关前的吕布",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "lv-bu",
+        "dong-zhuo",
+        "yuan-shao",
+        "cao-cao"
+      ],
+      "paragraphs": [
+        "张飞催大家趁胜攻关，袁术还在嫌三兄弟地位低。曹操劝他们先回营，暗中送去牛和酒。",
+        "华雄战死的消息传到洛阳。董卓分兵守住汜水关，亲自带十五万人赶到虎牢关，又派吕布在关前扎营，拦住联军的去路。袁绍分出八路人马迎战。",
+        "紫金冠，红战袍，手中一杆方天画戟，胯下一匹赤兔马。吕布出阵了！名将方悦没撑过五个回合就败了。穆顺接着落马。武安国抡起铁锤，战了十几个回合，手腕受了重伤。八路人马一起冲出，才救下他。"
+      ],
+      "words": [
+        {
+          "term": "分兵",
+          "meaning": "把原来的军队分成几支，分别去办不同的事。"
+        },
+        {
+          "term": "扎营",
+          "meaning": "选好地方搭起营帐，驻扎下来。"
+        },
+        {
+          "term": "回合",
+          "meaning": "这里指两位骑马的将领交手一个来回。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/005/scene-05.webp",
+        "alt": "儿童绘本插画：吕布骑赤兔马站在虎牢关前，方天画戟横在身侧，对面的诸侯军列阵戒备",
+        "caption": "第5幕 · 吕布守住虎牢关 · 据小说创作"
+      },
+      "question": "刚才写关羽取胜，用了一杯酒。写吕布连胜几员将领，作者改用什么来计快慢？",
+      "insight": "这次可以数交手的回合。方悦不到五个回合就败了，武安国多撑了一阵，仍要八路人马来救。下一位上场的人能坚持多久，读到这里已经让人悬心了。"
+    },
+    {
+      "section": 6,
+      "title": "三兄弟一起迎战",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "lv-bu",
+        "gong-sun-zan"
+      ],
+      "paragraphs": [
+        "吕布又来挑战。公孙瓒迎上去，没打几个回合便败走。赤兔马快得像风，眼看吕布的戟就要刺到公孙瓒，旁边猛然一声大喝：“燕人张飞在此！”",
+        "张飞挺起丈八蛇矛，接连打了五十多个回合，不分胜负。关羽抡起青龙偃月刀前来夹攻，三匹马摆成一个“丁”字。又过了三十个回合，吕布还没败！",
+        "刘备拔出双股剑，斜着冲了过来。三兄弟围着吕布，像走马灯一样转着圈交手。吕布渐渐招架不住，朝刘备虚刺一戟。刘备闪身，包围圈开了个口子，吕布飞马冲了出去。"
+      ],
+      "words": [
+        {
+          "term": "燕人",
+          "meaning": "燕在这里读作“烟”，指古代燕国一带的人，张飞的家乡涿郡就在这一带。"
+        },
+        {
+          "term": "夹攻",
+          "meaning": "从两个方向一起进攻。"
+        },
+        {
+          "term": "招架",
+          "meaning": "挡住迎面来的攻击。"
+        },
+        {
+          "term": "虚刺",
+          "meaning": "装作要刺过去，目的是引对方躲闪。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/005/scene-06.webp",
+        "alt": "儿童绘本插画：刘备、关羽和张飞骑马从三个方向迎战骑赤兔马的吕布，动作清楚但没有血腥画面",
+        "caption": "第6幕 · 三英战吕布 · 据小说创作"
+      },
+      "question": "吕布已经招架不住，最后这一戟怎么反倒帮他跑了？",
+      "insight": "他只需要三个人里有一个让开。刘备一闪，原来围成一圈的三匹马之间就出现了空隙。吕布立刻冲出去，连画戟也是倒拖着走的。"
+    },
+    {
+      "section": 7,
+      "title": "关上的那把青罗伞",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "lv-bu",
+        "dong-zhuo"
+      ],
+      "paragraphs": [
+        "吕布倒拖画戟，催动赤兔马，直奔虎牢关。刘备、关羽、张飞哪里肯放他走，立刻拍马追去。刚才看呆了的八路军兵，这时一齐呐喊，跟着冲了上来。吕布手下的人马纷纷往关上退。",
+        "三兄弟一直追到关下。张飞一抬头，看见关上有一顶青罗伞盖，正迎着西风飘动。",
+        "“那一定是董卓！”张飞大叫，“光追吕布有什么用？先把董卓拿下，才算斩草除根！”他转了目标，拍马就往关上冲。"
+      ],
+      "words": [
+        {
+          "term": "倒拖",
+          "meaning": "让兵器的一头朝后，拖在身后走。"
+        },
+        {
+          "term": "青罗伞盖",
+          "meaning": "用青色薄丝织物做的大伞，古代有地位的人出行时常有人为他撑着。"
+        },
+        {
+          "term": "斩草除根",
+          "meaning": "割草时把根也除掉，比喻把祸患的根源一并除去。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/005/scene-07.webp",
+        "alt": "儿童绘本插画：张飞指向虎牢关上的青色大伞，刘备和关羽跟在身后，吕布刚退入关门",
+        "caption": "第7幕 · 张飞追到虎牢关下 · 据小说创作"
+      },
+      "question": "读到这一回最后一句，能确定伞下就是董卓吗？",
+      "insight": "张飞看清的是青罗伞盖。“一定是董卓”是他的推断。小说把答案留在关上，读者只知道张飞已经冲了过去，还得跟着他再看一眼。"
+    }
+  ],
+  "pinyin": {
+    "发矫诏诸镇应曹公 破关兵三英战吕布": "fā jiǎo zhào zhū zhèn yìng cáo gōng pò guān bīng sān yīng zhàn lǚ bù",
+    "一张假诏书，召来许多兵马": "yī zhāng jiǎ zhào shū zhào lái xǔ duō bīng mǎ",
+    "曹操号召各地讨董卓": "cáo cāo hào zhào gè dì tǎo dǒng zhuó",
+    "陈宫刚要拔剑，又停了下来。他想，自己为报国才跟随曹操，趁人熟睡动手也不合道义。天还没亮，他就独自回东郡去了。": "chén gōng gāng yào bá jiàn yòu tíng le xià lái tā xiǎng zì jǐ wèi bào guó cái gēn suí cáo cāo chèn rén shú shuì dòng shǒu yě bù hé dào yì tiān hái méi liàng tā jiù dú zì huí dōng jùn qù le",
+    "曹操赶到陈留，想变卖家产招兵。父亲怕钱不够，推荐了当地的富商卫弘。卫弘一听就说：“我早有这个心，只愁找不到带头的人！”": "cáo cāo gǎn dào chén liú xiǎng biàn mài jiā chǎn zhāo bīng fù qin pà qián bù gòu tuī jiàn le dāng dì de fù shāng wèi hóng wèi hóng yī tīng jiù shuō wǒ zǎo yǒu zhè ge xīn zhǐ chóu zhǎo bù dào dài tóu de rén",
+    "有了这笔钱，曹操先冒用皇帝的名义发出诏书，再竖起一面写着“忠义”的白旗，招募义兵。夏侯惇、夏侯渊、曹仁、曹洪各带人马来投。袁绍也带着三万人动身了。曹操又写下檄文，号召各地将领一起讨伐董卓。": "yǒu le zhè bǐ qián cáo cāo xiān mào yòng huáng dì de míng yì fā chū zhào shū zài shù qǐ yī miàn xiě zhe zhōng yì de bái qí zhāo mù yì bīng xià hóu dūn xià hóu yuān cáo rén cáo hóng gè dài rén mǎ lái tóu yuán shào yě dài zhe sān wàn rén dòng shēn le cáo cāo yòu xiě xià xí wén hào zhào gè dì jiàng lǐng yī qǐ tǎo fá dǒng zhuó",
+    "道义": "dào yì",
+    "大家认为做事应当遵守的道理和规矩。": "dà jiā rèn wéi zuò shì yīng dāng zūn shǒu de dào lǐ hé guī ju",
+    "义兵": "yì bīng",
+    "为了共同认定的正义之事，自愿参加的军队。": "wèi le gòng tóng rèn dìng de zhèng yì zhī shì zì yuàn cān jiā de jūn duì",
+    "檄文": "xí wén",
+    "古时公开列举对方罪过、号召大家起来讨伐的文书。": "gǔ shí gōng kāi liè jǔ duì fāng zuì guò hào zhào dà jiā qǐ lái tǎo fá de wén shū",
+    "讨伐": "tǎo fá",
+    "出兵攻打被认为有罪的一方。": "chū bīng gōng dǎ bèi rèn wéi yǒu zuì de yī fāng",
+    "曹操为什么既要找卫弘，又要搬出皇帝的名义？": "cáo cāo wèi shén me jì yào zhǎo wèi hóng yòu yào bān chū huáng dì de míng yì",
+    "卫弘可以拿钱置办衣甲、旗帜，却不能命令各地出兵。曹操假称接到了皇帝的密令，好让各路将领有个共同出兵的理由。读到檄文时，别忘了那道密令的来历。": "wèi hóng kě yǐ ná qián zhì bàn yī jiǎ qí zhì què bù néng mìng lìng gè dì chū bīng cáo cāo jiǎ chēng jiē dào le huáng dì de mì lìng hǎo ràng gè lù jiàng lǐng yǒu gè gòng tóng chū bīng de lǐ yóu dú dào xí wén shí bié wàng le nà dào mì lìng de lái lì",
+    "十八路诸侯结成同盟": "shí bā lù zhū hóu jié chéng tóng méng",
+    "各路诸侯会盟": "gè lù zhū hóu huì méng",
+    "公孙瓒路过平原县，老同学刘备出城相迎。听说关羽、张飞还只是弓手，公孙瓒直叹可惜，邀三人同行。张飞想起旧事：“当初要是让我杀了董卓，哪有今天的麻烦！”": "gōng sūn zàn lù guò píng yuán xiàn lǎo tóng xué liú bèi chū chéng xiāng yíng tīng shuō guān yǔ zhāng fēi hái zhǐ shì gōng shǒu gōng sūn zàn zhí tàn kě xī yāo sān rén tóng xíng zhāng fēi xiǎng qǐ jiù shì dāng chū yào shì ràng wǒ shā le dǒng zhuó nǎ yǒu jīn tiān de má fan",
+    "十八路诸侯的营帐连绵二百多里。谁来发号施令？曹操推荐袁绍，说袁家四代都有人做朝廷大官，老部下又多。袁绍再三推辞才答应。第二天，他登上高台，领大家立誓，同心保卫汉室。": "shí bā lù zhū hóu de yíng zhàng lián mián èr bǎi duō lǐ shéi lái fā hào shī lìng cáo cāo tuī jiàn yuán shào shuō yuán jiā sì dài dōu yǒu rén zuò cháo tíng dà guān lǎo bù xià yòu duō yuán shào zài sān tuī cí cái dā ying dì èr tiān tā dēng shàng gāo tái lǐng dà jiā lì shì tóng xīn bǎo wèi hàn shì",
+    "袁绍当了盟主，叫弟弟袁术负责各营的粮草。孙坚自告奋勇做先锋，直奔汜水关。关上急忙向洛阳求救，董卓派华雄带五万人赶来。": "yuán shào dāng le méng zhǔ jiào dì di yuán shù fù zé gè yíng de liáng cǎo sūn jiān zì gào fèn yǒng zuò xiān fēng zhí bèn sì shuǐ guān guān shàng jí máng xiàng luò yáng qiú jiù dǒng zhuó pài huà xióng dài wǔ wàn rén gǎn lái",
+    "弓手": "gōng shǒu",
+    "军中用弓箭作战的士兵。": "jūn zhōng yòng gōng jiàn zuò zhàn de shì bīng",
+    "诸侯": "zhū hóu",
+    "这里指各自带领一支军队来会合的地方首领。": "zhè lǐ zhǐ gè zì dài lǐng yī zhī jūn duì lái huì hé de dì fāng shǒu lǐng",
+    "盟主": "méng zhǔ",
+    "各方结成同盟后，共同推举出来的首领。": "gè fāng jié chéng tóng méng hòu gòng tóng tuī jǔ chū lái de shǒu lǐng",
+    "粮草": "liáng cǎo",
+    "军队中人吃的粮食和马吃的草料。": "jūn duì zhōng rén chī de liáng shi hé mǎ chī de cǎo liào",
+    "号召大家出兵的是曹操，为什么他却推荐袁绍来指挥？": "hào zhào dà jiā chū bīng de shì cáo cāo wèi shén me tā què tuī jiàn yuán shào lái zhǐ huī",
+    "各路人马原先只听自家首领的命令。袁家几代为官，许多人和袁家有旧交。曹操把这些关系说给大家听，想选出一个能让各方都肯听令的人。": "gè lù rén mǎ yuán xiān zhǐ tīng zì jiā shǒu lǐng de mìng lìng yuán jiā jǐ dài wéi guān xǔ duō rén hé yuán jiā yǒu jiù jiāo cáo cāo bǎ zhè xiē guān xi shuō gěi dà jiā tīng xiǎng xuǎn chū yī gè néng ràng gè fāng dōu kěn tīng lìng de rén",
+    "没送到的粮草": "méi sòng dào de liáng cǎo",
+    "祖茂引开追兵": "zǔ mào yǐn kāi zhuī bīng",
+    "孙坚手下的程普打败守将，孙坚派人向袁绍报捷，向袁术催粮。有人却劝袁术：“孙坚是江东猛虎。打败了董卓，岂不是送走一头狼，又来一只虎？”袁术扣住了粮草。": "sūn jiān shǒu xià de chéng pǔ dǎ bài shǒu jiàng sūn jiān pài rén xiàng yuán shào bào jié xiàng yuán shù cuī liáng yǒu rén què quàn yuán shù sūn jiān shì jiāng dōng měng hǔ dǎ bài le dǒng zhuó qǐ bù shì sòng zǒu yī tóu láng yòu lái yī zhī hǔ yuán shù kòu zhù le liáng cǎo",
+    "孙坚的队伍饿得乱了起来。半夜，华雄从营前攻入，李肃绕到营后放火。孙坚突围时连放两箭，都被华雄躲过。再拉弓，弓竟断了！": "sūn jiān de duì wu è de luàn le qǐ lái bàn yè huà xióng cóng yíng qián gōng rù lǐ sù rào dào yíng hòu fàng huǒ sūn jiān tū wéi shí lián fàng liǎng jiàn dōu bèi huà xióng duǒ guò zài lā gōng gōng jìng duàn le",
+    "部将祖茂喊道：“主公，您的红头巾太显眼，给我戴！”两人换了头盔和头巾，分路逃走。追兵果然追着红头巾跑。孙坚从小路脱身，祖茂却在回身迎战时牺牲了。": "bù jiàng zǔ mào hǎn dào zhǔ gōng nín de hóng tóu jīn tài xiǎn yǎn gěi wǒ dài liǎng rén huàn le tóu kuī hé tóu jīn fēn lù táo zǒu zhuī bīng guǒ rán zhuī zhe hóng tóu jīn pǎo sūn jiān cóng xiǎo lù tuō shēn zǔ mào què zài huí shēn yíng zhàn shí xī shēng le",
+    "报捷": "bào jié",
+    "把战胜的好消息送回去。": "bǎ zhàn shèng de hǎo xiāo xi sòng huí qù",
+    "催粮": "cuī liáng",
+    "催促负责运粮的人尽快把粮食送来。": "cuī cù fù zé yùn liáng de rén jǐn kuài bǎ liáng shi sòng lái",
+    "部将": "bù jiàng",
+    "听从主将指挥、带领一部分军队的将领。": "tīng cóng zhǔ jiàng zhǐ huī dài lǐng yī bù fèn jūn duì de jiàng lǐng",
+    "追兵认准了红头巾。祖茂除了自己戴上它，还能怎么用它？": "zhuī bīng rèn zhǔn le hóng tóu jīn zǔ mào chú le zì jǐ dài shàng tā hái néng zěn me yòng tā",
+    "小说里，祖茂后来把红头巾挂上半截烧剩的柱子，自己躲进树林。月光下，追兵围住柱子，放箭以后才发现上了当。可惜祖茂从林后出击时，还是没能战胜华雄。": "xiǎo shuō lǐ zǔ mào hòu lái bǎ hóng tóu jīn guà shàng bàn jié shāo shèng de zhù zi zì jǐ duǒ jìn shù lín yuè guāng xià zhuī bīng wéi zhù zhù zi fàng jiàn yǐ hòu cái fā xiàn shàng le dàng kě xī zǔ mào cóng lín hòu chū jī shí hái shì méi néng zhàn shèng huà xióng",
+    "酒还温着，关羽回来了": "jiǔ hái wēn zhe guān yǔ huí lái le",
+    "关羽温酒斩华雄": "guān yǔ wēn jiǔ zhǎn huà xióng",
+    "华雄用长竿挑着孙坚的红头巾，来到联军营前挑战。俞涉出战，阵亡了。潘凤提着大斧上马，也没能回来。帐下忽然一声大喊：“我去！”是关羽。": "huà xióng yòng cháng gān tiǎo zhe sūn jiān de hóng tóu jīn lái dào lián jūn yíng qián tiǎo zhàn yú shè chū zhàn zhèn wáng le pān fèng tí zhe dà fǔ shàng mǎ yě méi néng huí lái zhàng xià hū rán yī shēng dà hǎn wǒ qù shì guān yǔ",
+    "袁术听说他只是个马弓手，喝令把人赶出去。袁绍也怕华雄笑话。曹操拦住他们：“华雄怎么知道他是弓手？让他试试！”曹操叫人斟了一杯热酒。关羽说：“先放着，我去就来。”": "yuán shù tīng shuō tā zhǐ shì gè mǎ gōng shǒu hè lìng bǎ rén gǎn chū qù yuán shào yě pà huà xióng xiào huà cáo cāo lán zhù tā men huà xióng zěn me zhī dào tā shì gōng shǒu ràng tā shì shì cáo cāo jiào rén zhēn le yī bēi rè jiǔ guān yǔ shuō xiān fàng zhe wǒ qù jiù lái",
+    "帐外鼓声大作，喊声震天。众人正想派人去打听，忽听马铃一响，关羽已经斩了华雄，提刀回来了。桌上那杯酒，还温着。": "zhàng wài gǔ shēng dà zuò hǎn shēng zhèn tiān zhòng rén zhèng xiǎng pài rén qù dǎ ting hū tīng mǎ líng yī xiǎng guān yǔ yǐ jīng zhǎn le huà xióng tí dāo huí lái le zhuō shàng nà bēi jiǔ hái wēn zhe",
+    "联军": "lián jūn",
+    "为同一个目标联合起来作战的几支军队。": "wèi tóng yī gè mù biāo lián hé qǐ lái zuò zhàn de jǐ zhī jūn duì",
+    "马弓手": "mǎ gōng shǒu",
+    "骑在马上使用弓箭的士兵。": "qí zài mǎ shàng shǐ yòng gōng jiàn de shì bīng",
+    "斟": "zhēn",
+    "把酒或茶水慢慢倒进杯子里。": "bǎ jiǔ huò chá shuǐ màn màn dào jìn bēi zi lǐ",
+    "关羽怎样打赢华雄，小说连一招都没写。你从哪里听出这场仗快得惊人？": "guān yǔ zěn yàng dǎ yíng huà xióng xiǎo shuō lián yī zhāo dōu méi xiě nǐ cóng nǎ lǐ tīng chū zhè chǎng zhàng kuài de jīng rén",
+    "鼓声、喊声、马铃声，一声接一声。我们和帐中人一样，只能竖着耳朵听。最后再看那杯还没凉的酒，刚才听见的动静原来都挤在这么短的时间里。": "gǔ shēng hǎn shēng mǎ líng shēng yī shēng jiē yī shēng wǒ men hé zhàng zhōng rén yī yàng zhǐ néng shù zhe ěr duo tīng zuì hòu zài kàn nà bēi hái méi liáng de jiǔ gāng cái tīng jiàn de dòng jing yuán lái dōu jǐ zài zhè me duǎn de shí jiān lǐ",
+    "虎牢关前的吕布": "hǔ láo guān qián de lǚ bù",
+    "吕布守住虎牢关": "lǚ bù shǒu zhù hǔ láo guān",
+    "张飞催大家趁胜攻关，袁术还在嫌三兄弟地位低。曹操劝他们先回营，暗中送去牛和酒。": "zhāng fēi cuī dà jiā chèn shèng gōng guān yuán shù hái zài xián sān xiōng dì dì wèi dī cáo cāo quàn tā men xiān huí yíng àn zhōng sòng qù niú hé jiǔ",
+    "华雄战死的消息传到洛阳。董卓分兵守住汜水关，亲自带十五万人赶到虎牢关，又派吕布在关前扎营，拦住联军的去路。袁绍分出八路人马迎战。": "huà xióng zhàn sǐ de xiāo xi chuán dào luò yáng dǒng zhuó fēn bīng shǒu zhù sì shuǐ guān qīn zì dài shí wǔ wàn rén gǎn dào hǔ láo guān yòu pài lǚ bù zài guān qián zhā yíng lán zhù lián jūn de qù lù yuán shào fēn chū bā lù rén mǎ yíng zhàn",
+    "紫金冠，红战袍，手中一杆方天画戟，胯下一匹赤兔马。吕布出阵了！名将方悦没撑过五个回合就败了。穆顺接着落马。武安国抡起铁锤，战了十几个回合，手腕受了重伤。八路人马一起冲出，才救下他。": "zǐ jīn guān hóng zhàn páo shǒu zhōng yī gǎn fāng tiān huà jǐ kuà xià yī pǐ chì tù mǎ lǚ bù chū zhèn le míng jiàng fāng yuè méi chēng guò wǔ gè huí hé jiù bài le mù shùn jiē zhe luò mǎ wǔ ān guó lūn qǐ tiě chuí zhàn le shí jǐ gè huí hé shǒu wàn shòu le zhòng shāng bā lù rén mǎ yī qǐ chōng chū cái jiù xià tā",
+    "分兵": "fēn bīng",
+    "把原来的军队分成几支，分别去办不同的事。": "bǎ yuán lái de jūn duì fēn chéng jǐ zhī fēn bié qù bàn bù tóng de shì",
+    "扎营": "zhā yíng",
+    "选好地方搭起营帐，驻扎下来。": "xuǎn hǎo dì fāng dā qǐ yíng zhàng zhù zhā xià lái",
+    "回合": "huí hé",
+    "这里指两位骑马的将领交手一个来回。": "zhè lǐ zhǐ liǎng wèi qí mǎ de jiàng lǐng jiāo shǒu yī gè lái huí",
+    "刚才写关羽取胜，用了一杯酒。写吕布连胜几员将领，作者改用什么来计快慢？": "gāng cái xiě guān yǔ qǔ shèng yòng le yī bēi jiǔ xiě lǚ bù lián shèng jǐ yuán jiàng lǐng zuò zhě gǎi yòng shén me lái jì kuài màn",
+    "这次可以数交手的回合。方悦不到五个回合就败了，武安国多撑了一阵，仍要八路人马来救。下一位上场的人能坚持多久，读到这里已经让人悬心了。": "zhè cì kě yǐ shǔ jiāo shǒu de huí hé fāng yuè bù dào wǔ gè huí hé jiù bài le wǔ ān guó duō chēng le yī zhèn réng yào bā lù rén mǎ lái jiù xià yī wèi shàng chǎng de rén néng jiān chí duō jiǔ dú dào zhè lǐ yǐ jīng ràng rén xuán xīn le",
+    "三兄弟一起迎战": "sān xiōng dì yī qǐ yíng zhàn",
+    "三英战吕布": "sān yīng zhàn lǚ bù",
+    "吕布又来挑战。公孙瓒迎上去，没打几个回合便败走。赤兔马快得像风，眼看吕布的戟就要刺到公孙瓒，旁边猛然一声大喝：“燕人张飞在此！”": "lǚ bù yòu lái tiǎo zhàn gōng sūn zàn yíng shàng qù méi dǎ jǐ gè huí hé biàn bài zǒu chì tù mǎ kuài de xiàng fēng yǎn kàn lǚ bù de jǐ jiù yào cì dào gōng sūn zàn páng biān měng rán yī shēng dà hè yān rén zhāng fēi zài cǐ",
+    "张飞挺起丈八蛇矛，接连打了五十多个回合，不分胜负。关羽抡起青龙偃月刀前来夹攻，三匹马摆成一个“丁”字。又过了三十个回合，吕布还没败！": "zhāng fēi tǐng qǐ zhàng bā shé máo jiē lián dǎ le wǔ shí duō gè huí hé bù fēn shèng fù guān yǔ lūn qǐ qīng lóng yǎn yuè dāo qián lái jiā gōng sān pǐ mǎ bǎi chéng yī gè dīng zì yòu guò le sān shí gè huí hé lǚ bù hái méi bài",
+    "刘备拔出双股剑，斜着冲了过来。三兄弟围着吕布，像走马灯一样转着圈交手。吕布渐渐招架不住，朝刘备虚刺一戟。刘备闪身，包围圈开了个口子，吕布飞马冲了出去。": "liú bèi bá chū shuāng gǔ jiàn xié zhe chōng le guò lái sān xiōng dì wéi zhe lǚ bù xiàng zǒu mǎ dēng yī yàng zhuàn zhe quān jiāo shǒu lǚ bù jiàn jiàn zhāo jià bù zhù cháo liú bèi xū cì yī jǐ liú bèi shǎn shēn bāo wéi quān kāi le gè kǒu zi lǚ bù fēi mǎ chōng le chū qù",
+    "燕人": "yān rén",
+    "燕在这里读作“烟”，指古代燕国一带的人，张飞的家乡涿郡就在这一带。": "yān zài zhè lǐ dú zuò yān zhǐ gǔ dài yān guó yī dài de rén zhāng fēi de jiā xiāng zhuō jùn jiù zài zhè yī dài",
+    "夹攻": "jiā gōng",
+    "从两个方向一起进攻。": "cóng liǎng gè fāng xiàng yī qǐ jìn gōng",
+    "招架": "zhāo jià",
+    "挡住迎面来的攻击。": "dǎng zhù yíng miàn lái de gōng jī",
+    "虚刺": "xū cì",
+    "装作要刺过去，目的是引对方躲闪。": "zhuāng zuò yào cì guò qù mù dì shì yǐn duì fāng duǒ shǎn",
+    "吕布已经招架不住，最后这一戟怎么反倒帮他跑了？": "lǚ bù yǐ jīng zhāo jià bù zhù zuì hòu zhè yī jǐ zěn me fǎn dào bāng tā pǎo le",
+    "他只需要三个人里有一个让开。刘备一闪，原来围成一圈的三匹马之间就出现了空隙。吕布立刻冲出去，连画戟也是倒拖着走的。": "tā zhǐ xū yào sān gè rén lǐ yǒu yī gè ràng kāi liú bèi yī shǎn yuán lái wéi chéng yī quān de sān pǐ mǎ zhī jiān jiù chū xiàn le kòng xì lǚ bù lì kè chōng chū qù lián huà jǐ yě shì dào tuō zhe zǒu de",
+    "关上的那把青罗伞": "guān shàng de nà bǎ qīng luó sǎn",
+    "张飞追到虎牢关下": "zhāng fēi zhuī dào hǔ láo guān xià",
+    "吕布倒拖画戟，催动赤兔马，直奔虎牢关。刘备、关羽、张飞哪里肯放他走，立刻拍马追去。刚才看呆了的八路军兵，这时一齐呐喊，跟着冲了上来。吕布手下的人马纷纷往关上退。": "lǚ bù dào tuō huà jǐ cuī dòng chì tù mǎ zhí bèn hǔ láo guān liú bèi guān yǔ zhāng fēi nǎ lǐ kěn fàng tā zǒu lì kè pāi mǎ zhuī qù gāng cái kàn dāi le de bā lù jūn bīng zhè shí yī qí nà hǎn gēn zhe chōng le shàng lái lǚ bù shǒu xià de rén mǎ fēn fēn wǎng guān shàng tuì",
+    "三兄弟一直追到关下。张飞一抬头，看见关上有一顶青罗伞盖，正迎着西风飘动。": "sān xiōng dì yī zhí zhuī dào guān xià zhāng fēi yī tái tóu kàn jiàn guān shàng yǒu yī dǐng qīng luó sǎn gài zhèng yíng zhe xī fēng piāo dòng",
+    "“那一定是董卓！”张飞大叫，“光追吕布有什么用？先把董卓拿下，才算斩草除根！”他转了目标，拍马就往关上冲。": "nà yī dìng shì dǒng zhuó zhāng fēi dà jiào guāng zhuī lǚ bù yǒu shén me yòng xiān bǎ dǒng zhuó ná xià cái suàn zhǎn cǎo chú gēn tā zhuǎn le mù biāo pāi mǎ jiù wǎng guān shàng chōng",
+    "倒拖": "dào tuō",
+    "让兵器的一头朝后，拖在身后走。": "ràng bīng qì de yī tóu cháo hòu tuō zài shēn hòu zǒu",
+    "青罗伞盖": "qīng luó sǎn gài",
+    "用青色薄丝织物做的大伞，古代有地位的人出行时常有人为他撑着。": "yòng qīng sè báo sī zhī wù zuò de dà sǎn gǔ dài yǒu dì wèi de rén chū xíng shí cháng yǒu rén wèi tā chēng zhe",
+    "斩草除根": "zhǎn cǎo chú gēn",
+    "割草时把根也除掉，比喻把祸患的根源一并除去。": "gē cǎo shí bǎ gēn yě chú diào bǐ yù bǎ huò huàn de gēn yuán yī bìng chú qù",
+    "读到这一回最后一句，能确定伞下就是董卓吗？": "dú dào zhè yī huí zuì hòu yī jù néng què dìng sǎn xià jiù shì dǒng zhuó ma",
+    "张飞看清的是青罗伞盖。“一定是董卓”是他的推断。小说把答案留在关上，读者只知道张飞已经冲了过去，还得跟着他再看一眼。": "zhāng fēi kàn qīng de shì qīng luó sǎn gài yī dìng shì dǒng zhuó shì tā de tuī duàn xiǎo shuō bǎ dá àn liú zài guān shàng dú zhě zhǐ zhī dào zhāng fēi yǐ jīng chōng le guò qù hái děi gēn zhe tā zài kàn yī yǎn"
+  }
+}

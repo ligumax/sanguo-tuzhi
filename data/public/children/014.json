@@ -1,0 +1,561 @@
+{
+  "number": 14,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第14回改写。把献帝迁往许县和徐州失守分开讲清，保留曹操一封密信如何牵动刘备和张飞。",
+  "characterNames": {
+    "emperor-xian": "汉献帝",
+    "empress-fu": "伏皇后",
+    "xu-huang": "徐晃",
+    "li-yue": "李乐",
+    "yang-feng": "杨奉",
+    "yang-biao": "杨彪",
+    "dong-cheng": "董承",
+    "cao-cao": "曹操",
+    "xiahou-dun": "夏侯惇",
+    "xu-chu": "许褚",
+    "dian-wei": "典韦",
+    "cao-hong": "曹洪",
+    "li-jue": "李傕",
+    "guo-si": "郭汜",
+    "jia-xu": "贾诩",
+    "xun-yu": "荀彧",
+    "dong-zhao": "董昭",
+    "han-xian": "韩暹",
+    "man-chong": "满宠",
+    "liu-bei": "刘备",
+    "zhang-fei": "张飞",
+    "lv-bu": "吕布",
+    "guan-yu": "关羽",
+    "yuan-shu": "袁术",
+    "chen-deng": "陈登",
+    "ji-ling": "纪灵",
+    "cao-bao": "曹豹",
+    "chen-gong": "陈宫"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "回到一座空城",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "emperor-xian",
+        "empress-fu",
+        "xu-huang",
+        "li-yue",
+        "yang-feng",
+        "yang-biao",
+        "dong-cheng"
+      ],
+      "paragraphs": [
+        "“是李乐！”杨奉认出了追兵，派徐晃迎战。只一个回合，李乐就败在徐晃斧下。车队穿过箕关，终于回到了洛阳。",
+        "献帝盼了这么久的都城，如今是什么模样？宫殿烧光了，断墙下、街道上，到处长着蒿草。杨奉临时搭起一座小宫殿，官员们来朝贺，脚下踩的都是带刺的荆棘。",
+        "这一年改称建安元年。城里只剩几百户人家，又赶上大饥荒。百姓到城外剥树皮、挖草根充饥。",
+        "杨彪派人去请曹操领兵来帮忙。使者还没回来，又有人报信：“李傕、郭汜快到洛阳了！”"
+      ],
+      "words": [
+        {
+          "term": "蒿草",
+          "meaning": "一类常在野地里成片生长的草。"
+        },
+        {
+          "term": "朝贺",
+          "meaning": "臣子上朝向皇帝表示祝贺。"
+        },
+        {
+          "term": "建安元年",
+          "meaning": "汉献帝开始用“建安”这个年号的第一年，也就是公元196年。"
+        },
+        {
+          "term": "充饥",
+          "meaning": "吃点东西，让肚子不那么饿。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/014/scene-01.webp",
+        "alt": "儿童绘本插画，献帝和伏皇后走在洛阳城的荒草间，望着旧宫的断墙和残柱。",
+        "caption": "第1幕 · 回到一座空城 · 据小说创作",
+        "characters": [
+          "emperor-xian",
+          "empress-fu"
+        ]
+      },
+      "question": "官员们站在荆棘里朝贺，这个细节让你看到了怎样的洛阳？",
+      "insight": "来朝贺的官员站在带刺的草丛里，连一块能让大家好好行礼的空地都难找。再想想往日宫殿前的大场面，就知道这场大火毁掉了多少东西。"
+    },
+    {
+      "section": 2,
+      "title": "来的不是追兵",
+      "originalSections": [
+        1,
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "emperor-xian",
+        "xiahou-dun",
+        "xu-chu",
+        "dian-wei",
+        "cao-hong",
+        "li-jue",
+        "guo-si",
+        "jia-xu",
+        "xun-yu"
+      ],
+      "paragraphs": [
+        "洛阳城墙倒塌，守兵又少。献帝听从董承的建议，先往东避一避。刚出城，前方尘土遮天，鼓声震耳。又是谁的兵？",
+        "一匹快马飞奔过来，正是去请曹操的使者。“曹将军奉诏来了！先锋夏侯惇领了五万精兵来保护陛下！”话音才落，夏侯惇就带着许褚、典韦赶来行礼。",
+        "原来，曹操早听了荀彧的劝，想抢先扶助天子，好赢得人心。诏书一到，他就出兵了。",
+        "夏侯惇和曹洪分两路击退追兵。第二天，曹操进城拜见献帝。李傕不听贾诩劝降，又吃了败仗，只好和郭汜逃进山里。"
+      ],
+      "words": [
+        {
+          "term": "奉诏",
+          "meaning": "按照皇帝的命令办事。"
+        },
+        {
+          "term": "先锋",
+          "meaning": "走在大军前面，先去探路或迎敌的将领和队伍。"
+        },
+        {
+          "term": "劝降",
+          "meaning": "劝人放下武器，向对方投降。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/014/scene-02.webp",
+        "alt": "儿童绘本插画，夏侯惇向献帝行礼，说明来意。",
+        "caption": "第2幕 · 来的不是追兵 · 据小说创作",
+        "characters": [
+          "xiahou-dun",
+          "emperor-xian"
+        ]
+      },
+      "question": "曹操的兵怎么来得这样快？把使者和荀彧做的事按先后排一排。",
+      "insight": "使者把诏书送到之前，荀彧已经劝曹操赶在别人前面出兵。献帝在洛阳等消息时，曹操那边也正准备动身。"
+    },
+    {
+      "section": 3,
+      "title": "又要离开洛阳",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "dong-zhao",
+        "emperor-xian",
+        "yang-feng",
+        "han-xian",
+        "xu-huang",
+        "xu-chu"
+      ],
+      "paragraphs": [
+        "杨奉和韩暹怕曹操掌权后容不下自己，带兵去了大梁。这时，朝廷派董昭到曹营传话。两人越谈越投机，曹操便向他请教朝廷的大事。",
+        "董昭说：“各位将领心思不同，未必都肯听您的。不如迁都到许县。大臣们若舍不得走，就说洛阳缺粮，许县离鲁阳近，运粮方便。”",
+        "曹操握着他的手笑了：“我也正有这个打算！”第二天他向献帝提起迁都，皇帝和大臣都不敢反对。",
+        "车队出发不久，杨奉、韩暹领兵拦路。徐晃提斧大喊：“曹操要把皇帝抢到哪里去？”许褚挥刀迎战，五十多个回合也没分出高下。"
+      ],
+      "words": [
+        {
+          "term": "大梁",
+          "meaning": "古代城名，在今天河南开封一带。"
+        },
+        {
+          "term": "投机",
+          "meaning": "这里说两个人想法相合，谈得很愉快。"
+        },
+        {
+          "term": "迁都",
+          "meaning": "把朝廷所在的都城迁到另一个地方。"
+        },
+        {
+          "term": "许县",
+          "meaning": "汉代县名，后来朝廷迁到这里，小说称它为许都。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/014/scene-03.webp",
+        "alt": "儿童绘本插画，曹操和董昭在军帐里查看路线。",
+        "caption": "第3幕 · 又要离开洛阳 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "dong-zhao"
+        ]
+      },
+      "question": "董昭给曹操出了迁都的主意。哪些话适合讲给大臣们听，哪些话他只跟曹操说？",
+      "insight": "洛阳缺粮、运粮不便，是大家都碰到的难处。将领们未必肯听曹操指挥，却是曹操自己担心的事。搬到许县，两件事都更好办了。"
+    },
+    {
+      "section": 4,
+      "title": "徐晃带着人走了",
+      "originalSections": [
+        3,
+        4
+      ],
+      "characters": [
+        "xu-huang",
+        "man-chong",
+        "yang-feng",
+        "han-xian",
+        "cao-cao",
+        "emperor-xian"
+      ],
+      "paragraphs": [
+        "曹操爱惜徐晃的本领，不愿再打。满宠与徐晃有过一面之交，当晚扮成小兵，潜入徐晃帐中。",
+        "烛光下，徐晃还穿着铠甲。满宠劝他：“好鸟要挑合适的树安家，有本领的人也得选个好主公啊！”",
+        "徐晃想了好久，舍不得离开跟随多年的杨奉，最后还是点了头。满宠又问：“何不先除掉杨奉、韩暹，做个见面礼？”徐晃斩钉截铁地说：“害死自己的主公，这种事我决不做！”",
+        "徐晃带着几十名骑兵去投曹操。杨奉追来，中了埋伏，和韩暹一起败走。朝廷迁到许都，大事都得先报曹操，再奏皇帝。"
+      ],
+      "words": [
+        {
+          "term": "铠甲",
+          "meaning": "打仗时穿在身上、保护身体的装备。"
+        },
+        {
+          "term": "主公",
+          "meaning": "古代部下对自己所跟随的首领的称呼。"
+        },
+        {
+          "term": "斩钉截铁",
+          "meaning": "形容说话十分坚决，一点也不犹豫。"
+        },
+        {
+          "term": "奏",
+          "meaning": "臣子把事情报告给皇帝。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/014/scene-04.webp",
+        "alt": "儿童绘本插画，徐晃在夜营灯下听满宠劝说，身后的木架旁靠着他的大斧。",
+        "caption": "第4幕 · 徐晃带着人走了 · 据小说创作",
+        "characters": [
+          "xu-huang",
+          "man-chong"
+        ]
+      },
+      "question": "满宠提了两个建议。徐晃答应头一件时想了很久，拒绝第二件时怎么这么快？",
+      "insight": "要不要换个主公，徐晃得在将来的打算和多年的情分之间做选择。可一说到要害原来的主公，他心里早有一条不能越过的界线。"
+    },
+    {
+      "section": 5,
+      "title": "刘备把密信摊开",
+      "originalSections": [
+        4
+      ],
+      "characters": [
+        "cao-cao",
+        "xun-yu",
+        "liu-bei",
+        "zhang-fei",
+        "lv-bu",
+        "guan-yu"
+      ],
+      "paragraphs": [
+        "曹操担心刘备和吕布联手。荀彧献上一计，叫“二虎竞食”。不久，许都的使者带着两份文书到了徐州。",
+        "一份是公开的诏书，正式任命刘备为徐州牧。另一份是曹操的密信，竟要刘备杀掉吕布！",
+        "第二天，吕布来道贺，张飞拔剑冲上厅堂。刘备忙喝住张飞，把吕布请到后堂，索性将密信摊开给他看。吕布看得掉下泪来：“曹操想叫咱俩闹翻啊！”",
+        "刘备答应绝不加害吕布。等客人走后，他告诉关羽、张飞：“吕布走投无路才来找我。咱们若自相残杀，得好处的是谁？”"
+      ],
+      "words": [
+        {
+          "term": "二虎竞食",
+          "meaning": "两只老虎争抢食物，这里比喻挑动两个强手互相争斗。"
+        },
+        {
+          "term": "诏书",
+          "meaning": "皇帝发布命令用的文书。"
+        },
+        {
+          "term": "徐州牧",
+          "meaning": "负责治理徐州的长官。"
+        },
+        {
+          "term": "走投无路",
+          "meaning": "处境很困难，已经找不到别的出路。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/014/scene-05.webp",
+        "alt": "儿童绘本插画，刘备当面把密信亮给吕布看。",
+        "caption": "第5幕 · 刘备把密信摊开 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "lv-bu"
+        ]
+      },
+      "question": "假如刘备照密信说的做，不管哪只“虎”赢，曹操都能得到什么好处？",
+      "insight": "刘备赢了，就少了吕布这个可能的帮手。吕布赢了，曹操便少了刘备这个对手。刘备把信摊开，两只“虎”都看清了是谁想让他们相争。"
+    },
+    {
+      "section": 6,
+      "title": "刘备出征，张飞守城",
+      "originalSections": [
+        4,
+        5
+      ],
+      "characters": [
+        "cao-cao",
+        "xun-yu",
+        "yuan-shu",
+        "liu-bei",
+        "zhang-fei",
+        "guan-yu",
+        "chen-deng",
+        "ji-ling"
+      ],
+      "paragraphs": [
+        "一计不成，荀彧又想出一计，叫“驱虎吞狼”。曹操先派人告诉袁术，刘备想吞掉他的地盘。接着又假借皇帝的名义，发诏书让刘备讨伐袁术。",
+        "刘备看出这是计策，却觉得皇命不能违抗。关羽得跟他出征，谁来守徐州呢？",
+        "张飞自告奋勇。刘备担心他酒后打人，又不肯听劝。张飞保证：“从今天起，不喝酒，不打士兵，事事听劝！”刘备仍不放心，请陈登留下帮他。",
+        "袁术果然大怒，派纪灵领十万兵迎战。两军在盱眙相遇。刘备只有三万人，便依山傍水扎营。"
+      ],
+      "words": [
+        {
+          "term": "驱虎吞狼",
+          "meaning": "赶着老虎去对付狼，这里指挑动刘备与袁术交战。"
+        },
+        {
+          "term": "讨伐",
+          "meaning": "出兵攻打一个被指有罪的人或势力。"
+        },
+        {
+          "term": "自告奋勇",
+          "meaning": "主动站出来，愿意担当一件事。"
+        },
+        {
+          "term": "盱眙",
+          "meaning": "地名，在今天的江苏省。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/014/scene-06.webp",
+        "alt": "儿童绘本插画，徐州城外，刘备叮嘱张飞，陈登站在一旁。",
+        "caption": "第6幕 · 刘备出征，张飞守城 · 据小说创作",
+        "characters": [
+          "liu-bei",
+          "zhang-fei",
+          "chen-deng"
+        ]
+      },
+      "question": "上回刘备敢把密信给吕布看，这回明知有计，为什么还要出兵？",
+      "insight": "上一封是曹操的私信，刘备可以不照办。这一次送来的是用皇帝名义发出的诏书。刘备以为不出兵就是违抗皇命，只好离开徐州。"
+    },
+    {
+      "section": 7,
+      "title": "张飞忘了自己的话",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "zhang-fei",
+        "cao-bao",
+        "chen-deng",
+        "lv-bu",
+        "chen-gong"
+      ],
+      "paragraphs": [
+        "前线，关羽和纪灵交手三十个回合，没分出胜负。后方，张飞在徐州摆开酒席：“今天喝个痛快，明天大家一起戒酒，帮我守城！”",
+        "曹豹说自己不喝酒，张飞硬逼他喝了一杯。等张飞又端着酒杯过来，自己已经醉了。曹豹不肯再喝，张飞竟说他违抗军令，要打他一百鞭。",
+        "陈登提醒他：“刘备走时是怎么嘱咐你的？”张飞不听。曹豹又求他看在女婿吕布的面子上饶了自己，张飞更火了。众人苦苦相劝，打到五十鞭才停。",
+        "当夜，曹豹送信到小沛，请吕布趁张飞酒醉来夺徐州。"
+      ],
+      "words": [
+        {
+          "term": "前线",
+          "meaning": "两军接触、交战的地方。"
+        },
+        {
+          "term": "戒酒",
+          "meaning": "下决心不再喝酒。"
+        },
+        {
+          "term": "军令",
+          "meaning": "军队中指挥作战、管理士兵的命令。"
+        },
+        {
+          "term": "女婿",
+          "meaning": "女儿的丈夫。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/014/scene-07.webp",
+        "alt": "儿童绘本插画，曹豹拒绝喝酒，陈登急忙劝阻发怒的张飞。",
+        "caption": "第7幕 · 张飞忘了自己的话 · 据小说创作",
+        "characters": [
+          "zhang-fei",
+          "cao-bao",
+          "chen-deng"
+        ]
+      },
+      "question": "张飞答应的三件事，哪一件在摆酒席时就变了？后两件又是怎么落空的？",
+      "insight": "“从今天起”变成了“明天一起戒酒”。接着他把不喝酒说成违抗军令，下令打人。陈登来劝，他又拒绝听。三句保证在一顿酒席上全落了空。"
+    },
+    {
+      "section": 8,
+      "title": "城门开错了",
+      "originalSections": [
+        5
+      ],
+      "characters": [
+        "lv-bu",
+        "cao-bao",
+        "zhang-fei",
+        "liu-bei",
+        "guan-yu"
+      ],
+      "paragraphs": [
+        "小沛离徐州只有四五十里。四更时分，吕布已到城下，假称刘备派人来传密信。曹豹上城一看，立刻叫人开门。暗号一响，吕布的人马一拥而入！",
+        "张飞被人摇醒，刚跨上马就迎面碰见吕布。他酒还没醒，只得在十八名骑兵保护下冲出东门。曹豹追来，败在张飞手下，落水身亡。",
+        "张飞赶到盱眙，讲了丢城的经过。关羽忙问：“嫂嫂呢？”",
+        "“都留在城里了。”刘备听了，默默无言。关羽急得直跺脚：“你当初答应过什么？”张飞又怕又悔，竟想伤害自己。刘备会怎样做呢？"
+      ],
+      "words": [
+        {
+          "term": "四更",
+          "meaning": "古人把一夜分为五更，四更大约是凌晨一点到三点。"
+        },
+        {
+          "term": "一拥而入",
+          "meaning": "许多人一下子从入口挤了进去。"
+        },
+        {
+          "term": "跺脚",
+          "meaning": "用力往地上踩，这里表示着急。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/014/scene-08.webp",
+        "alt": "儿童绘本插画，夜深了，曹豹在城门前迎接骑赤兔马的吕布。",
+        "caption": "第8幕 · 城门开错了 · 据小说创作",
+        "characters": [
+          "lv-bu",
+          "cao-bao"
+        ]
+      },
+      "question": "关羽听完，先问嫂嫂的下落。假如你也在营帐里，眼下最急着做的两件事是什么？",
+      "insight": "先陪在张飞身边，拦住他伤害自己。还要赶快打听城里家人的消息。丢城的责任要弄清楚，眼前更要紧的是让人平安。"
+    }
+  ],
+  "pinyin": {
+    "曹孟德移驾幸许都 吕奉先乘夜袭徐郡": "cáo mèng dé yí jià xìng xǔ dū lǚ fèng xiān chéng yè xí xú jùn",
+    "回到一座空城": "huí dào yī zuò kōng chéng",
+    "“是李乐！”杨奉认出了追兵，派徐晃迎战。只一个回合，李乐就败在徐晃斧下。车队穿过箕关，终于回到了洛阳。": "shì lǐ lè yáng fèng rèn chū le zhuī bīng pài xú huàng yíng zhàn zhǐ yī gè huí hé lǐ lè jiù bài zài xú huàng fǔ xià chē duì chuān guò jī guān zhōng yú huí dào le luò yáng",
+    "献帝盼了这么久的都城，如今是什么模样？宫殿烧光了，断墙下、街道上，到处长着蒿草。杨奉临时搭起一座小宫殿，官员们来朝贺，脚下踩的都是带刺的荆棘。": "xiàn dì pàn le zhè me jiǔ de dū chéng rú jīn shì shén me mú yàng gōng diàn shāo guāng le duàn qiáng xià jiē dào shàng dào chù zhǎng zhe hāo cǎo yáng fèng lín shí dā qǐ yī zuò xiǎo gōng diàn guān yuán men lái cháo hè jiǎo xià cǎi de dōu shì dài cì de jīng jí",
+    "这一年改称建安元年。城里只剩几百户人家，又赶上大饥荒。百姓到城外剥树皮、挖草根充饥。": "zhè yī nián gǎi chēng jiàn ān yuán nián chéng lǐ zhǐ shèng jǐ bǎi hù rén jiā yòu gǎn shàng dà jī huāng bǎi xìng dào chéng wài bō shù pí wā cǎo gēn chōng jī",
+    "杨彪派人去请曹操领兵来帮忙。使者还没回来，又有人报信：“李傕、郭汜快到洛阳了！”": "yáng biāo pài rén qù qǐng cáo cāo lǐng bīng lái bāng máng shǐ zhě hái méi huí lái yòu yǒu rén bào xìn lǐ jué guō sì kuài dào luò yáng le",
+    "蒿草": "hāo cǎo",
+    "一类常在野地里成片生长的草。": "yī lèi cháng zài yě dì lǐ chéng piàn shēng zhǎng de cǎo",
+    "朝贺": "cháo hè",
+    "臣子上朝向皇帝表示祝贺。": "chén zǐ shàng cháo xiàng huáng dì biǎo shì zhù hè",
+    "建安元年": "jiàn ān yuán nián",
+    "汉献帝开始用“建安”这个年号的第一年，也就是公元196年。": "hàn xiàn dì kāi shǐ yòng jiàn ān zhè ge nián hào de dì yī nián yě jiù shì gōng yuán nián",
+    "充饥": "chōng jī",
+    "吃点东西，让肚子不那么饿。": "chī diǎn dōng xi ràng dù zi bù nà me è",
+    "官员们站在荆棘里朝贺，这个细节让你看到了怎样的洛阳？": "guān yuán men zhàn zài jīng jí lǐ cháo hè zhè ge xì jié ràng nǐ kàn dào le zěn yàng de luò yáng",
+    "来朝贺的官员站在带刺的草丛里，连一块能让大家好好行礼的空地都难找。再想想往日宫殿前的大场面，就知道这场大火毁掉了多少东西。": "lái cháo hè de guān yuán zhàn zài dài cì de cǎo cóng lǐ lián yī kuài néng ràng dà jiā hǎo hǎo xíng lǐ de kòng dì dōu nán zhǎo zài xiǎng xiǎng wǎng rì gōng diàn qián de dà chǎng miàn jiù zhī dào zhè cháng dà huǒ huǐ diào le duō shǎo dōng xi",
+    "来的不是追兵": "lái de bù shì zhuī bīng",
+    "洛阳城墙倒塌，守兵又少。献帝听从董承的建议，先往东避一避。刚出城，前方尘土遮天，鼓声震耳。又是谁的兵？": "luò yáng chéng qiáng dǎo tā shǒu bīng yòu shǎo xiàn dì tīng cóng dǒng chéng de jiàn yì xiān wǎng dōng bì yī bì gāng chū chéng qián fāng chén tǔ zhē tiān gǔ shēng zhèn ěr yòu shì shéi de bīng",
+    "一匹快马飞奔过来，正是去请曹操的使者。“曹将军奉诏来了！先锋夏侯惇领了五万精兵来保护陛下！”话音才落，夏侯惇就带着许褚、典韦赶来行礼。": "yī pǐ kuài mǎ fēi bēn guò lái zhèng shì qù qǐng cáo cāo de shǐ zhě cáo jiāng jūn fèng zhào lái le xiān fēng xià hóu dūn lǐng le wǔ wàn jīng bīng lái bǎo hù bì xià huà yīn cái luò xià hóu dūn jiù dài zhe xǔ chǔ diǎn wéi gǎn lái xíng lǐ",
+    "原来，曹操早听了荀彧的劝，想抢先扶助天子，好赢得人心。诏书一到，他就出兵了。": "yuán lái cáo cāo zǎo tīng le xún yù de quàn xiǎng qiǎng xiān fú zhù tiān zǐ hǎo yíng dé rén xīn zhào shū yī dào tā jiù chū bīng le",
+    "夏侯惇和曹洪分两路击退追兵。第二天，曹操进城拜见献帝。李傕不听贾诩劝降，又吃了败仗，只好和郭汜逃进山里。": "xià hóu dūn hé cáo hóng fēn liǎng lù jī tuì zhuī bīng dì èr tiān cáo cāo jìn chéng bài jiàn xiàn dì lǐ jué bù tīng jiǎ xǔ quàn xiáng yòu chī le bài zhàng zhǐ hǎo hé guō sì táo jìn shān lǐ",
+    "奉诏": "fèng zhào",
+    "按照皇帝的命令办事。": "àn zhào huáng dì de mìng lìng bàn shì",
+    "先锋": "xiān fēng",
+    "走在大军前面，先去探路或迎敌的将领和队伍。": "zǒu zài dà jūn qián miàn xiān qù tàn lù huò yíng dí de jiàng lǐng hé duì wu",
+    "劝降": "quàn xiáng",
+    "劝人放下武器，向对方投降。": "quàn rén fàng xià wǔ qì xiàng duì fāng tóu xiáng",
+    "曹操的兵怎么来得这样快？把使者和荀彧做的事按先后排一排。": "cáo cāo de bīng zěn me lái de zhè yàng kuài bǎ shǐ zhě hé xún yù zuò de shì àn xiān hòu pái yī pái",
+    "使者把诏书送到之前，荀彧已经劝曹操赶在别人前面出兵。献帝在洛阳等消息时，曹操那边也正准备动身。": "shǐ zhě bǎ zhào shū sòng dào zhī qián xún yù yǐ jīng quàn cáo cāo gǎn zài bié rén qián miàn chū bīng xiàn dì zài luò yáng děng xiāo xi shí cáo cāo nà biān yě zhèng zhǔn bèi dòng shēn",
+    "又要离开洛阳": "yòu yào lí kāi luò yáng",
+    "杨奉和韩暹怕曹操掌权后容不下自己，带兵去了大梁。这时，朝廷派董昭到曹营传话。两人越谈越投机，曹操便向他请教朝廷的大事。": "yáng fèng hé hán xiān pà cáo cāo zhǎng quán hòu róng bù xià zì jǐ dài bīng qù le dà liáng zhè shí cháo tíng pài dǒng zhāo dào cáo yíng chuán huà liǎng rén yuè tán yuè tóu jī cáo cāo biàn xiàng tā qǐng jiào cháo tíng de dà shì",
+    "董昭说：“各位将领心思不同，未必都肯听您的。不如迁都到许县。大臣们若舍不得走，就说洛阳缺粮，许县离鲁阳近，运粮方便。”": "dǒng zhāo shuō gè wèi jiàng lǐng xīn si bù tóng wèi bì dōu kěn tīng nín de bù rú qiān dū dào xǔ xiàn dà chén men ruò shě bu de zǒu jiù shuō luò yáng quē liáng xǔ xiàn lí lǔ yáng jìn yùn liáng fāng biàn",
+    "曹操握着他的手笑了：“我也正有这个打算！”第二天他向献帝提起迁都，皇帝和大臣都不敢反对。": "cáo cāo wò zhe tā de shǒu xiào le wǒ yě zhèng yǒu zhè ge dǎ suan dì èr tiān tā xiàng xiàn dì tí qǐ qiān dū huáng dì hé dà chén dōu bù gǎn fǎn duì",
+    "车队出发不久，杨奉、韩暹领兵拦路。徐晃提斧大喊：“曹操要把皇帝抢到哪里去？”许褚挥刀迎战，五十多个回合也没分出高下。": "chē duì chū fā bù jiǔ yáng fèng hán xiān lǐng bīng lán lù xú huàng tí fǔ dà hǎn cáo cāo yào bǎ huáng dì qiǎng dào nǎ lǐ qù xǔ chǔ huī dāo yíng zhàn wǔ shí duō gè huí hé yě méi fēn chū gāo xià",
+    "大梁": "dà liáng",
+    "古代城名，在今天河南开封一带。": "gǔ dài chéng míng zài jīn tiān hé nán kāi fēng yī dài",
+    "投机": "tóu jī",
+    "这里说两个人想法相合，谈得很愉快。": "zhè lǐ shuō liǎng gè rén xiǎng fǎ xiāng hé tán de hěn yú kuài",
+    "迁都": "qiān dū",
+    "把朝廷所在的都城迁到另一个地方。": "bǎ cháo tíng suǒ zài de dū chéng qiān dào lìng yī gè dì fāng",
+    "许县": "xǔ xiàn",
+    "汉代县名，后来朝廷迁到这里，小说称它为许都。": "hàn dài xiàn míng hòu lái cháo tíng qiān dào zhè lǐ xiǎo shuō chēng tā wéi xǔ dū",
+    "董昭给曹操出了迁都的主意。哪些话适合讲给大臣们听，哪些话他只跟曹操说？": "dǒng zhāo gěi cáo cāo chū le qiān dū de zhǔ yi nǎ xiē huà shì hé jiǎng gěi dà chén men tīng nǎ xiē huà tā zhǐ gēn cáo cāo shuō",
+    "洛阳缺粮、运粮不便，是大家都碰到的难处。将领们未必肯听曹操指挥，却是曹操自己担心的事。搬到许县，两件事都更好办了。": "luò yáng quē liáng yùn liáng bù biàn shì dà jiā dōu pèng dào de nán chu jiàng lǐng men wèi bì kěn tīng cáo cāo zhǐ huī què shì cáo cāo zì jǐ dān xīn de shì bān dào xǔ xiàn liǎng jiàn shì dōu gèng hǎo bàn le",
+    "徐晃带着人走了": "xú huàng dài zhe rén zǒu le",
+    "曹操爱惜徐晃的本领，不愿再打。满宠与徐晃有过一面之交，当晚扮成小兵，潜入徐晃帐中。": "cáo cāo ài xī xú huàng de běn lǐng bù yuàn zài dǎ mǎn chǒng yǔ xú huàng yǒu guò yī miàn zhī jiāo dàng wǎn bàn chéng xiǎo bīng qián rù xú huàng zhàng zhōng",
+    "烛光下，徐晃还穿着铠甲。满宠劝他：“好鸟要挑合适的树安家，有本领的人也得选个好主公啊！”": "zhú guāng xià xú huàng hái chuān zhe kǎi jiǎ mǎn chǒng quàn tā hǎo niǎo yào tiāo hé shì de shù ān jiā yǒu běn lǐng de rén yě děi xuǎn gè hǎo zhǔ gōng a",
+    "徐晃想了好久，舍不得离开跟随多年的杨奉，最后还是点了头。满宠又问：“何不先除掉杨奉、韩暹，做个见面礼？”徐晃斩钉截铁地说：“害死自己的主公，这种事我决不做！”": "xú huàng xiǎng le hǎo jiǔ shě bu de lí kāi gēn suí duō nián de yáng fèng zuì hòu hái shì diǎn le tóu mǎn chǒng yòu wèn hé bù xiān chú diào yáng fèng hán xiān zuò gè jiàn miàn lǐ xú huàng zhǎn dīng jié tiě de shuō hài sǐ zì jǐ de zhǔ gōng zhè zhǒng shì wǒ jué bù zuò",
+    "徐晃带着几十名骑兵去投曹操。杨奉追来，中了埋伏，和韩暹一起败走。朝廷迁到许都，大事都得先报曹操，再奏皇帝。": "xú huàng dài zhe jǐ shí míng qí bīng qù tóu cáo cāo yáng fèng zhuī lái zhòng le mái fú hé hán xiān yī qǐ bài zǒu cháo tíng qiān dào xǔ dū dà shì dōu děi xiān bào cáo cāo zài zòu huáng dì",
+    "铠甲": "kǎi jiǎ",
+    "打仗时穿在身上、保护身体的装备。": "dǎ zhàng shí chuān zài shēn shàng bǎo hù shēn tǐ de zhuāng bèi",
+    "主公": "zhǔ gōng",
+    "古代部下对自己所跟随的首领的称呼。": "gǔ dài bù xià duì zì jǐ suǒ gēn suí de shǒu lǐng de chēng hu",
+    "斩钉截铁": "zhǎn dīng jié tiě",
+    "形容说话十分坚决，一点也不犹豫。": "xíng róng shuō huà shí fēn jiān jué yī diǎn yě bù yóu yù",
+    "奏": "zòu",
+    "臣子把事情报告给皇帝。": "chén zǐ bǎ shì qing bào gào gěi huáng dì",
+    "满宠提了两个建议。徐晃答应头一件时想了很久，拒绝第二件时怎么这么快？": "mǎn chǒng tí le liǎng gè jiàn yì xú huàng dā ying tóu yī jiàn shí xiǎng le hěn jiǔ jù jué dì èr jiàn shí zěn me zhè me kuài",
+    "要不要换个主公，徐晃得在将来的打算和多年的情分之间做选择。可一说到要害原来的主公，他心里早有一条不能越过的界线。": "yào bù yào huàn gè zhǔ gōng xú huàng děi zài jiāng lái de dǎ suan hé duō nián de qíng fen zhī jiān zuò xuǎn zé kě yī shuō dào yào hài yuán lái de zhǔ gōng tā xīn lǐ zǎo yǒu yī tiáo bù néng yuè guò de jiè xiàn",
+    "刘备把密信摊开": "liú bèi bǎ mì xìn tān kāi",
+    "曹操担心刘备和吕布联手。荀彧献上一计，叫“二虎竞食”。不久，许都的使者带着两份文书到了徐州。": "cáo cāo dān xīn liú bèi hé lǚ bù lián shǒu xún yù xiàn shàng yī jì jiào èr hǔ jìng shí bù jiǔ xǔ dū de shǐ zhě dài zhe liǎng fèn wén shū dào le xú zhōu",
+    "一份是公开的诏书，正式任命刘备为徐州牧。另一份是曹操的密信，竟要刘备杀掉吕布！": "yī fèn shì gōng kāi de zhào shū zhèng shì rèn mìng liú bèi wéi xú zhōu mù lìng yī fèn shì cáo cāo de mì xìn jìng yào liú bèi shā diào lǚ bù",
+    "第二天，吕布来道贺，张飞拔剑冲上厅堂。刘备忙喝住张飞，把吕布请到后堂，索性将密信摊开给他看。吕布看得掉下泪来：“曹操想叫咱俩闹翻啊！”": "dì èr tiān lǚ bù lái dào hè zhāng fēi bá jiàn chōng shàng tīng táng liú bèi máng hè zhù zhāng fēi bǎ lǚ bù qǐng dào hòu táng suǒ xìng jiāng mì xìn tān kāi gěi tā kàn lǚ bù kàn de diào xià lèi lái cáo cāo xiǎng jiào zán liǎ nào fān a",
+    "刘备答应绝不加害吕布。等客人走后，他告诉关羽、张飞：“吕布走投无路才来找我。咱们若自相残杀，得好处的是谁？”": "liú bèi dā ying jué bù jiā hài lǚ bù děng kè rén zǒu hòu tā gào su guān yǔ zhāng fēi lǚ bù zǒu tóu wú lù cái lái zhǎo wǒ zán men ruò zì xiāng cán shā dé hǎo chù de shì shéi",
+    "二虎竞食": "èr hǔ jìng shí",
+    "两只老虎争抢食物，这里比喻挑动两个强手互相争斗。": "liǎng zhī lǎo hǔ zhēng qiǎng shí wù zhè lǐ bǐ yù tiǎo dòng liǎng gè qiáng shǒu hù xiāng zhēng dòu",
+    "诏书": "zhào shū",
+    "皇帝发布命令用的文书。": "huáng dì fā bù mìng lìng yòng de wén shū",
+    "徐州牧": "xú zhōu mù",
+    "负责治理徐州的长官。": "fù zé zhì lǐ xú zhōu de zhǎng guān",
+    "走投无路": "zǒu tóu wú lù",
+    "处境很困难，已经找不到别的出路。": "chǔ jìng hěn kùn nán yǐ jīng zhǎo bù dào bié de chū lù",
+    "假如刘备照密信说的做，不管哪只“虎”赢，曹操都能得到什么好处？": "jiǎ rú liú bèi zhào mì xìn shuō de zuò bù guǎn nǎ zhī hǔ yíng cáo cāo dōu néng dé dào shén me hǎo chù",
+    "刘备赢了，就少了吕布这个可能的帮手。吕布赢了，曹操便少了刘备这个对手。刘备把信摊开，两只“虎”都看清了是谁想让他们相争。": "liú bèi yíng le jiù shǎo le lǚ bù zhè ge kě néng de bāng shǒu lǚ bù yíng le cáo cāo biàn shǎo le liú bèi zhè ge duì shǒu liú bèi bǎ xìn tān kāi liǎng zhī hǔ dōu kàn qīng le shì shéi xiǎng ràng tā men xiāng zhēng",
+    "刘备出征，张飞守城": "liú bèi chū zhēng zhāng fēi shǒu chéng",
+    "一计不成，荀彧又想出一计，叫“驱虎吞狼”。曹操先派人告诉袁术，刘备想吞掉他的地盘。接着又假借皇帝的名义，发诏书让刘备讨伐袁术。": "yī jì bù chéng xún yù yòu xiǎng chū yī jì jiào qū hǔ tūn láng cáo cāo xiān pài rén gào su yuán shù liú bèi xiǎng tūn diào tā de dì pán jiē zhe yòu jiǎ jiè huáng dì de míng yì fā zhào shū ràng liú bèi tǎo fá yuán shù",
+    "刘备看出这是计策，却觉得皇命不能违抗。关羽得跟他出征，谁来守徐州呢？": "liú bèi kàn chū zhè shì jì cè què jué de huáng mìng bù néng wéi kàng guān yǔ děi gēn tā chū zhēng shéi lái shǒu xú zhōu ne",
+    "张飞自告奋勇。刘备担心他酒后打人，又不肯听劝。张飞保证：“从今天起，不喝酒，不打士兵，事事听劝！”刘备仍不放心，请陈登留下帮他。": "zhāng fēi zì gào fèn yǒng liú bèi dān xīn tā jiǔ hòu dǎ rén yòu bù kěn tīng quàn zhāng fēi bǎo zhèng cóng jīn tiān qǐ bù hē jiǔ bù dǎ shì bīng shì shì tīng quàn liú bèi réng bù fàng xīn qǐng chén dēng liú xià bāng tā",
+    "袁术果然大怒，派纪灵领十万兵迎战。两军在盱眙相遇。刘备只有三万人，便依山傍水扎营。": "yuán shù guǒ rán dà nù pài jǐ líng lǐng shí wàn bīng yíng zhàn liǎng jūn zài xū yí xiāng yù liú bèi zhǐ yǒu sān wàn rén biàn yī shān bàng shuǐ zhā yíng",
+    "驱虎吞狼": "qū hǔ tūn láng",
+    "赶着老虎去对付狼，这里指挑动刘备与袁术交战。": "gǎn zhe lǎo hǔ qù duì fù láng zhè lǐ zhǐ tiǎo dòng liú bèi yǔ yuán shù jiāo zhàn",
+    "讨伐": "tǎo fá",
+    "出兵攻打一个被指有罪的人或势力。": "chū bīng gōng dǎ yī gè bèi zhǐ yǒu zuì de rén huò shì lì",
+    "自告奋勇": "zì gào fèn yǒng",
+    "主动站出来，愿意担当一件事。": "zhǔ dòng zhàn chū lái yuàn yì dān dāng yī jiàn shì",
+    "盱眙": "xū yí",
+    "地名，在今天的江苏省。": "dì míng zài jīn tiān de jiāng sū shěng",
+    "上回刘备敢把密信给吕布看，这回明知有计，为什么还要出兵？": "shàng huí liú bèi gǎn bǎ mì xìn gěi lǚ bù kàn zhè huí míng zhī yǒu jì wèi shén me hái yào chū bīng",
+    "上一封是曹操的私信，刘备可以不照办。这一次送来的是用皇帝名义发出的诏书。刘备以为不出兵就是违抗皇命，只好离开徐州。": "shàng yī fēng shì cáo cāo de sī xìn liú bèi kě yǐ bù zhào bàn zhè yī cì sòng lái de shì yòng huáng dì míng yì fā chū de zhào shū liú bèi yǐ wéi bù chū bīng jiù shì wéi kàng huáng mìng zhǐ hǎo lí kāi xú zhōu",
+    "张飞忘了自己的话": "zhāng fēi wàng le zì jǐ de huà",
+    "前线，关羽和纪灵交手三十个回合，没分出胜负。后方，张飞在徐州摆开酒席：“今天喝个痛快，明天大家一起戒酒，帮我守城！”": "qián xiàn guān yǔ hé jǐ líng jiāo shǒu sān shí gè huí hé méi fēn chū shèng fù hòu fāng zhāng fēi zài xú zhōu bǎi kāi jiǔ xí jīn tiān hē gè tòng kuài míng tiān dà jiā yī qǐ jiè jiǔ bāng wǒ shǒu chéng",
+    "曹豹说自己不喝酒，张飞硬逼他喝了一杯。等张飞又端着酒杯过来，自己已经醉了。曹豹不肯再喝，张飞竟说他违抗军令，要打他一百鞭。": "cáo bào shuō zì jǐ bù hē jiǔ zhāng fēi yìng bī tā hē le yī bēi děng zhāng fēi yòu duān zhe jiǔ bēi guò lái zì jǐ yǐ jīng zuì le cáo bào bù kěn zài hē zhāng fēi jìng shuō tā wéi kàng jūn lìng yào dǎ tā yī bǎi biān",
+    "陈登提醒他：“刘备走时是怎么嘱咐你的？”张飞不听。曹豹又求他看在女婿吕布的面子上饶了自己，张飞更火了。众人苦苦相劝，打到五十鞭才停。": "chén dēng tí xǐng tā liú bèi zǒu shí shì zěn me zhǔ fu nǐ de zhāng fēi bù tīng cáo bào yòu qiú tā kàn zài nǚ xu lǚ bù de miàn zi shàng ráo le zì jǐ zhāng fēi gèng huǒ le zhòng rén kǔ kǔ xiāng quàn dǎ dào wǔ shí biān cái tíng",
+    "当夜，曹豹送信到小沛，请吕布趁张飞酒醉来夺徐州。": "dāng yè cáo bào sòng xìn dào xiǎo pèi qǐng lǚ bù chèn zhāng fēi jiǔ zuì lái duó xú zhōu",
+    "前线": "qián xiàn",
+    "两军接触、交战的地方。": "liǎng jūn jiē chù jiāo zhàn de dì fāng",
+    "戒酒": "jiè jiǔ",
+    "下决心不再喝酒。": "xià jué xīn bù zài hē jiǔ",
+    "军令": "jūn lìng",
+    "军队中指挥作战、管理士兵的命令。": "jūn duì zhōng zhǐ huī zuò zhàn guǎn lǐ shì bīng de mìng lìng",
+    "女婿": "nǚ xu",
+    "女儿的丈夫。": "nǚ ér de zhàng fu",
+    "张飞答应的三件事，哪一件在摆酒席时就变了？后两件又是怎么落空的？": "zhāng fēi dā ying de sān jiàn shì nǎ yī jiàn zài bǎi jiǔ xí shí jiù biàn le hòu liǎng jiàn yòu shì zěn me luò kōng de",
+    "“从今天起”变成了“明天一起戒酒”。接着他把不喝酒说成违抗军令，下令打人。陈登来劝，他又拒绝听。三句保证在一顿酒席上全落了空。": "cóng jīn tiān qǐ biàn chéng le míng tiān yī qǐ jiè jiǔ jiē zhe tā bǎ bù hē jiǔ shuō chéng wéi kàng jūn lìng xià lìng dǎ rén chén dēng lái quàn tā yòu jù jué tīng sān jù bǎo zhèng zài yī dùn jiǔ xí shàng quán luò le kōng",
+    "城门开错了": "chéng mén kāi cuò le",
+    "小沛离徐州只有四五十里。四更时分，吕布已到城下，假称刘备派人来传密信。曹豹上城一看，立刻叫人开门。暗号一响，吕布的人马一拥而入！": "xiǎo pèi lí xú zhōu zhǐ yǒu sì wǔ shí lǐ sì gēng shí fēn lǚ bù yǐ dào chéng xià jiǎ chēng liú bèi pài rén lái chuán mì xìn cáo bào shàng chéng yī kàn lì kè jiào rén kāi mén àn hào yī xiǎng lǚ bù de rén mǎ yī yōng ér rù",
+    "张飞被人摇醒，刚跨上马就迎面碰见吕布。他酒还没醒，只得在十八名骑兵保护下冲出东门。曹豹追来，败在张飞手下，落水身亡。": "zhāng fēi bèi rén yáo xǐng gāng kuà shàng mǎ jiù yíng miàn pèng jiàn lǚ bù tā jiǔ hái méi xǐng zhǐ dé zài shí bā míng qí bīng bǎo hù xià chōng chū dōng mén cáo bào zhuī lái bài zài zhāng fēi shǒu xià luò shuǐ shēn wáng",
+    "张飞赶到盱眙，讲了丢城的经过。关羽忙问：“嫂嫂呢？”": "zhāng fēi gǎn dào xū yí jiǎng le diū chéng de jīng guò guān yǔ máng wèn sǎo sao ne",
+    "“都留在城里了。”刘备听了，默默无言。关羽急得直跺脚：“你当初答应过什么？”张飞又怕又悔，竟想伤害自己。刘备会怎样做呢？": "dōu liú zài chéng lǐ le liú bèi tīng le mò mò wú yán guān yǔ jí de zhí duò jiǎo nǐ dāng chū dā ying guò shén me zhāng fēi yòu pà yòu huǐ jìng xiǎng shāng hài zì jǐ liú bèi huì zěn yàng zuò ne",
+    "四更": "sì gēng",
+    "古人把一夜分为五更，四更大约是凌晨一点到三点。": "gǔ rén bǎ yī yè fēn wéi wǔ gēng sì gēng dà yuē shì líng chén yī diǎn dào sān diǎn",
+    "一拥而入": "yī yōng ér rù",
+    "许多人一下子从入口挤了进去。": "xǔ duō rén yī xià zi cóng rù kǒu jǐ le jìn qù",
+    "跺脚": "duò jiǎo",
+    "用力往地上踩，这里表示着急。": "yòng lì wǎng dì shàng cǎi zhè lǐ biǎo shì zháo jí",
+    "关羽听完，先问嫂嫂的下落。假如你也在营帐里，眼下最急着做的两件事是什么？": "guān yǔ tīng wán xiān wèn sǎo sao de xià luò jiǎ rú nǐ yě zài yíng zhàng lǐ yǎn xià zuì jí zhe zuò de liǎng jiàn shì shì shén me",
+    "先陪在张飞身边，拦住他伤害自己。还要赶快打听城里家人的消息。丢城的责任要弄清楚，眼前更要紧的是让人平安。": "xiān péi zài zhāng fēi shēn biān lán zhù tā shāng hài zì jǐ hái yào gǎn kuài dǎ ting chéng lǐ jiā rén de xiāo xi diū chéng de zé rèn yào nòng qīng chu yǎn qián gèng yào jǐn de shì ràng rén píng ān"
+  }
+}

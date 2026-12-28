@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 72">
+  <!-- Shared miniature woodcuts. The year and event labels are live text. -->
+  <defs>
+    <linearGradient id="tile" x2="0" y2="1">
+      <stop stop-color="#88745a"/><stop offset=".5" stop-color="#504c3e"/><stop offset="1" stop-color="#293733"/>
+    </linearGradient>
+    <linearGradient id="silk" x2="1" y2=".2">
+      <stop stop-color="#d1a44c"/><stop offset=".32" stop-color="#ffda76"/><stop offset=".62" stop-color="#b27523"/><stop offset="1" stop-color="#f6c55b"/>
+    </linearGradient>
+    <linearGradient id="sail" x2=".85" y2=".5">
+      <stop stop-color="#692217"/><stop offset=".55" stop-color="#bd4224"/><stop offset="1" stop-color="#e48b47"/>
+    </linearGradient>
+    <g id="roof">
+      <path fill="url(#tile)" d="M-36-4Q-28 1-17-9l2-3Q0-10 15-12l2 3Q28 1 36-4l-3 4-7 2h-52l-7-2z"/>
+      <path stroke="#bd9251" stroke-width="1.25" fill="none" d="M-36-5q3 6 16 4h40q13 2 16-4M-18-14l3 2h30l3-2"/>
+      <path fill="none" stroke="#bcb28b" stroke-width=".6" d="M-28-1l13-9M28-1l-13-9M-20-1l9-9M20-1l-9-9M-12-1l5-9M12-1l-5-9M0-1v-9"/>
+      <path fill="#432d23" d="M-26 2h52l-2 3h-48z"/>
+    </g>
+    <g id="hall">
+      <path fill="#633d2d" d="M-22 1h44v15h-44z"/>
+      <path fill="#e4c285" d="M-20 4h7v6h-7zm40 0h-7v6h7zM-9 4h18v2h-18z"/>
+      <path fill="#302923" d="M-7 7H7v9H-7z"/>
+      <path stroke="#c08342" d="M-22 5v11m11 0V5M11 5v11m11 0V5M0 7v9"/>
+      <use xlink:href="#roof"/>
+    </g>
+    <g id="watch">
+      <path fill="#5c5041" d="M-12-3h24l2 22h-28z"/>
+      <path fill="#988268" d="M-12-3h16v22h-18z"/>
+      <path stroke="#503e32" stroke-width="2.6" d="M-9 0v5m5-5v5m5-5v5"/>
+      <use xlink:href="#hall" transform="translate(0 -10) scale(.61)"/>
+    </g>
+    <g id="pine" fill="#3f4b3f">
+      <path d="M0-34Q0-19-8-16l5-1-8 7 7-1q-3 5-10 7l12-1-1 6h4l-1-7 12 3-7-7 4 1-7-9 5 2-5-8z"/>
+      <path stroke="#796345" stroke-width="1.6" d="M0-19v22"/>
+    </g>
+    <g id="trooper" fill="#493a2e">
+      <circle cy="-13" r="3.5"/>
+      <path d="M-5-15q4-7 10 0l-3 1h-5l-8 4z" fill="#d4a245"/>
+      <path d="M-4-11L-8-7l2 1-2 7H6L5-6l3-1-4-4z"/>
+      <path d="M6 0v-25M-4-8l8 6" stroke="#674531" stroke-width="1.4"/>
+      <path d="M4-22l2-10 2 10z"/>
+    </g>
+    <g id="tent">
+      <path fill="#ead3a3" stroke="#725838" stroke-width="1.2" d="M-24 0v-12Q-9-18 0-35q7 15 24 23V0z"/>
+      <path fill="#927452" d="M0-35l18 24-6-1v12h12v-12Q11-16 0-35"/>
+      <path fill="#49372b" d="M-8 0L0-16 7 0"/>
+      <path fill="none" stroke="#865735" stroke-width="1.4" d="M-31 0L0-35 31 0M-24-12Q-18-7-12-12q6 5 12 0 5 5 12 0 6 5 12 0M0-34v-13"/>
+      <path fill="#9a3c24" d="M1-46l17 4-17 3z"/>
+    </g>
+    <g id="junk">
+      <path fill="#3f2b20" d="M-51-17q45 13 95 0l-6 13Q10 2-31-2z"/>
+      <path fill="#8d4c2f" d="M-43-13Q-6-3 42-14l-3 6Q4 1-34-6z"/>
+      <path fill="none" stroke="#e4ae67" stroke-width="1.3" d="M-47-14Q-6-3 42-14M-37-7Q5 0 40-9"/>
+      <path stroke="#2c251d" fill="none" stroke-width="1.7" d="M-27-10v-35M-3-9v-65M21-10v-43M-45-16l42-55 43 55M-46-20Q-2-9 43-20M-40-19v5m9-4v6m13-4v5m6-4v5M5-16v6m7-6v6m17-8v6m9-8v6"/>
+      <path fill="url(#sail)" stroke="#582e20" stroke-width="1" d="M-3-65q-11 10-18 10-6 15-2 32l21 3q-6-21-1-45M21-48L3-41l2 21 17-3q-5-9-1-25M-28-41l-12 6-2 13 14 2z"/>
+      <path stroke="#542e20" stroke-width="1.1" fill="none" d="M-22-50l17-8M-23-44l18-6M-24-37l19-5M-24-31l19-3M4-36l16-6M4-30l16-5M4-25l17-4M-40-30l11-4M-41-26l12-2"/>
+      <path fill="#9f351d" d="M-3-73q8 5 22 3L-3-65M21-53l14 4-14 1z"/>
+      <path fill="#7e4522" d="M26-16v-11h12v10z"/>
+      <path fill="#302a23" d="M22-26l7-6h6l8 6z"/>
+      <path stroke="#c7914a" d="M-34-8l-7 11m14-10-7 10m15-9-7 10m15-9-7 10m16-9-7 9M6-4L0 6m14-11L8 5m15-11L17 4m14-11L25 3"/>
+    </g>
+  </defs>
+  <g id="prologue">
+    <path fill="#afa991" d="M1 55 17 37l7 6 19-31 5 8 6-6 10 12 6-4 21 21 19-5 14 19z"/>
+    <path fill="#72877b" d="M4 54 15 44l5 2 9-14 5 4 9-24-5 23 7-5-10 21L53 24l11 20 5-6 16 15z"/>
+    <path fill="#43594d" d="M2 60 22 42l4 6 8-4 17 10 22-8 24 11 30 3z"/>
+    <path fill="#ebe4cc" d="M4 39q19-4 48 1l-30 1zm25 6 42-5-15 6z"/>
+    <path fill="#ad966f" d="M57 44h51v12H57z"/>
+    <path fill="#66533a" d="M56 43h56v3H56zm13 13v-4q3-7 6 0v4z"/>
+    <use xlink:href="#hall" transform="translate(72 29) scale(.43)"/>
+    <use xlink:href="#hall" transform="translate(72 37) scale(.55)"/>
+    <use xlink:href="#hall" transform="translate(97 39) scale(.4)"/>
+    <use xlink:href="#pine" transform="translate(110 58) scale(.8)"/>
+    <use xlink:href="#pine" transform="translate(118 59) scale(.56)"/>
+    <use xlink:href="#pine" transform="translate(12 59) scale(.7)"/>
+    <path fill="#738c7e" d="M7 59q34-6 55-2l-18 3 67 2-34 1-2 2-61-3zm33 7h50l-31 2z"/>
+    <use xlink:href="#ferry" transform="translate(25 42) scale(.8)"/>
+    <use xlink:href="#ferry" transform="translate(77 52) scale(.37)"/>
+  </g>
+  <g id="era-184">
+    <g opacity=".55">
+      <use xlink:href="#trooper" transform="translate(26 65) rotate(-17) scale(.84)"/>
+      <use xlink:href="#trooper" transform="translate(74 64) rotate(8)"/>
+      <use xlink:href="#trooper" transform="translate(101 65) rotate(16) scale(.72)"/>
+      <path fill="#b58940" d="M25 34l-4-14q15 6 26-1l-10 9 5 1zM84 38l3-13 22 9-15-1 5 4z"/>
+    </g>
+    <path stroke="#574432" stroke-width="2.2" d="M32 65L20 16M80 63l8-42M65 65L53 4"/>
+    <path fill="#56402d" d="M51 9l1-8 4 7zM15 65l14-6 28-2 45 5 10 4H32z"/>
+    <use xlink:href="#trooper" transform="translate(38 65) rotate(-10)"/>
+    <use xlink:href="#trooper" transform="translate(51 65) rotate(-14) scale(1.28)"/>
+    <use xlink:href="#trooper" transform="translate(68 65) rotate(8) scale(.95)"/>
+    <use xlink:href="#trooper" transform="translate(86 65) rotate(12) scale(1.24)"/>
+    <use xlink:href="#trooper" transform="translate(98 65) scale(.76)"/>
+  </g>
+  <g id="banner-184">
+    <path fill="url(#silk)" stroke="#875324" d="M55 10C75 1 83 20 106 7L95 20l12-1-16 9 8 3c-14 7-22-10-39 3z"/>
+    <path fill="none" stroke="#99502a" stroke-width="1.5" d="M56 13C77 5 82 21 102 11M60 30q11-8 25-1"/>
+    <path fill="#985528" d="M70 14l2 11 5-6z"/>
+  </g>
+  <g id="era-190">
+    <!-- Horse, reins and mounted standard bearer -->
+    <g opacity=".55">
+      <use xlink:href="#trooper" transform="translate(22 64) rotate(-16)"/>
+      <use xlink:href="#trooper" transform="translate(104 64) rotate(10) scale(.9)"/>
+      <path fill="#654c35" d="M29 62l1-41 16 5-14 3v32m62 2-4-42 19 5-16 3 4 34z"/>
+    </g>
+    <path fill="#392e25" d="M44 41C26 30 22 53 12 49q7 6 19-3l-7 6q11 0 16-8
+      Q35 55 23 58l2 7 5-2-2-3 20-7-8 12h7l-1-3 10-10q10 4 19-2l11 14h6L80 48l14-2 5 9 4-3-7-10-14-2
+      q-1-9 6-12l10 5 4-5-10-10-1-8-4 7-6-4 1 5q-8-2-17 11l7-2-11 11Q48 33 44 41"/>
+    <path fill="#925532" d="M39 46q3-9 14-7l19 1q5-14 13-17l-9 20-9 6-17-3z"/>
+    <path fill="none" stroke="#ce9c5b" stroke-width="1.5" d="M86 20l9 12M90 29Q86 42 66 26M51 36l-2 9 14 4 7-12M75 35l8 6"/>
+    <path fill="#302e26" d="M59 10l-4 7 1 4-10 8 6 5-5 7 15 1 1 10 7-2-4-14-4-3 2-6 9 4 2-3-10-9-1-7z"/>
+    <path fill="#923925" d="M58 21C48 20 44 31 29 32l9 2-8 4q14 0 23-5zm-3-6 6-7 6 7z"/>
+    <path stroke="#4c3b29" stroke-width="1.6" d="M27 46L103 5"/>
+    <path fill="#534c3f" d="M96 7l15-6-12 10zM8 66l36-2 19 1 41-2 16 3z"/>
+    <path fill="#af723c" d="M98 8l-16 6 5 3z"/>
+  </g>
+  <g id="era-200">
+    <use xlink:href="#tent" transform="translate(97 62) scale(.68)" opacity=".8"/>
+    <use xlink:href="#tent" transform="translate(27 61) scale(.7)"/>
+    <use xlink:href="#tent" transform="translate(58 65) scale(1.23)"/>
+    <path stroke="#594834" stroke-width="2" d="M9 57l30 5m44 1 36-6M13 52l1 12m5-10 1 12m7-12v12m6-10 1 10m56-10v10m7-11v10m8-12v12m7-14v13"/>
+    <path fill="#61503b" d="M4 65l17-3 37 3 47-3 15 3-64 2z"/>
+  </g>
+  <g id="fire-200">
+    <path fill="#bf4824" d="M83 48c-9-12 5-19 1-29q10 5 6 17l8-9q0 13-7 21zM99 49q-4-9 6-16l-1 11 8-5-8 12z"/>
+    <path fill="#ffba49" d="M84 49l3-18q1 8 6 9l-6 9zm14 2 4-9 4 10z"/>
+  </g>
+  <!-- A shallow river boat, drawn for the much smaller moving indicator. -->
+  <g id="ferry">
+    <path fill="none" stroke="#503321" stroke-width="1.5" d="M20 25V1m12 23V9M7 23 20 5l22 17"/>
+    <path fill="#a93221" d="M20 1Q14 0 7 3l4 1-4 2 13-2z"/>
+    <path fill="url(#sail)" stroke="#802f1b" stroke-width=".8" d="M19 5 10 9q-3 6-1 11l11 1q-3-7-1-16m3 2q2 6 0 13l8-1q1-8-8-12m11 5v7l6-1z"/>
+    <path fill="none" stroke="#f6bb67" d="m10 12 8-3m-9 6 9-2m-9 5 10-1m4-5 4 1m-4 2 6 1"/>
+    <path fill="#352b20" d="M2 20q22 6 43-2l-8 9H10z"/>
+    <path fill="#c2873e" d="M6 22q17 4 35-1l-3 3q-16 3-30 0z"/>
+    <path fill="#7c6443" d="M4 28h34l-22 1zm11 2h26l-15 1z"/>
+  </g>
+  <g id="era-208">
+    <use xlink:href="#junk" transform="translate(22 63) scale(.35)" opacity=".62"/>
+    <use xlink:href="#junk" transform="translate(108 61) scale(.4)" opacity=".74"/>
+    <path fill="#716552" d="M3 64l40-2-9 2zm20 3h73l-26 2zm56-3 43-3-9 3z"/>
+  </g>
+  <g id="ship-208"><use xlink:href="#junk" transform="translate(64 64) scale(.82)"/></g>
+  <g id="era-220">
+    <use xlink:href="#watch" transform="translate(25 53) scale(.67)"/>
+    <use xlink:href="#watch" transform="translate(103 53) scale(.67)"/>
+    <path fill="#836e50" d="M8 60h112v6H8zM32 47h64l4 19H28z"/>
+    <use xlink:href="#hall" transform="translate(64 20) scale(.88)"/>
+    <use xlink:href="#hall" transform="translate(64 34) scale(1.24)"/>
+    <path fill="#ecdcb8" d="M57 54h14l12 12H45z"/>
+    <path fill="none" stroke="#54422f" d="M57 56h14m-16 3h19m-22 3h24m-26 3h29M28 59h22m27 0h23"/>
+    <path fill="#523626" d="M22 64h22l8-9H31v-3h66v3H76l8 9h25l7 3H13z"/>
+  </g>
+  <g id="era-263">
+    <path fill="#758173" d="M4 66l5-14 6 1 12-36 6 8 3-3 8 28 27 6 12-29 7 4 7-20 5 4 7 29 11 8 6 14z"/>
+    <path fill="#a9ab91" d="M8 65l20-46-1 25 8 4 2 16zm67-9 14-26 1 13 9-30 1 18 6 14 7 14z"/>
+    <path fill="#5c695f" d="M17 65l10-28-2 14 4-4 8 14zm64-8 14-24-3 18 6-5-5 18z"/>
+    <path fill="#554c3e" d="M17 45l42 8 52-10v19l-35 3H33z"/>
+    <path fill="none" stroke="#ab9367" stroke-width="4" stroke-dasharray="4 3" d="M18 46l41 8 51-10"/>
+    <use xlink:href="#watch" transform="translate(61 49) scale(.95)"/>
+    <path fill="#332d25" d="M56 67V56q5-7 10 0v11"/>
+    <path fill="#d5b988" d="M58 66l7-10-2 9z"/>
+    <use xlink:href="#pine" transform="translate(17 65) scale(.7)"/>
+    <use xlink:href="#pine" transform="translate(109 66) scale(.92)"/>
+    <use xlink:href="#pine" transform="translate(99 66) scale(.6)"/>
+    <path fill="#9f4027" d="M60 29l1-20 17 5-10 1 6 3-11-2v13z"/>
+  </g>
+  <g id="era-280">
+    <path fill="#758678" d="M0 60l22-25 7 8 17-21 13 16 13-4 21 20 18-5 14 14z" opacity=".55"/>
+    <use xlink:href="#hall" transform="translate(87 16) scale(.51)"/>
+    <use xlink:href="#hall" transform="translate(87 25) scale(.72)"/>
+    <use xlink:href="#hall" transform="translate(87 35) scale(.9)"/>
+    <path fill="#605846" d="M4 61l17-7 19 3 15 3 14-11 32-1 23 14-29 4-28-1-17-3-17-1-20 5z"/>
+    <path fill="#ad9a75" d="M12 63q30-53 61 0h-9q-22-36-44 0z"/>
+    <path fill="none" stroke="#594539" stroke-width="2" d="M10 58q32-48 63 0M19 63q24-38 47 0"/>
+    <path fill="none" stroke="#584238" stroke-width="1.5" d="M17 46v8m8-16v9m11-16v10m12-10v10m10-4v9m9 0v8"/>
+    <use xlink:href="#pine" transform="translate(15 64) scale(.87)"/>
+    <use xlink:href="#pine" transform="translate(107 65) scale(.96)"/>
+    <use xlink:href="#pine" transform="translate(116 65) scale(.6)"/>
+    <path fill="#596452" d="M19 64h30l-14 2zm9 4h43l-33 2z"/>
+  </g>
+</svg>

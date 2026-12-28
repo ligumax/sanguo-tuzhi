@@ -1,0 +1,453 @@
+{
+  "number": 17,
+  "sourceId": "romance",
+  "sourceType": "adaptation",
+  "editionLabel": "小说白话改写",
+  "adaptationNote": "据《三国演义》第17回改写。保留徐州解围、寿春缺粮以及曹操怎样对待管粮官和守军。压缩各路人马的调动。",
+  "characterNames": {
+    "yuan-shu": "袁术",
+    "ge-xiang": "阎象",
+    "lv-bu": "吕布",
+    "han-yin": "韩胤",
+    "cao-cao": "曹操",
+    "zhang-xun": "张勋",
+    "ji-ling": "纪灵",
+    "han-xian": "韩暹",
+    "yang-feng": "杨奉",
+    "chen-gong": "陈宫",
+    "chen-gui": "陈珪",
+    "chen-deng": "陈登",
+    "guan-yu": "关羽",
+    "sun-ce": "孙策",
+    "zhang-zhao": "张昭",
+    "liu-bei": "刘备",
+    "zhang-fei": "张飞",
+    "yang-da-jiang": "杨大将",
+    "wang-hou": "王垕",
+    "xun-yu": "荀彧",
+    "cao-hong": "曹洪",
+    "zhang-xiu": "张绣",
+    "liu-biao": "刘表",
+    "emperor-xian": "汉献帝",
+    "li-jue": "李傕",
+    "guo-si": "郭汜",
+    "guo-jia": "郭嘉",
+    "xu-chu": "许褚",
+    "jia-xu": "贾诩"
+  },
+  "pages": [
+    {
+      "section": 1,
+      "title": "一枚玉玺能当皇帝吗",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "yuan-shu",
+        "ge-xiang",
+        "lv-bu",
+        "han-yin",
+        "cao-cao",
+        "zhang-xun",
+        "ji-ling",
+        "han-xian",
+        "yang-feng"
+      ],
+      "paragraphs": [
+        "袁术召集部下：“我们袁家一连四代都有人做大官。如今汉朝管不住天下，该轮到我当皇帝了吧？”",
+        "主簿阎象站出来说：“从前周文王已经有了大半个天下，仍肯听命于商朝。咱们袁家比得上周文王吗？”袁术哪肯听！他连孙策留下的传国玉玺都搬了出来，说这是老天让他当皇帝的凭据。",
+        "袁术自称皇帝，建号仲氏，立儿子为太子，又催吕布送女儿来。听说吕布把韩胤送到许都，曹操已经杀了韩胤，他气得派张勋率七路大军去打徐州。韩暹、杨奉各带一路，纪灵负责接应。"
+      ],
+      "words": [
+        {
+          "term": "主簿",
+          "meaning": "掌管文书、协助长官办事的官员。"
+        },
+        {
+          "term": "传国玉玺",
+          "meaning": "相传由历代皇帝传下来的玉印。"
+        },
+        {
+          "term": "太子",
+          "meaning": "皇帝指定将来接替自己的人。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/017/scene-01.webp",
+        "alt": "儿童绘本插画，袁术决定称帝，阎象在堂前拱手劝阻。",
+        "caption": "第1幕 · 一枚玉玺能当皇帝吗 · 据小说创作",
+        "characters": [
+          "yuan-shu",
+          "ge-xiang"
+        ]
+      },
+      "question": "袁术拿祖先说事，阎象为什么偏要提起周文王？",
+      "insight": "袁术说袁家世代做大官，自己理当做皇帝。阎象举出一个比袁家更有势力、却没有取代君主的例子，正好反问袁术的理由够不够。"
+    },
+    {
+      "section": 2,
+      "title": "七路军先乱了两路",
+      "originalSections": [
+        1
+      ],
+      "characters": [
+        "lv-bu",
+        "chen-gong",
+        "chen-gui",
+        "chen-deng",
+        "han-xian",
+        "yang-feng",
+        "zhang-xun"
+      ],
+      "paragraphs": [
+        "七路大军逼近徐州。陈宫怪陈珪、陈登父子坏了婚事，吕布下令拿人。陈登却笑了：“在我看来，七路兵就像七堆烂草！”",
+        "陈登知道，韩暹和杨奉本是汉朝的臣子，暂时投靠袁术，未必肯替他卖命。吕布便派陈登带信去见韩暹。",
+        "“您当年保驾有功。如今跟着袁术反汉，从前的功劳岂不全没了？”韩暹叹道：“我想回去，只愁没门路啊！”他看了信，答应和杨奉一起反戈，约好以火为号。",
+        "当夜二更，两人四处放火，接应吕布的兵冲进营寨。张勋等来的援军，竟先打乱了自己的队伍。"
+      ],
+      "words": [
+        {
+          "term": "保驾",
+          "meaning": "保护皇帝，这里指护送汉献帝脱险。"
+        },
+        {
+          "term": "反戈",
+          "meaning": "掉转兵器，回头攻打原来跟随的一方。"
+        },
+        {
+          "term": "援军",
+          "meaning": "从别处赶来帮忙的军队。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/017/scene-02.webp",
+        "alt": "儿童绘本插画，陈登在营帐门口把密信交给韩暹。",
+        "caption": "第2幕 · 七路军先乱了两路 · 据小说创作",
+        "characters": [
+          "chen-deng",
+          "han-xian"
+        ]
+      },
+      "question": "陈登去见韩暹，为什么先夸他从前保护过皇帝？",
+      "insight": "韩暹本来就想回到汉朝这一边。陈登提醒他旧日的功劳，给他一个转身的理由，也让他看见回去的门路。"
+    },
+    {
+      "section": 3,
+      "title": "谁也借不到的人",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "lv-bu",
+        "ji-ling",
+        "yuan-shu",
+        "guan-yu",
+        "sun-ce",
+        "zhang-zhao"
+      ],
+      "paragraphs": [
+        "吕布一路追到天明，纪灵赶来拦路。韩暹、杨奉又分两路赶来，打退了纪灵。袁术亲自出马，身披金甲，头顶大伞，还是没挡住吕布。刚逃出几里，山后又冲出关羽！袁术慌忙收拢残兵，逃回淮南。",
+        "这回轮到袁术向孙策借兵了。孙策一听就火了：“你扣着我的玉玺不还，还擅自称帝，叫我怎么帮你？”他写信跟袁术断了来往，又派兵守住江口。",
+        "恰好曹操也派人来请孙策出兵，打的正是袁术。张昭建议，请曹操从北边打过来，孙策从后面接应，两家还能互相救援。"
+      ],
+      "words": [
+        {
+          "term": "残兵",
+          "meaning": "打了败仗后剩下的士兵。"
+        },
+        {
+          "term": "淮南",
+          "meaning": "这里指淮河以南、袁术驻守的一带。"
+        },
+        {
+          "term": "擅自",
+          "meaning": "没有得到允许就自己做主。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/017/scene-03.webp",
+        "alt": "儿童绘本插画，孙策递出回信，张昭站在江图旁。",
+        "caption": "第3幕 · 谁也借不到的人 · 据小说创作",
+        "characters": [
+          "sun-ce",
+          "zhang-zhao"
+        ]
+      },
+      "question": "上次孙策向袁术借兵，这次袁术向孙策借兵。那枚玉玺还帮得上忙吗？",
+      "insight": "上次袁术想得到玉玺，答应借兵。这次玉玺迟迟没还，袁术还拿它当称帝的凭据。孙策拒绝借兵，头一件提起的就是这笔旧账。"
+    },
+    {
+      "section": 4,
+      "title": "四面都有人来",
+      "originalSections": [
+        2
+      ],
+      "characters": [
+        "cao-cao",
+        "liu-bei",
+        "guan-yu",
+        "zhang-fei",
+        "lv-bu",
+        "sun-ce",
+        "yuan-shu",
+        "yang-feng",
+        "han-xian",
+        "yang-da-jiang"
+      ],
+      "paragraphs": [
+        "曹操接到孙策的信，又听说袁术缺粮，派兵去陈留抢掠，便领兵南下。半路，刘备迎上来请罪。原来韩暹、杨奉纵容士兵抢百姓，刘备设宴请来两人，摔杯为号，让关羽、张飞杀了他们。曹操却说他为百姓除害，有功。",
+        "袁术的先锋败回寿春。往西看，江上来了孙策的船。东边是吕布，南边是刘备，北边是曹操。四面都有人来！",
+        "长史杨大将提醒袁术，寿春连年闹水灾、旱灾，百姓早就吃不饱了。袁术留下十万守军，吩咐他们闭城不战，自己却带着库里的金银宝物渡过淮河去了。"
+      ],
+      "words": [
+        {
+          "term": "请罪",
+          "meaning": "主动说出自己做的事，请对方责罚。"
+        },
+        {
+          "term": "纵容",
+          "meaning": "明知道有人在做坏事，却不去制止。"
+        },
+        {
+          "term": "守军",
+          "meaning": "留下来守卫城池或其他要地的军队。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/017/scene-04.webp",
+        "alt": "儿童绘本插画，杨大将给袁术指出通往淮水的退路，劝他撤走。",
+        "caption": "第4幕 · 四面都有人来 · 据小说创作",
+        "characters": [
+          "yuan-shu",
+          "yang-da-jiang"
+        ]
+      },
+      "question": "寿春缺粮，守军为什么反而要关起城门，跟对方比谁等得久？",
+      "insight": "杨大将算的是城外那笔账。四路兵马人多，每天都要吃饭。守军不出战，围城的日子一长，对方运来的粮食就可能跟不上。"
+    },
+    {
+      "section": 5,
+      "title": "管粮的人没有偷粮",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "wang-hou"
+      ],
+      "paragraphs": [
+        "果然，才围了一个多月，曹军的粮食就快吃光了。曹操向孙策借来十万斛米，还是不够分。管粮仓的王垕来问怎么办，曹操叫他拿小一点的斛去量米。",
+        "同样一斛，换了小容器，领到的米就少了。各营士兵纷纷抱怨。曹操私下对王垕说：“我也知道你没罪。可不杀你，军心就要变了。”",
+        "王垕被杀了。曹操贴出告示，硬说王垕故意少发米，偷了军粮。士兵这才平静下来。",
+        "曹操又限令三天内破城，自己也下马搬土填沟。曹军攻入寿春，杀了守将，把城里抢了个空。"
+      ],
+      "words": [
+        {
+          "term": "斛",
+          "meaning": "古代量粮食的容器，也用作计算粮食多少的单位。"
+        },
+        {
+          "term": "军心",
+          "meaning": "军队里将士们的心思和士气。"
+        },
+        {
+          "term": "告示",
+          "meaning": "贴出来让大家看的通知。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/017/scene-05.webp",
+        "alt": "儿童绘本插画，王垕捧着小量斗，担心军粮不够分。",
+        "caption": "第5幕 · 管粮的人没有偷粮 · 据小说创作",
+        "characters": [
+          "wang-hou",
+          "cao-cao"
+        ]
+      },
+      "question": "把曹操私下说的话和告示放在一起，哪两件事对不上？",
+      "insight": "换小斛是曹操下的令，告示却说是王垕自己决定的。曹操明知王垕无罪，告示却又说他偷了军粮。士兵只看到了告示。"
+    },
+    {
+      "section": 6,
+      "title": "去许都，再去南阳",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "xun-yu",
+        "cao-hong",
+        "zhang-xiu",
+        "liu-biao",
+        "liu-bei",
+        "lv-bu",
+        "emperor-xian",
+        "li-jue",
+        "guo-si"
+      ],
+      "paragraphs": [
+        "曹操还想渡过淮河追袁术，荀彧劝他等明年麦子熟了再说，免得士兵和百姓一起挨饿。偏又传来急报：张绣靠着刘表重新起兵，曹洪在南阳连输了几仗。",
+        "曹操决定先收兵。临走，他当众嘱咐刘备和吕布互相照应，私下却告诉刘备：“让你守小沛，是挖好坑等老虎来。你和陈珪父子商量，我从外面帮你。”",
+        "回到许都，又有消息传来，李傕、郭汜已被杀。汉献帝设宴庆贺。等曹操奏请再打张绣，汉献帝又亲自来送行。大队人马朝南阳开去。"
+      ],
+      "words": [
+        {
+          "term": "照应",
+          "meaning": "彼此关照，遇上难处互相帮助。"
+        },
+        {
+          "term": "奏请",
+          "meaning": "臣子把事情报告给皇帝，请他同意。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/017/scene-06.webp",
+        "alt": "儿童绘本插画，收营时，曹操私下叮嘱刘备。",
+        "caption": "第6幕 · 去许都，再去南阳 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "liu-bei"
+        ]
+      },
+      "question": "曹操口中的老虎是谁？他为什么不当众说出来？",
+      "insight": "刚刚被嘱咐要和刘备互相照应的吕布，就是曹操要防的那只虎。曹操要刘备在小沛和陈珪父子联手，还答应自己从外面接应。"
+    },
+    {
+      "section": 7,
+      "title": "麦田不能踩",
+      "originalSections": [
+        3
+      ],
+      "characters": [
+        "cao-cao",
+        "guo-jia",
+        "xu-chu",
+        "zhang-xiu",
+        "jia-xu"
+      ],
+      "paragraphs": [
+        "麦子熟了，百姓却怕军队，不敢下田收割。曹操下令：“谁踩坏麦田，处死！”将士们纷纷下马，用手轻轻扶开麦穗，小心地走过去。",
+        "扑棱棱，一只鸟从田里飞起来。曹操的马受了惊，一头窜进田里，踩坏一大片麦子。曹操要按军法惩罚自己。郭嘉劝说，大军还要靠他指挥。曹操想了好久，割下一绺头发代替砍头，传给全军看。",
+        "到了南阳，许褚打败了张绣手下的张先，张绣退入城里。曹操绕城看了三天，叫人在西门边堆柴。城里的贾诩说：“我知道他想干什么了。咱们来个将计就计！”"
+      ],
+      "words": [
+        {
+          "term": "麦穗",
+          "meaning": "麦秆顶上长着一粒粒麦子的部分。"
+        },
+        {
+          "term": "军法",
+          "meaning": "军队里规定哪些事不能做、违反了要怎样处罚的规矩。"
+        },
+        {
+          "term": "一绺",
+          "meaning": "聚在一起的一小束。"
+        },
+        {
+          "term": "将计就计",
+          "meaning": "看穿对方的计策，再顺着这条计策想办法对付他。"
+        }
+      ],
+      "illustration": {
+        "src": "assets/images/illustrations/children/017/scene-07.webp",
+        "alt": "儿童绘本插画，麦田边，曹操低头沉思，郭嘉上前劝说，受惊的马已停下。",
+        "caption": "第7幕 · 麦田不能踩 · 据小说创作",
+        "characters": [
+          "cao-cao",
+          "guo-jia"
+        ]
+      },
+      "question": "王垕和曹操都遇到了军法，两个人得到的处罚有什么不同？",
+      "insight": "王垕照命令办事，却被当成罪人处死。曹操的马踩坏了麦子，他却能让头发代替自己的性命。两次作最后决定的都是曹操。"
+    }
+  ],
+  "pinyin": {
+    "袁公路大起七军 曹孟德会合三将": "yuán gōng lù dà qǐ qī jūn cáo mèng dé huì hé sān jiàng",
+    "一枚玉玺能当皇帝吗": "yī méi yù xǐ néng dāng huáng dì ma",
+    "袁术召集部下：“我们袁家一连四代都有人做大官。如今汉朝管不住天下，该轮到我当皇帝了吧？”": "yuán shù zhào jí bù xià wǒ men yuán jiā yī lián sì dài dōu yǒu rén zuò dà guān rú jīn hàn cháo guǎn bù zhù tiān xià gāi lún dào wǒ dāng huáng dì le ba",
+    "主簿阎象站出来说：“从前周文王已经有了大半个天下，仍肯听命于商朝。咱们袁家比得上周文王吗？”袁术哪肯听！他连孙策留下的传国玉玺都搬了出来，说这是老天让他当皇帝的凭据。": "zhǔ bù yán xiàng zhàn chū lái shuō cóng qián zhōu wén wáng yǐ jīng yǒu le dà bàn gè tiān xià réng kěn tīng mìng yú shāng cháo zán men yuán jiā bǐ de shàng zhōu wén wáng ma yuán shù nǎ kěn tīng tā lián sūn cè liú xià de chuán guó yù xǐ dōu bān le chū lái shuō zhè shì lǎo tiān ràng tā dāng huáng dì de píng jù",
+    "袁术自称皇帝，建号仲氏，立儿子为太子，又催吕布送女儿来。听说吕布把韩胤送到许都，曹操已经杀了韩胤，他气得派张勋率七路大军去打徐州。韩暹、杨奉各带一路，纪灵负责接应。": "yuán shù zì chēng huáng dì jiàn hào zhòng shì lì ér zi wéi tài zǐ yòu cuī lǚ bù sòng nǚ ér lái tīng shuō lǚ bù bǎ hán yìn sòng dào xǔ dū cáo cāo yǐ jīng shā le hán yìn tā qì de pài zhāng xūn shuài qī lù dà jūn qù dǎ xú zhōu hán xiān yáng fèng gè dài yī lù jǐ líng fù zé jiē yìng",
+    "主簿": "zhǔ bù",
+    "掌管文书、协助长官办事的官员。": "zhǎng guǎn wén shū xié zhù zhǎng guān bàn shì de guān yuán",
+    "传国玉玺": "chuán guó yù xǐ",
+    "相传由历代皇帝传下来的玉印。": "xiāng chuán yóu lì dài huáng dì chuán xià lái de yù yìn",
+    "太子": "tài zǐ",
+    "皇帝指定将来接替自己的人。": "huáng dì zhǐ dìng jiāng lái jiē tì zì jǐ de rén",
+    "袁术拿祖先说事，阎象为什么偏要提起周文王？": "yuán shù ná zǔ xiān shuō shì yán xiàng wèi shén me piān yào tí qǐ zhōu wén wáng",
+    "袁术说袁家世代做大官，自己理当做皇帝。阎象举出一个比袁家更有势力、却没有取代君主的例子，正好反问袁术的理由够不够。": "yuán shù shuō yuán jiā shì dài zuò dà guān zì jǐ lǐ dāng zuò huáng dì yán xiàng jǔ chū yī gè bǐ yuán jiā gèng yǒu shì lì què méi yǒu qǔ dài jūn zhǔ de lì zi zhèng hǎo fǎn wèn yuán shù de lǐ yóu gòu bù gòu",
+    "七路军先乱了两路": "qī lù jūn xiān luàn le liǎng lù",
+    "七路大军逼近徐州。陈宫怪陈珪、陈登父子坏了婚事，吕布下令拿人。陈登却笑了：“在我看来，七路兵就像七堆烂草！”": "qī lù dà jūn bī jìn xú zhōu chén gōng guài chén guī chén dēng fù zǐ huài le hūn shì lǚ bù xià lìng ná rén chén dēng què xiào le zài wǒ kàn lái qī lù bīng jiù xiàng qī duī làn cǎo",
+    "陈登知道，韩暹和杨奉本是汉朝的臣子，暂时投靠袁术，未必肯替他卖命。吕布便派陈登带信去见韩暹。": "chén dēng zhī dào hán xiān hé yáng fèng běn shì hàn cháo de chén zǐ zàn shí tóu kào yuán shù wèi bì kěn tì tā mài mìng lǚ bù biàn pài chén dēng dài xìn qù jiàn hán xiān",
+    "“您当年保驾有功。如今跟着袁术反汉，从前的功劳岂不全没了？”韩暹叹道：“我想回去，只愁没门路啊！”他看了信，答应和杨奉一起反戈，约好以火为号。": "nín dāng nián bǎo jià yǒu gōng rú jīn gēn zhe yuán shù fǎn hàn cóng qián de gōng láo qǐ bù quán méi le hán xiān tàn dào wǒ xiǎng huí qù zhǐ chóu méi mén lù a tā kàn le xìn dā ying hé yáng fèng yī qǐ fǎn gē yuē hǎo yǐ huǒ wéi hào",
+    "当夜二更，两人四处放火，接应吕布的兵冲进营寨。张勋等来的援军，竟先打乱了自己的队伍。": "dāng yè èr gēng liǎng rén sì chù fàng huǒ jiē yìng lǚ bù de bīng chōng jìn yíng zhài zhāng xūn děng lái de yuán jūn jìng xiān dǎ luàn le zì jǐ de duì wu",
+    "保驾": "bǎo jià",
+    "保护皇帝，这里指护送汉献帝脱险。": "bǎo hù huáng dì zhè lǐ zhǐ hù sòng hàn xiàn dì tuō xiǎn",
+    "反戈": "fǎn gē",
+    "掉转兵器，回头攻打原来跟随的一方。": "diào zhuǎn bīng qì huí tóu gōng dǎ yuán lái gēn suí de yī fāng",
+    "援军": "yuán jūn",
+    "从别处赶来帮忙的军队。": "cóng bié chù gǎn lái bāng máng de jūn duì",
+    "陈登去见韩暹，为什么先夸他从前保护过皇帝？": "chén dēng qù jiàn hán xiān wèi shén me xiān kuā tā cóng qián bǎo hù guò huáng dì",
+    "韩暹本来就想回到汉朝这一边。陈登提醒他旧日的功劳，给他一个转身的理由，也让他看见回去的门路。": "hán xiān běn lái jiù xiǎng huí dào hàn cháo zhè yī biān chén dēng tí xǐng tā jiù rì de gōng láo gěi tā yī gè zhuǎn shēn de lǐ yóu yě ràng tā kàn jiàn huí qù de mén lù",
+    "谁也借不到的人": "shéi yě jiè bù dào de rén",
+    "吕布一路追到天明，纪灵赶来拦路。韩暹、杨奉又分两路赶来，打退了纪灵。袁术亲自出马，身披金甲，头顶大伞，还是没挡住吕布。刚逃出几里，山后又冲出关羽！袁术慌忙收拢残兵，逃回淮南。": "lǚ bù yī lù zhuī dào tiān míng jǐ líng gǎn lái lán lù hán xiān yáng fèng yòu fēn liǎng lù gǎn lái dǎ tuì le jǐ líng yuán shù qīn zì chū mǎ shēn pī jīn jiǎ tóu dǐng dà sǎn hái shì méi dǎng zhù lǚ bù gāng táo chū jǐ lǐ shān hòu yòu chōng chū guān yǔ yuán shù huāng máng shōu lǒng cán bīng táo huí huái nán",
+    "这回轮到袁术向孙策借兵了。孙策一听就火了：“你扣着我的玉玺不还，还擅自称帝，叫我怎么帮你？”他写信跟袁术断了来往，又派兵守住江口。": "zhè huí lún dào yuán shù xiàng sūn cè jiè bīng le sūn cè yī tīng jiù huǒ le nǐ kòu zhe wǒ de yù xǐ bù huán hái shàn zì chēng dì jiào wǒ zěn me bāng nǐ tā xiě xìn gēn yuán shù duàn le lái wǎng yòu pài bīng shǒu zhù jiāng kǒu",
+    "恰好曹操也派人来请孙策出兵，打的正是袁术。张昭建议，请曹操从北边打过来，孙策从后面接应，两家还能互相救援。": "qià hǎo cáo cāo yě pài rén lái qǐng sūn cè chū bīng dǎ de zhèng shì yuán shù zhāng zhāo jiàn yì qǐng cáo cāo cóng běi biān dǎ guò lái sūn cè cóng hòu miàn jiē yìng liǎng jiā hái néng hù xiāng jiù yuán",
+    "残兵": "cán bīng",
+    "打了败仗后剩下的士兵。": "dǎ le bài zhàng hòu shèng xià de shì bīng",
+    "淮南": "huái nán",
+    "这里指淮河以南、袁术驻守的一带。": "zhè lǐ zhǐ huái hé yǐ nán yuán shù zhù shǒu de yī dài",
+    "擅自": "shàn zì",
+    "没有得到允许就自己做主。": "méi yǒu dé dào yǔn xǔ jiù zì jǐ zuò zhǔ",
+    "上次孙策向袁术借兵，这次袁术向孙策借兵。那枚玉玺还帮得上忙吗？": "shàng cì sūn cè xiàng yuán shù jiè bīng zhè cì yuán shù xiàng sūn cè jiè bīng nà méi yù xǐ hái bāng de shàng máng ma",
+    "上次袁术想得到玉玺，答应借兵。这次玉玺迟迟没还，袁术还拿它当称帝的凭据。孙策拒绝借兵，头一件提起的就是这笔旧账。": "shàng cì yuán shù xiǎng dé dào yù xǐ dā ying jiè bīng zhè cì yù xǐ chí chí méi huán yuán shù hái ná tā dàng chēng dì de píng jù sūn cè jù jué jiè bīng tóu yī jiàn tí qǐ de jiù shì zhè bǐ jiù zhàng",
+    "四面都有人来": "sì miàn dōu yǒu rén lái",
+    "曹操接到孙策的信，又听说袁术缺粮，派兵去陈留抢掠，便领兵南下。半路，刘备迎上来请罪。原来韩暹、杨奉纵容士兵抢百姓，刘备设宴请来两人，摔杯为号，让关羽、张飞杀了他们。曹操却说他为百姓除害，有功。": "cáo cāo jiē dào sūn cè de xìn yòu tīng shuō yuán shù quē liáng pài bīng qù chén liú qiǎng lüè biàn lǐng bīng nán xià bàn lù liú bèi yíng shàng lái qǐng zuì yuán lái hán xiān yáng fèng zòng róng shì bīng qiǎng bǎi xìng liú bèi shè yàn qǐng lái liǎng rén shuāi bēi wéi hào ràng guān yǔ zhāng fēi shā le tā men cáo cāo què shuō tā wèi bǎi xìng chú hài yǒu gōng",
+    "袁术的先锋败回寿春。往西看，江上来了孙策的船。东边是吕布，南边是刘备，北边是曹操。四面都有人来！": "yuán shù de xiān fēng bài huí shòu chūn wǎng xī kàn jiāng shàng lái le sūn cè de chuán dōng biān shì lǚ bù nán biān shì liú bèi běi biān shì cáo cāo sì miàn dōu yǒu rén lái",
+    "长史杨大将提醒袁术，寿春连年闹水灾、旱灾，百姓早就吃不饱了。袁术留下十万守军，吩咐他们闭城不战，自己却带着库里的金银宝物渡过淮河去了。": "zhǎng shǐ yáng dà jiàng tí xǐng yuán shù shòu chūn lián nián nào shuǐ zāi hàn zāi bǎi xìng zǎo jiù chī bù bǎo le yuán shù liú xià shí wàn shǒu jūn fēn fu tā men bì chéng bù zhàn zì jǐ què dài zhe kù lǐ de jīn yín bǎo wù dù guò huái hé qù le",
+    "请罪": "qǐng zuì",
+    "主动说出自己做的事，请对方责罚。": "zhǔ dòng shuō chū zì jǐ zuò de shì qǐng duì fāng zé fá",
+    "纵容": "zòng róng",
+    "明知道有人在做坏事，却不去制止。": "míng zhī dào yǒu rén zài zuò huài shì què bù qù zhì zhǐ",
+    "守军": "shǒu jūn",
+    "留下来守卫城池或其他要地的军队。": "liú xià lái shǒu wèi chéng chí huò qí tā yào dì de jūn duì",
+    "寿春缺粮，守军为什么反而要关起城门，跟对方比谁等得久？": "shòu chūn quē liáng shǒu jūn wèi shén me fǎn ér yào guān qǐ chéng mén gēn duì fāng bǐ shéi děng de jiǔ",
+    "杨大将算的是城外那笔账。四路兵马人多，每天都要吃饭。守军不出战，围城的日子一长，对方运来的粮食就可能跟不上。": "yáng dà jiàng suàn de shì chéng wài nà bǐ zhàng sì lù bīng mǎ rén duō měi tiān dōu yào chī fàn shǒu jūn bù chū zhàn wéi chéng de rì zi yī cháng duì fāng yùn lái de liáng shi jiù kě néng gēn bù shàng",
+    "管粮的人没有偷粮": "guǎn liáng de rén méi yǒu tōu liáng",
+    "果然，才围了一个多月，曹军的粮食就快吃光了。曹操向孙策借来十万斛米，还是不够分。管粮仓的王垕来问怎么办，曹操叫他拿小一点的斛去量米。": "guǒ rán cái wéi le yī gè duō yuè cáo jūn de liáng shi jiù kuài chī guāng le cáo cāo xiàng sūn cè jiè lái shí wàn hú mǐ hái shì bù gòu fēn guǎn liáng cāng de wáng hòu lái wèn zěn me bàn cáo cāo jiào tā ná xiǎo yī diǎn de hú qù liáng mǐ",
+    "同样一斛，换了小容器，领到的米就少了。各营士兵纷纷抱怨。曹操私下对王垕说：“我也知道你没罪。可不杀你，军心就要变了。”": "tóng yàng yī hú huàn le xiǎo róng qì lǐng dào de mǐ jiù shǎo le gè yíng shì bīng fēn fēn bào yuàn cáo cāo sī xià duì wáng hòu shuō wǒ yě zhī dào nǐ méi zuì kě bù shā nǐ jūn xīn jiù yào biàn le",
+    "王垕被杀了。曹操贴出告示，硬说王垕故意少发米，偷了军粮。士兵这才平静下来。": "wáng hòu bèi shā le cáo cāo tiē chū gào shì yìng shuō wáng hòu gù yì shǎo fā mǐ tōu le jūn liáng shì bīng zhè cái píng jìng xià lái",
+    "曹操又限令三天内破城，自己也下马搬土填沟。曹军攻入寿春，杀了守将，把城里抢了个空。": "cáo cāo yòu xiàn lìng sān tiān nèi pò chéng zì jǐ yě xià mǎ bān tǔ tián gōu cáo jūn gōng rù shòu chūn shā le shǒu jiàng bǎ chéng lǐ qiǎng le gè kōng",
+    "斛": "hú",
+    "古代量粮食的容器，也用作计算粮食多少的单位。": "gǔ dài liáng liáng shi de róng qì yě yòng zuò jì suàn liáng shi duō shǎo de dān wèi",
+    "军心": "jūn xīn",
+    "军队里将士们的心思和士气。": "jūn duì lǐ jiàng shì men de xīn si hé shì qì",
+    "告示": "gào shì",
+    "贴出来让大家看的通知。": "tiē chū lái ràng dà jiā kàn de tōng zhī",
+    "把曹操私下说的话和告示放在一起，哪两件事对不上？": "bǎ cáo cāo sī xià shuō de huà hé gào shì fàng zài yī qǐ nǎ liǎng jiàn shì duì bù shàng",
+    "换小斛是曹操下的令，告示却说是王垕自己决定的。曹操明知王垕无罪，告示却又说他偷了军粮。士兵只看到了告示。": "huàn xiǎo hú shì cáo cāo xià de lìng gào shì què shuō shì wáng hòu zì jǐ jué dìng de cáo cāo míng zhī wáng hòu wú zuì gào shì què yòu shuō tā tōu le jūn liáng shì bīng zhǐ kàn dào le gào shì",
+    "去许都，再去南阳": "qù xǔ dū zài qù nán yáng",
+    "曹操还想渡过淮河追袁术，荀彧劝他等明年麦子熟了再说，免得士兵和百姓一起挨饿。偏又传来急报：张绣靠着刘表重新起兵，曹洪在南阳连输了几仗。": "cáo cāo hái xiǎng dù guò huái hé zhuī yuán shù xún yù quàn tā děng míng nián mài zi shú le zài shuō miǎn de shì bīng hé bǎi xìng yī qǐ ái è piān yòu chuán lái jí bào zhāng xiù kào zhe liú biǎo chóng xīn qǐ bīng cáo hóng zài nán yáng lián shū le jǐ zhàng",
+    "曹操决定先收兵。临走，他当众嘱咐刘备和吕布互相照应，私下却告诉刘备：“让你守小沛，是挖好坑等老虎来。你和陈珪父子商量，我从外面帮你。”": "cáo cāo jué dìng xiān shōu bīng lín zǒu tā dāng zhòng zhǔ fu liú bèi hé lǚ bù hù xiāng zhào ying sī xià què gào su liú bèi ràng nǐ shǒu xiǎo pèi shì wā hǎo kēng děng lǎo hǔ lái nǐ hé chén guī fù zǐ shāng liang wǒ cóng wài miàn bāng nǐ",
+    "回到许都，又有消息传来，李傕、郭汜已被杀。汉献帝设宴庆贺。等曹操奏请再打张绣，汉献帝又亲自来送行。大队人马朝南阳开去。": "huí dào xǔ dū yòu yǒu xiāo xi chuán lái lǐ jué guō sì yǐ bèi shā hàn xiàn dì shè yàn qìng hè děng cáo cāo zòu qǐng zài dǎ zhāng xiù hàn xiàn dì yòu qīn zì lái sòng xíng dà duì rén mǎ cháo nán yáng kāi qù",
+    "照应": "zhào ying",
+    "彼此关照，遇上难处互相帮助。": "bǐ cǐ guān zhào yù shàng nán chu hù xiāng bāng zhù",
+    "奏请": "zòu qǐng",
+    "臣子把事情报告给皇帝，请他同意。": "chén zǐ bǎ shì qing bào gào gěi huáng dì qǐng tā tóng yì",
+    "曹操口中的老虎是谁？他为什么不当众说出来？": "cáo cāo kǒu zhōng de lǎo hǔ shì shéi tā wèi shén me bù dāng zhòng shuō chū lái",
+    "刚刚被嘱咐要和刘备互相照应的吕布，就是曹操要防的那只虎。曹操要刘备在小沛和陈珪父子联手，还答应自己从外面接应。": "gāng gāng bèi zhǔ fu yào hé liú bèi hù xiāng zhào ying de lǚ bù jiù shì cáo cāo yào fáng de nà zhī hǔ cáo cāo yào liú bèi zài xiǎo pèi hé chén guī fù zǐ lián shǒu hái dā ying zì jǐ cóng wài miàn jiē yìng",
+    "麦田不能踩": "mài tián bù néng cǎi",
+    "麦子熟了，百姓却怕军队，不敢下田收割。曹操下令：“谁踩坏麦田，处死！”将士们纷纷下马，用手轻轻扶开麦穗，小心地走过去。": "mài zi shú le bǎi xìng què pà jūn duì bù gǎn xià tián shōu gē cáo cāo xià lìng shéi cǎi huài mài tián chǔ sǐ jiàng shì men fēn fēn xià mǎ yòng shǒu qīng qīng fú kāi mài suì xiǎo xīn de zǒu guò qù",
+    "扑棱棱，一只鸟从田里飞起来。曹操的马受了惊，一头窜进田里，踩坏一大片麦子。曹操要按军法惩罚自己。郭嘉劝说，大军还要靠他指挥。曹操想了好久，割下一绺头发代替砍头，传给全军看。": "pū lēng lēng yī zhī niǎo cóng tián lǐ fēi qǐ lái cáo cāo de mǎ shòu le jīng yī tóu cuàn jìn tián lǐ cǎi huài yī dà piàn mài zi cáo cāo yào àn jūn fǎ chéng fá zì jǐ guō jiā quàn shuō dà jūn hái yào kào tā zhǐ huī cáo cāo xiǎng le hǎo jiǔ gē xià yī liǔ tóu fa dài tì kǎn tóu chuán gěi quán jūn kàn",
+    "到了南阳，许褚打败了张绣手下的张先，张绣退入城里。曹操绕城看了三天，叫人在西门边堆柴。城里的贾诩说：“我知道他想干什么了。咱们来个将计就计！”": "dào le nán yáng xǔ chǔ dǎ bài le zhāng xiù shǒu xià de zhāng xiān zhāng xiù tuì rù chéng lǐ cáo cāo rào chéng kàn le sān tiān jiào rén zài xī mén biān duī chái chéng lǐ de jiǎ xǔ shuō wǒ zhī dào tā xiǎng gàn shén me le zán men lái gè jiāng jì jiù jì",
+    "麦穗": "mài suì",
+    "麦秆顶上长着一粒粒麦子的部分。": "mài gǎn dǐng shàng zhǎng zhe yī lì lì mài zi de bù fèn",
+    "军法": "jūn fǎ",
+    "军队里规定哪些事不能做、违反了要怎样处罚的规矩。": "jūn duì lǐ guī dìng nǎ xiē shì bù néng zuò wéi fǎn le yào zěn yàng chǔ fá de guī ju",
+    "一绺": "yī liǔ",
+    "聚在一起的一小束。": "jù zài yī qǐ de yī xiǎo shù",
+    "将计就计": "jiāng jì jiù jì",
+    "看穿对方的计策，再顺着这条计策想办法对付他。": "kàn chuān duì fāng de jì cè zài shùn zhe zhè tiáo jì cè xiǎng bàn fǎ duì fù tā",
+    "王垕和曹操都遇到了军法，两个人得到的处罚有什么不同？": "wáng hòu hé cáo cāo dōu yù dào le jūn fǎ liǎng gè rén dé dào de chǔ fá yǒu shén me bù tóng",
+    "王垕照命令办事，却被当成罪人处死。曹操的马踩坏了麦子，他却能让头发代替自己的性命。两次作最后决定的都是曹操。": "wáng hòu zhào mìng lìng bàn shì què bèi dàng chéng zuì rén chǔ sǐ cáo cāo de mǎ cǎi huài le mài zi tā què néng ràng tóu fa dài tì zì jǐ de xìng mìng liǎng cì zuò zuì hòu jué dìng de dōu shì cáo cāo"
+  }
+}
