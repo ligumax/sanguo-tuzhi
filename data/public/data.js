@@ -2,7 +2,7 @@ window.SANGUO_DATA = {
   "homeFilm": {
     "title": "《一卷三国》",
     "poster": "assets/images/illustrations/yijuan-sanguo.jpg",
-    "url": "https://www.babyplanetai.com/learn.html?id=sanguo",
+    "url": "https://sanguo.babyplanetai.com/",
     "duration": "02:40"
   },
   "chapters": [
