@@ -1,10 +1,10 @@
 # Three Kingdoms Atlas · 三国图志
 
-[简体中文](README.md) · English　|　**[Explore the atlas ↗](https://www.babyplanetai.com/learn.html?id=sanguo)**　|　[License](LICENSE) · [Credits](NOTICE.md)
+[简体中文](README.md) · English　|　**[Explore the atlas ↗](https://sanguo.babyplanetai.com/)**　|　[License](LICENSE) · [Credits](NOTICE.md)
 
 Read *Romance of the Three Kingdoms* alongside the historical *Records of the Three Kingdoms*. Start with a person, a place or a passage and see how two accounts tell the same story. The interface and reading material are in Chinese.
 
-[![Open the atlas from a painted river landscape](assets/images/illustrations/home-hero.webp)](https://www.babyplanetai.com/learn.html?id=sanguo)
+[![Open the atlas from a painted river landscape](assets/images/illustrations/home-hero.webp)](https://sanguo.babyplanetai.com/)
 
 > **Noncommercial study and modification are welcome.** Commercial use of original project code or assets requires prior written permission from the relevant rights holder. Wikisource texts, fonts, map data and other third-party materials retain [their own terms](NOTICE.md).
 
