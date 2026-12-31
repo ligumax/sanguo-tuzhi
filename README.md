@@ -1,10 +1,10 @@
 # 三国图志
 
-简体中文 · [English](README.en.md)　｜　**[在线体验 ↗](https://www.babyplanetai.com/learn.html?id=sanguo)**　｜　[使用许可](LICENSE) · [资料来源](NOTICE.md)
+简体中文 · [English](README.en.md)　｜　**[在线体验 ↗](https://sanguo.babyplanetai.com/)**　｜　[使用许可](LICENSE) · [资料来源](NOTICE.md)
 
 一边读《三国演义》，一边翻《三国志》。从一个人、一座城或一句原文出发，看看小说和史书怎样讲述同一件事。
 
-[![三国图志的山水长卷，点击进入在线体验](assets/images/illustrations/home-hero.webp)](https://www.babyplanetai.com/learn.html?id=sanguo)
+[![三国图志的山水长卷，点击进入在线体验](assets/images/illustrations/home-hero.webp)](https://sanguo.babyplanetai.com/)
 
 > **欢迎非商业学习与修改。** 使用本项目原创代码或自有素材进行商业活动，须事先取得相应权利人的书面授权。维基文库文本、字体、地图数据等各自遵循原许可。[查看适用范围](NOTICE.md)
 
